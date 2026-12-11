@@ -1,11 +1,11 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店428店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは356店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店426店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは355店。記録期間は2014年〜2026年。
 
 ## 主要ページ
 
 - [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
-- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全428店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全426店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
 ## エリア別（件数順）
@@ -19,11 +19,11 @@
 - [新橋（13店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E6%A9%8B)
 - [大阪（12店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E9%98%AA)
 - [札幌（10店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%AD%E5%B9%8C)
-- [その他（8店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [横浜（8店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C)
 - [京都（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%BA%AC%E9%83%BD)
 - [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B)
 - [神泉（8店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%9E%E6%B3%89)
+- [その他（7店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [沖縄（7店）](https://tsumulog-6b4ea.web.app/?area=%E6%B2%96%E7%B8%84)
 - [下北沢（7店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8B%E5%8C%97%E6%B2%A2)
 - [銀座（7店）](https://tsumulog-6b4ea.web.app/?area=%E9%8A%80%E5%BA%A7)
@@ -65,7 +65,6 @@
 - [高円寺（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%AB%98%E5%86%86%E5%AF%BA)
 - [山口（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%B1%B1%E5%8F%A3)
 - [小樽（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%B0%8F%E6%A8%BD)
-- [神宮外苑（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%9E%E5%AE%AE%E5%A4%96%E8%8B%91)
 - [神戸（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%9E%E6%88%B8)
 - [石垣島（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%9F%B3%E5%9E%A3%E5%B3%B6)
 - [赤坂（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E5%9D%82)

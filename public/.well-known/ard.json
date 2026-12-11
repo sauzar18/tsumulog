@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店428店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店426店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -4413,14 +4413,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/419",
-   "title": "神宮外苑花火大会（神宮外苑）| つむログ",
-   "type": "restaurant",
-   "area": "神宮外苑",
-   "genres": [],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/420",
    "title": "人類みな麺類（大阪）| つむログ",
    "type": "restaurant",
@@ -4487,14 +4479,6 @@
    "area": "名古屋",
    "genres": [],
    "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/427",
-   "title": "食べ物（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/428",
