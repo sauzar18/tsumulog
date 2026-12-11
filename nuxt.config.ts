@@ -29,6 +29,33 @@ export default defineNuxtConfig({
         { property: 'og:image', content: `${SITE_URL}/logo.svg` },
         { name: 'twitter:card', content: 'summary_large_image' },
       ],
+      // Googleタグマネージャー（GTM-NF94KWQH）。GA4はGTM側のタグで計測する前提で、
+      // 旧GA4直接読み込み（G-EG6QJQCGF2）は二重計測防止のため廃止。
+      // localhost / プライベートIP / 自動操作環境では読み込まない。
+      script: [
+        {
+          innerHTML:
+            '(function(){var h=location.hostname;var p=h.split(\'.\');'
+            + 'var local=h===\'localhost\'||h===\'127.0.0.1\'||h===\'::1\'||h.slice(-6)===\'.local\''
+            + '||p[0]===\'10\'||(p[0]===\'192\'&&p[1]===\'168\')'
+            + '||(p[0]===\'172\'&&+p[1]>=16&&+p[1]<=31);'
+            + 'if(local||navigator.webdriver)return;'
+            + 'window.dataLayer=window.dataLayer||[];'
+            + 'window.dataLayer.push({\'gtm.start\':new Date().getTime(),event:\'gtm.js\'});'
+            + 'var f=document.getElementsByTagName(\'script\')[0],j=document.createElement(\'script\');'
+            + 'j.async=true;j.src=\'https://www.googletagmanager.com/gtm.js?id=GTM-NF94KWQH\';'
+            + 'f.parentNode.insertBefore(j,f);})();',
+          tagPosition: 'head',
+        },
+      ],
+      noscript: [
+        {
+          innerHTML:
+            '<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NF94KWQH" '
+            + 'height="0" width="0" style="display:none;visibility:hidden"></iframe>',
+          tagPosition: 'bodyOpen',
+        },
+      ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         { rel: 'apple-touch-icon', href: '/favicon.svg' },
