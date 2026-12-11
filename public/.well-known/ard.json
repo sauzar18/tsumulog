@@ -4179,10 +4179,13 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/410",
-   "title": "うなぎ塚本（浜松）| つむログ",
+   "title": "うなぎ料理 あつみ（浜松）| つむログ",
    "type": "restaurant",
    "area": "浜松",
-   "genres": [],
+   "genres": [
+    "うなぎ",
+    "和食"
+   ],
    "status": "open"
   },
   {

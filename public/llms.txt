@@ -87,7 +87,7 @@
 - [日本酒（37店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
 - [寿司（35店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AF%BF%E5%8F%B8)
 - [焼鳥（35店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E9%B3%A5)
-- [和食（29店）](https://tsumulog-6b4ea.web.app/?genre=%E5%92%8C%E9%A3%9F)
+- [和食（30店）](https://tsumulog-6b4ea.web.app/?genre=%E5%92%8C%E9%A3%9F)
 - [ワイン（26店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%AF%E3%82%A4%E3%83%B3)
 - [ラーメン（25店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3)
 - [焼肉（23店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E8%82%89)
