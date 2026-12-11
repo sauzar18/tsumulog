@@ -12,6 +12,10 @@ export type Shop = {
   genres: string[]
   address: string | null
   phone: string | null
+  /** 営業時間（投稿キャプションに記載があった店のみ） */
+  hours: string | null
+  /** アクセス（投稿キャプションに記載があった店のみ） */
+  access: string | null
   tags: string[]
   visits: ShopVisit[]
   nameSource: 'caption' | 'location' | 'hashtag' | 'legacy'
@@ -21,8 +25,14 @@ export type Shop = {
   status: ShopStatus
   statusCheckedAt: string | null
   statusNote: string | null
-  /** 投稿写真（public/images/shops/<id>.webp）。無い店は null */
+  /** 営業状況の確認に使った情報源URL */
+  sourceUrl: string | null
+  /** メイン画像（public/images/shops/<id>.webp、4:3統一加工済み） */
   photo: string | null
-  /** 投稿キャプションをもとに整えた紹介文（段落は空行区切り） */
-  article: string | null
+  /** 一行キャッチコピー */
+  catch: string | null
+  /** 紹介コラム（段落の配列） */
+  column: string[]
+  /** つむけん本人のコメント（推敲済み） */
+  comment: string | null
 }

@@ -3,79 +3,70 @@ import type { Shop } from '~/types/shop'
 
 const props = defineProps<{ shop: Shop }>()
 
-const statusLabel = computed(() => {
-  if (props.shop.status === 'open') return '営業確認済み'
-  if (props.shop.status === 'closed') return '閉店'
-  return '営業未確認'
+const kicker = computed(() => {
+  const parts = [...props.shop.areas.slice(0, 2), ...props.shop.genres.slice(0, 2)]
+  return parts.join('　/　')
 })
 
-const excerpt = computed(() => {
-  const first = (props.shop.article ?? '').split(/\n{2,}/)[1] ?? (props.shop.article ?? '').split(/\n{2,}/)[0] ?? ''
-  return first.length > 90 ? `${first.slice(0, 90)}…` : first
-})
+const excerpt = computed(() => props.shop.column[0] ?? '')
 
-const searchUrl = computed(() => {
-  const q = encodeURIComponent(`${props.shop.name} ${props.shop.areas[0] ?? ''} 営業時間`)
-  return `https://www.google.com/search?q=${q}`
-})
-
-const mapsUrl = computed(() => {
-  const q = encodeURIComponent(props.shop.address ?? `${props.shop.name} ${props.shop.areas[0] ?? ''}`)
-  return `https://www.google.com/maps/search/?api=1&query=${q}`
+const visitLabel = computed(() => {
+  if (!props.shop.lastVisit) return '旧つむログ掲載店'
+  const [y, m] = props.shop.lastVisit.split('-')
+  const base = `${y}年${Number(m)}月に訪問`
+  return props.shop.visitCount > 1 ? `${base}・全${props.shop.visitCount}回` : base
 })
 </script>
 
 <template>
-  <article class="overflow-hidden rounded-2xl border border-amber-900/10 bg-white shadow-sm">
-    <NuxtLink v-if="shop.photo" :to="`/shops/${shop.id}`" class="block">
-      <img :src="shop.photo" :alt="`${shop.name}の投稿写真`" loading="lazy" class="aspect-[16/10] w-full object-cover">
-    </NuxtLink>
-    <div class="p-4">
-    <div class="flex items-start justify-between gap-3">
-      <h2 class="text-lg font-bold leading-snug">
-        <NuxtLink :to="`/shops/${shop.id}`" class="hover:text-amber-800 hover:underline">{{ shop.name }}</NuxtLink>
-      </h2>
+  <article class="shop-card group flex flex-col overflow-hidden rounded-xl bg-card shadow-[0_1px_2px_rgba(38,32,26,0.06),0_10px_30px_-18px_rgba(38,32,26,0.35)] ring-1 ring-line transition-shadow hover:shadow-[0_2px_4px_rgba(38,32,26,0.08),0_18px_40px_-18px_rgba(38,32,26,0.45)]">
+    <NuxtLink :to="`/shops/${shop.id}`" class="relative block overflow-hidden">
+      <img
+        v-if="shop.photo"
+        :src="shop.photo"
+        :alt="`${shop.name}の料理写真`"
+        loading="lazy"
+        width="960"
+        height="720"
+        class="aspect-[4/3] w-full object-cover"
+        :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
+      >
       <span
-        class="shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold"
-        :class="{
-          'bg-emerald-100 text-emerald-800': shop.status === 'open',
-          'bg-stone-200 text-stone-600': shop.status === 'unknown',
-          'bg-red-100 text-red-800': shop.status === 'closed',
-        }"
-      >{{ statusLabel }}</span>
-    </div>
+        v-if="shop.status === 'closed'"
+        class="absolute left-3 top-3 rounded-sm bg-ink/85 px-2 py-1 text-[11px] font-bold tracking-[0.2em] text-paper"
+      >閉店</span>
+      <span
+        v-else-if="shop.status === 'unknown'"
+        class="absolute left-3 top-3 rounded-sm bg-paper/90 px-2 py-1 text-[11px] font-bold tracking-[0.14em] text-ink-soft"
+      >営業未確認</span>
+      <span class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-ink/35 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
+    </NuxtLink>
 
-    <p class="mt-1 text-sm text-stone-600">
-      <span v-if="shop.areas.length">📍 {{ shop.areas.join('・') }}</span>
-      <span v-if="shop.genres.length">　🍽 {{ shop.genres.join('・') }}</span>
-    </p>
-    <p v-if="shop.address" class="mt-1 text-xs text-stone-500">{{ shop.address }}</p>
-    <p v-if="shop.statusNote" class="mt-1 text-xs text-emerald-700">{{ shop.statusNote }}</p>
-    <p v-if="excerpt" class="mt-2 text-sm leading-relaxed text-stone-700">{{ excerpt }}</p>
+    <div class="flex flex-1 flex-col p-5">
+      <p v-if="kicker" class="text-[11px] font-bold tracking-[0.22em] text-kin">
+        {{ kicker }}
+      </p>
+      <h2 class="mt-1.5 font-serif text-[1.35rem] font-bold leading-snug">
+        <NuxtLink :to="`/shops/${shop.id}`" class="transition-colors hover:text-shu">
+          {{ shop.name }}
+        </NuxtLink>
+      </h2>
+      <p v-if="shop.catch" class="mt-1 font-serif text-sm font-semibold leading-relaxed text-shu">
+        {{ shop.catch }}
+      </p>
+      <p v-if="excerpt" class="mt-2.5 line-clamp-3 text-sm leading-[1.85] text-ink-soft">
+        {{ excerpt }}
+      </p>
 
-    <div v-if="shop.tags.length" class="mt-2 flex flex-wrap gap-1">
-      <span v-for="tag in shop.tags.slice(0, 6)" :key="tag" class="rounded-full bg-amber-50 px-2 py-0.5 text-xs text-amber-900">
-        #{{ tag }}
-      </span>
-    </div>
-
-    <p class="mt-3 text-xs text-stone-500">
-      <template v-if="shop.lastVisit">最終訪問（投稿）: {{ shop.lastVisit }}<span v-if="shop.visitCount > 1">・{{ shop.visitCount }}回投稿</span></template>
-      <template v-else>旧つむログ掲載店</template>
-    </p>
-
-    <div class="mt-3 flex flex-wrap gap-2 text-sm">
-      <a
-        v-if="shop.visits[0]?.url"
-        :href="shop.visits[0].url"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="rounded-full bg-amber-700 px-3 py-1.5 font-semibold text-white"
-      >Instagram投稿</a>
-      <a :href="mapsUrl" target="_blank" rel="noopener noreferrer" class="rounded-full border border-amber-700 px-3 py-1.5 font-semibold text-amber-800">地図</a>
-      <a :href="searchUrl" target="_blank" rel="noopener noreferrer" class="rounded-full border border-stone-300 px-3 py-1.5 text-stone-700">営業時間を調べる</a>
-      <NuxtLink :to="`/shops/${shop.id}`" class="rounded-full border border-amber-700 px-3 py-1.5 font-semibold text-amber-800">記事を読む</NuxtLink>
-    </div>
+      <div class="mt-auto flex items-center justify-between gap-3 pt-4">
+        <span class="text-xs tracking-wider text-ink-faint">{{ visitLabel }}</span>
+        <NuxtLink
+          :to="`/shops/${shop.id}`"
+          class="shrink-0 text-sm font-bold text-ink underline decoration-kin decoration-2 underline-offset-4 transition-colors hover:text-shu hover:decoration-shu"
+        >
+          記事を読む
+        </NuxtLink>
+      </div>
     </div>
   </article>
 </template>
