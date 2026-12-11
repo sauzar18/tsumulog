@@ -24,6 +24,11 @@
               飲み会パーティーゲーム ドパゲー
             </a>
           </p>
+          <p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdo9daMSgcHSzdGsB9QbQKcM-cNB5uEX5FIV_ULxiFKIMF3xQ/viewform" target="_blank" rel="noopener noreferrer" class="underline-offset-4 hover:text-paper hover:underline">
+              お問い合わせ
+            </a>
+          </p>
         </div>
       </div>
       <div class="mt-10 space-y-1 border-t border-paper/15 pt-6 text-xs leading-relaxed text-paper/50">
