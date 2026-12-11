@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店434店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店433店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -2510,16 +2510,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/233",
-   "title": "十四代焼酎（軽井沢）| つむログ",
-   "type": "restaurant",
-   "area": "軽井沢",
-   "genres": [
-    "バー"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/234",
    "title": "和牛の神様（渋谷）| つむログ",
    "type": "restaurant",
@@ -2744,13 +2734,13 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/255",
-   "title": "暴れ牛 新宿三丁目店（新宿三丁目）| つむログ",
+   "title": "肉ダイニング 暴れ牛 新宿三丁目店（新宿三丁目）| つむログ",
    "type": "restaurant",
    "area": "新宿三丁目",
    "genres": [
-    "寿司",
     "居酒屋",
-    "バー"
+    "ステーキ",
+    "寿司"
    ],
    "status": "open"
   },
@@ -3507,15 +3497,14 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/325",
-   "title": "虎ノ門横丁（虎ノ門）| つむログ",
+   "title": "酒食堂 虎ノ門蒸留所（虎ノ門）| つむログ",
    "type": "restaurant",
    "area": "虎ノ門",
    "genres": [
-    "海鮮",
-    "カレー",
-    "韓国料理"
+    "居酒屋",
+    "バー"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/326",
