@@ -1,0 +1,4302 @@
+[
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 1,
+  "name": "居酒屋 ホドケバ",
+  "newAddress": null,
+  "note": "食べログに2026/11訪問口コミ、メニュー更新2026/11/06",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13257347/",
+  "status": "open"
+ },
+ {
+  "id": 2,
+  "name": "ゆうゆ",
+  "status": "open",
+  "note": "食べログで予約可、2026/04訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13309671/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 3,
+  "name": "大衆酒場ひので",
+  "status": "open",
+  "note": "食べログに2026/11訪問口コミと営業情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13298503/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "御料理 みかん",
+  "id": 4,
+  "name": "みかん",
+  "newAddress": null,
+  "note": "食べログに御料理 みかんとして掲載、2026/10の口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1308/A130801/13321434/",
+  "status": "open"
+ },
+ {
+  "id": 5,
+  "name": "鶏弘",
+  "status": "open",
+  "note": "食べログに2026/07訪問口コミ、公式サイト掲載。正式名はやきとり鶏弘",
+  "sourceUrl": "https://tabelog.com/tokyo/A1309/A130905/13318367/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "やきとり鶏弘",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 6,
+  "name": "セルフ飲み放題居酒屋 いっちょやってみっか 大宮店",
+  "newAddress": null,
+  "note": "ホットペッパーに2026/11/09来店の口コミあり",
+  "sourceUrl": "https://www.hotpepper.jp/strJ001185674/report/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 7,
+  "name": "花葉根",
+  "newAddress": null,
+  "note": "食べログ営業情報が2026/04に店舗更新、営業時間掲載あり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14036790/",
+  "status": "open"
+ },
+ {
+  "id": 8,
+  "name": "ごはん処一石三鳥",
+  "status": "open",
+  "note": "食べログに営業情報掲載、2026年10月1日ランチ営業開始",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13324872/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "大衆酒場 若林",
+  "id": 9,
+  "name": "大衆焼肉　若林",
+  "newAddress": null,
+  "note": "食べログに大衆酒場 若林として掲載、2026/07訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/chiba/A1202/A120201/12049692/",
+  "status": "open"
+ },
+ {
+  "id": 10,
+  "name": "ユースタンド",
+  "status": "open",
+  "note": "公式Threadsに2026年5月の営業投稿、食べログ掲載あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13286692/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 11,
+  "name": "ちいかわラーメン 豚 渋谷パルコ",
+  "newAddress": null,
+  "note": "公式に2026/12/4〜2027/2/28の期間限定メニュー告知",
+  "sourceUrl": "https://cafe.parco.jp/event/information/chiikawaramenbuta_shibuya?area=029979",
+  "status": "open"
+ },
+ {
+  "id": 12,
+  "name": "鳥たか 新宿店",
+  "status": "open",
+  "note": "公式サイトに2026.11.17付お知らせと営業時間掲載",
+  "sourceUrl": "https://toritaka-shinjuku.jp/information/archives-6513/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 13,
+  "name": "さすけ食堂",
+  "status": "open",
+  "note": "食堂百名店2026選出、2026/05訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/chiba/A1206/A120603/12014064/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "串焼きサンニイ新橋",
+  "id": 14,
+  "name": "串焼きサンニイ",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/10の口コミあり。正式名は串焼きサンニイ新橋",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13320805/",
+  "status": "open"
+ },
+ {
+  "id": 15,
+  "name": "旧ヤム邸 シモキタ荘",
+  "status": "open",
+  "note": "食べログ営業時間2026/04更新、直近訪問2026-10-26と矛盾なし",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13211142/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 16,
+  "name": "らーめん　カッパハウス",
+  "newAddress": null,
+  "note": "食べログ百名店2026選出、2026/06訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/saitama/A1106/A110601/11035922/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 17,
+  "name": "YAKITORI燃",
+  "newAddress": null,
+  "note": "食べログ公式掲載で営業時間・予約情報あり、直近来店とも矛盾なし",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13004437/",
+  "status": "open"
+ },
+ {
+  "id": 18,
+  "name": "梅乃葉",
+  "status": "open",
+  "note": "公式サイトに2026/12/11付のお知らせあり",
+  "sourceUrl": "https://umenoha.ume8.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 19,
+  "name": "萩観光ホテル",
+  "newAddress": null,
+  "note": "公式サイトに2026.11.02付お知らせ等、営業継続を確認",
+  "sourceUrl": "https://www.hagikan.com/news/",
+  "status": "open"
+ },
+ {
+  "id": 20,
+  "name": "唐戸市場",
+  "status": "open",
+  "note": "公式サイトに2026年12月のお知らせ・営業カレンダー掲載",
+  "sourceUrl": "https://www.karatoichiba.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 21,
+  "name": "三枡",
+  "newAddress": null,
+  "note": "食べログ居酒屋WEST百名店2026選出、2026/04訪問口コミ",
+  "sourceUrl": "https://tabelog.com/yamaguchi/A3502/A350201/35002350/",
+  "status": "open"
+ },
+ {
+  "id": 22,
+  "name": "手打 親鶏中華そば　綾川",
+  "status": "open",
+  "note": "2026年更新の訪問記事・営業時間掲載あり",
+  "sourceUrl": "https://www.nikobang.com/ayagawa-ebisu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 23,
+  "name": "とり澤中目黒",
+  "status": "open",
+  "note": "焼き鳥EAST百名店2026選出、2026/08訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13248473/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "とり澤",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 24,
+  "name": "エスコンフィールド北海道",
+  "newAddress": null,
+  "note": "公式サイトで2026年のグループチケット受付中",
+  "sourceUrl": "https://en.www.hkdballpark.com/corporation/esconfieldtrip2026/",
+  "status": "open"
+ },
+ {
+  "id": 25,
+  "name": "第三モッキリセンター",
+  "status": "open",
+  "note": "2026-12-10付店舗紹介記事、Yahooマップ営業中",
+  "sourceUrl": "https://syupo.com/archives/114396",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "炭火焼きリリー 新宿店",
+  "id": 26,
+  "name": "炭火焼きリリー",
+  "newAddress": null,
+  "note": "炭火焼きリリー新宿店、食べログホットレストラン2026受賞・予約受付中",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13301184/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 27,
+  "name": "inai",
+  "newAddress": null,
+  "note": "公式サイトで恵比寿の会員制和食として営業案内あり",
+  "sourceUrl": "https://inai.oreyal.jp/",
+  "status": "open"
+ },
+ {
+  "id": 28,
+  "name": "MOMO Stand Tokyo 2nd",
+  "status": "closed",
+  "note": "Rettyに閉店表示、入居施設の営業終了に伴い2026年7月31日閉店と明記",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE1/SUB106/100001789585/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "ラーメンニキ 新橋",
+  "id": 29,
+  "name": "ラーメンニキ",
+  "newAddress": null,
+  "note": "食べログにラーメンニキ 新橋として掲載、2026/12訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13305618/",
+  "status": "open"
+ },
+ {
+  "id": 30,
+  "name": "のみしろ",
+  "status": "open",
+  "note": "食べログに2026年8月訪問の口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13310220/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "ステーキライスとカレーの店 センタービーフ 中目黒店",
+  "id": 31,
+  "name": "センタービーフ",
+  "newAddress": null,
+  "note": "食べログに2026/12訪問口コミ、営業時間2026/08更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13314697/",
+  "status": "open"
+ },
+ {
+  "id": 32,
+  "name": "鮨匠一石三鳥",
+  "status": "open",
+  "note": "2026年11月22日付食べログ口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13319616/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮨匠 一石三鳥",
+  "newAddress": null
+ },
+ {
+  "id": 33,
+  "name": "ホルモンのマンモス",
+  "status": "closed",
+  "note": "食べログに「このお店は現在閉店しております」表示",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13297949/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "400℃ PIZZA SHINAGAWA",
+  "id": 34,
+  "name": "400do PIZZA TOKYO",
+  "newAddress": null,
+  "note": "エリアが品川のため品川店と判断。2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1314/A131403/13310547/",
+  "status": "open"
+ },
+ {
+  "id": 35,
+  "name": "ジンギスカンの国際秘羊館",
+  "status": "open",
+  "note": "Yahooマップ営業中、2026-11-15口コミ引用",
+  "sourceUrl": "https://map.yahoo.co.jp/v3/place/s-h6DIuJ9SE",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮨 浜はち",
+  "id": 36,
+  "name": "浜はち",
+  "newAddress": null,
+  "note": "鮨 浜はち（桜木町）、食べログ予約受付・2026/05紹介記事あり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14095265/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 37,
+  "name": "焼鳥佐田十郎恵比寿店",
+  "newAddress": "東京都渋谷区東3-26-1 丹後町ビルヂング 5F",
+  "note": "2026年3月13日に恵比寿の新住所へ移転オープンと公式発表",
+  "sourceUrl": "https://sola-japan.co.jp/information/11526/",
+  "status": "open"
+ },
+ {
+  "id": 38,
+  "name": "大吉田",
+  "status": "open",
+  "note": "食べログ営業時間をお店が2026/09に更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1308/A130802/13131601/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 39,
+  "name": "焼鳥サントラ",
+  "newAddress": null,
+  "note": "2026/04オープン、食べログに2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13321409/",
+  "status": "open"
+ },
+ {
+  "id": 40,
+  "name": "際際",
+  "status": "open",
+  "note": "食べログに2026年8月訪問の口コミ。正しい店名は銀座 際際",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130101/13309789/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "銀座 際際",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 41,
+  "name": "渋谷鉄火場",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13312347/",
+  "status": "open"
+ },
+ {
+  "id": 42,
+  "name": "にくといろ",
+  "status": "open",
+  "note": "2026/07/12投稿口コミあり（Rettyの閉店表示と矛盾するが直近口コミ優先）",
+  "sourceUrl": "https://www.ozmall.co.jp/restaurant/10168/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 43,
+  "name": "umedaya",
+  "status": "open",
+  "note": "食べログに2026/10訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13254826/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 44,
+  "name": "les aromes",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/08訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1309/A130905/13262261/",
+  "status": "open"
+ },
+ {
+  "id": 45,
+  "name": "SAKE and",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/09/27、公式サイト掲載",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130402/13293061/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 46,
+  "name": "颯爽",
+  "newAddress": null,
+  "note": "食べログに表示。2026年7月31日に閉店との情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13317604/",
+  "status": "closed"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 47,
+  "name": "ダイタリア",
+  "newAddress": null,
+  "note": "食べログ営業時間が1ヶ月前更新、予約可の掲載あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131803/13232809/",
+  "status": "open"
+ },
+ {
+  "id": 48,
+  "name": "T’astous",
+  "status": "open",
+  "note": "公式サイトに2026年7月21日11周年の記載",
+  "sourceUrl": "http://tastous.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "DRIFTWOOD BAR & GRILL（フェアモント東京）",
+  "id": 49,
+  "name": "driftwood",
+  "newAddress": null,
+  "note": "フェアモント東京公式にDRIFTWOODバー&グリルとして営業時間掲載",
+  "sourceUrl": "https://www.fairmont.com/ja/hotels/tokyo/fairmont-tokyo/dining/driftwood.restaurant.html",
+  "status": "open"
+ },
+ {
+  "id": 50,
+  "name": "にしんば",
+  "status": "open",
+  "note": "食べログ・Yahoo!マップで営業中表示、直近来店2025年12月と矛盾なし",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13007298/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "Blue Entrance Kitchen 東京中目黒店",
+  "id": 51,
+  "name": "blueentrancekitchen",
+  "newAddress": null,
+  "note": "公式サイトに東京中目黒店の営業時間掲載、2026/10の紹介記事あり",
+  "sourceUrl": "https://www.blueentrancekitchen.com/ja/locations/nakameguro/",
+  "status": "open"
+ },
+ {
+  "id": 52,
+  "name": "小昼堂カフェ",
+  "status": "open",
+  "note": "公式ニュースに冬季営業案内（直近更新）あり",
+  "sourceUrl": "https://www.gurutto-matsumoto.com/gourmet/cohiludo/news.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": "小昼堂 松本店",
+  "newAddress": null
+ },
+ {
+  "id": 53,
+  "name": "もんじゃ 竹の子",
+  "status": "open",
+  "note": "食べログに2026/06訪問口コミあり（月島）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1313/A131302/13283786/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "すし処 漁美 上野店",
+  "id": 54,
+  "name": "すし処漁火",
+  "newAddress": null,
+  "note": "御徒町近辺の同読み店はすし処 漁美（いさりび）上野店で、2025/11訪問記事あり。店名誤記の可能性",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131101/13300688/",
+  "status": "open"
+ },
+ {
+  "id": 55,
+  "name": "Alley Cats Yutenji",
+  "status": "open",
+  "note": "2026-05-08付紹介記事、食べログ営業時間掲載",
+  "sourceUrl": "https://newsnext.jp/260508-4/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ALLEY CATS YUTENJI",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮪 専門 銀座はなたれ",
+  "id": 56,
+  "name": "銀座 はなたれ",
+  "newAddress": null,
+  "note": "ホットペッパーに表示、食べログは掲載保留",
+  "sourceUrl": "https://www.hotpepper.jp/strJ001209264/",
+  "status": "closed"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 57,
+  "name": "京都おばんざい",
+  "newAddress": null,
+  "note": "店名が一般的で京都市内の該当店を特定できず、閉店情報も確認できず",
+  "sourceUrl": "",
+  "status": "unknown"
+ },
+ {
+  "id": 58,
+  "name": "小料理 奈良",
+  "status": "open",
+  "note": "奈良グルメ図鑑の店舗ページが2026.11.30更新、営業時間掲載",
+  "sourceUrl": "https://nara-gourmet.com/nara/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 59,
+  "name": "和食 ごしき",
+  "newAddress": null,
+  "note": "食べログ居酒屋EAST百名店2026選出、2026/11口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13171989/",
+  "status": "open"
+ },
+ {
+  "id": 60,
+  "name": "latinaparrilla",
+  "status": "open",
+  "note": "公式サイトに営業時間・予約案内掲載。正しい店名はLatina Parrilla",
+  "sourceUrl": "https://www.latinaparrilla.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "Latina Parrilla",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "野毛 かど平",
+  "id": 61,
+  "name": "野毛かど平",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミ",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14096135/",
+  "status": "open"
+ },
+ {
+  "id": 62,
+  "name": "だいごろう",
+  "status": "open",
+  "note": "食べログに2026/06訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13302264/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 63,
+  "name": "酒パンダ",
+  "status": "open",
+  "note": "食べログに2026/11口コミあり、営業時間2026/07更新（京都）",
+  "sourceUrl": "https://tabelog.com/kyoto/A2601/A260201/26031492/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 64,
+  "name": "乍旨司",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/10の口コミあり",
+  "sourceUrl": "https://tabelog.com/kyoto/A2601/A260203/26032870/",
+  "status": "open"
+ },
+ {
+  "id": 65,
+  "name": "おにかいたすいち",
+  "status": "open",
+  "note": "2026-07-29実食レビュー（2026-12-02更新）。正式名は鮨おにかい＋1（たすいち）",
+  "sourceUrl": "https://gourmet-travel-life.com/sushi-onikai-plus1-nakameguro/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮨おにかい＋1（たすいち）",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 66,
+  "name": "韓国料理",
+  "newAddress": null,
+  "note": "店名が一般名詞で特定不可。中目黒の韓国料理店候補は複数あり断定できない",
+  "sourceUrl": "https://magazine.tabelog.com/articles/459854",
+  "status": "unknown"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 67,
+  "name": "鮨よしかわ勝",
+  "newAddress": null,
+  "note": "公式サイト・食べログに銀座店の営業・予約情報あり、2026年11月の口コミも確認",
+  "sourceUrl": "https://sushi-yoshikawa.jp/katsu_ginza/",
+  "status": "open"
+ },
+ {
+  "id": 68,
+  "name": "オクユカシハナレ",
+  "status": "open",
+  "note": "ホットペッパーに12月の営業時間・予約掲載",
+  "sourceUrl": "https://www.hotpepper.jp/strJ004005493/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 69,
+  "name": "酒解本店",
+  "newAddress": null,
+  "note": "食べログに2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27136929/",
+  "status": "open"
+ },
+ {
+  "id": 70,
+  "name": "日本臓器製薬",
+  "status": "unknown",
+  "note": "日本臓器製薬は製薬会社名で、該当する飲食店を特定できず",
+  "sourceUrl": "https://www.mapion.co.jp/phonebook/M26038/27128/22730264463/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 71,
+  "name": "ああああ",
+  "newAddress": null,
+  "note": "2026/05/08付の訪問記事あり、裏なんばの立ち飲み",
+  "sourceUrl": "https://gourmet.gazfootball.com/blog/archives/2026/05/%e3%80%8c%e3%81%82%e3%81%82%e3%81%82%e3%81%82%e3%80%8d%ef%bc%a0%e8%a3%8f%e3%81%aa%e3%82%93%e3%81%b0-%e3%82%a8%e3%83%ac%e3%83%99%e3%83%bc%e3%82%bf%e3%83%bc%e3%82%92%e9%99%8d%e3%82%8a%e3%81%9f3%e9%9a%8e.php",
+  "status": "open"
+ },
+ {
+  "id": 72,
+  "name": "キング",
+  "status": "unknown",
+  "note": "大阪の同名候補が複数あり特定できず判断材料不足",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270204/27084204/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 73,
+  "name": "ダテダチ",
+  "status": "open",
+  "note": "食べログに2026/11訪問口コミあり（大阪・難波）",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27130878/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 74,
+  "name": "中華そば 辻",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270104/27135527/",
+  "status": "open"
+ },
+ {
+  "id": 75,
+  "name": "denda",
+  "status": "open",
+  "note": "食べログスペイン料理百名店2026選出。正式名は田田（DENDA）",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270106/27140909/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "田田（DENDA）",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 76,
+  "name": "春木屋",
+  "newAddress": null,
+  "note": "荻窪中華そば春木屋恵比寿店に2026/11訪問口コミ、荻窪本店も営業中",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13307304/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 77,
+  "name": "月。",
+  "newAddress": null,
+  "note": "食べログ公式掲載でコース・営業情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1316/A131603/13252704/",
+  "status": "open"
+ },
+ {
+  "id": 78,
+  "name": "鮨浜はち",
+  "status": "open",
+  "note": "食べログ公式営業情報・予約コース掲載",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14095265/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 79,
+  "name": "Bihotza",
+  "newAddress": null,
+  "note": "食べログスペイン料理百名店2026選出、2026/08訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140104/14057529/",
+  "status": "open"
+ },
+ {
+  "id": 80,
+  "name": "neo",
+  "status": "open",
+  "note": "2026年2〜3月の紹介記事・2026年5月の口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13262588/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 81,
+  "name": "立呑み　なぎ",
+  "newAddress": null,
+  "note": "食べログに2026/01訪問口コミ、公式サイトに2025年8月13年目の挨拶",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13160127/",
+  "status": "open"
+ },
+ {
+  "id": 82,
+  "name": "えどもんど新橋",
+  "status": "open",
+  "note": "2026年9月9日付口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13305372/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "えどもんど 新橋",
+  "newAddress": null
+ },
+ {
+  "id": 83,
+  "name": "鮨裕葉",
+  "status": "open",
+  "note": "現店名で営業中、食べログに2026/09訪問口コミあり（西麻布）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13049766/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "寿司玄（鮨裕葉）",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 84,
+  "name": "渋谷飲み放題",
+  "newAddress": null,
+  "note": "店名が一般的で候補が複数（大衆フレンチ酒場BOUILLON ESPRIT等）あり特定できず",
+  "sourceUrl": "https://www.ozmall.co.jp/restaurant/10541/dining/",
+  "status": "unknown"
+ },
+ {
+  "id": 85,
+  "name": "かに地獄",
+  "status": "open",
+  "note": "食べログホットレストラン2026受賞、ホットペッパー2026/11/11更新。正式名かに地獄 新橋",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13114768/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "かに地獄 新橋",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "KUSHI TO BUDOU 新宿",
+  "id": 86,
+  "name": "kushitobudou",
+  "newAddress": null,
+  "note": "KUSHI TO BUDOU新宿、2026/06訪問口コミ・ホットレストラン2026",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13291218/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 87,
+  "name": "お酒とビストロデリシュ",
+  "newAddress": null,
+  "note": "ホットペッパー掲載が2026/04/19更新、ネット予約可",
+  "sourceUrl": "https://www.hotpepper.jp/strJ003784971/",
+  "status": "open"
+ },
+ {
+  "id": 88,
+  "name": "鮨飛鳥",
+  "status": "open",
+  "note": "渋谷サクラステージ公式の店舗ページに営業時間掲載",
+  "sourceUrl": "https://www.shibuya-sakura-stage.com/shop/detail/?cd=000075",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "ホルモン青木 大宮駅すずらん通り店",
+  "id": 89,
+  "name": "ホルモン青木",
+  "newAddress": null,
+  "note": "食べログに大宮駅すずらん通り店として掲載、2026/06訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/saitama/A1101/A110101/11063330/",
+  "status": "open"
+ },
+ {
+  "id": 90,
+  "name": "翔び翔",
+  "status": "open",
+  "note": "Yahoo!マップに2026年9月の食べログ口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13083864/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 91,
+  "name": "地酒や もっと",
+  "newAddress": null,
+  "note": "食べログに2026/07訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1323/A132302/13155548/",
+  "status": "open"
+ },
+ {
+  "id": 92,
+  "name": "SHOUTAIAN",
+  "status": "open",
+  "note": "食べログ店舗情報更新2025/12/05、予約ページ現存",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13156252/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "肉バル SHOUTAIAN 渋谷店",
+  "newAddress": null
+ },
+ {
+  "id": 93,
+  "name": "たきした",
+  "status": "open",
+  "note": "食べログに2026/05訪問口コミあり（祐天寺）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13238823/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 94,
+  "name": "あなご",
+  "newAddress": null,
+  "note": "料理名のみで祐天寺の該当店舗を特定できず",
+  "sourceUrl": "",
+  "status": "unknown"
+ },
+ {
+  "id": 95,
+  "name": "Eureka",
+  "status": "open",
+  "note": "食べログ居酒屋EAST百名店2026選出、営業時間2日前更新。正式名EUREKA！",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13278959/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "EUREKA！（ユリーカ）",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 96,
+  "name": "かかと",
+  "newAddress": null,
+  "note": "ホットペッパー予約受付中、2025/08/22に紹介記事あり",
+  "sourceUrl": "https://www.hotpepper.jp/strJ003984295/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 97,
+  "name": "元気厨房力こぶ",
+  "newAddress": null,
+  "note": "食べログ公式掲載・営業時間あり、直近レビューも確認",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1405/A140504/14008065/",
+  "status": "open"
+ },
+ {
+  "id": 98,
+  "name": "横浜みかん",
+  "status": "open",
+  "note": "食べログに営業情報・予約掲載",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14095272/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "オモウツボ 武蔵小杉店",
+  "id": 99,
+  "name": "大衆酒場 オモウツボ",
+  "newAddress": null,
+  "note": "直近口コミあり。ただし約2か月前の口コミに区画整理で今年12月に閉まるとの記載があり閉店予定の可能性、現時点で閉店明記は未確認のため要再確認",
+  "sourceUrl": "https://maps.apple.com/place?place-id=IA826A15C8E745D2A",
+  "status": "open"
+ },
+ {
+  "id": 100,
+  "name": "痛風鍋",
+  "status": "unknown",
+  "note": "痛風鍋は料理名で店を特定できず（恵比寿かいり・FISH MARKET等が候補）",
+  "sourceUrl": "https://kai-ri.jp/ebisu/menu/course/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 101,
+  "name": "祭",
+  "newAddress": null,
+  "note": "ぐるなびで営業中表示、公式サイトに営業時間掲載",
+  "sourceUrl": "https://r.gnavi.co.jp/g138800/",
+  "status": "open"
+ },
+ {
+  "id": 102,
+  "name": "焼肉 ぼんず",
+  "status": "open",
+  "note": "食べログで忘年会予約受付中と掲載、公式予約ページ現存",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13296917/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼肉ホルモンぼんず〜絆〜 新宿本館",
+  "newAddress": null
+ },
+ {
+  "id": 103,
+  "name": "こいさご",
+  "status": "open",
+  "note": "食べログに2026/11訪問口コミあり（大井町）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1315/A131501/13274997/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "大衆酒場こいさご 大井町本店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "立食い寿司 根室花まる エキュートエディション新橋店",
+  "id": 104,
+  "name": "根室花まる",
+  "newAddress": null,
+  "note": "公式が立食い寿司根室花まるエキュートエディション新橋店の2026/6/15営業終了を告知",
+  "sourceUrl": "https://www.sushi-hanamaru.com/info/details/post_20260620.html",
+  "status": "closed"
+ },
+ {
+  "id": 105,
+  "name": "ヒルトン東京 バス停",
+  "status": "unknown",
+  "note": "飲食店名ではなくバス停・場所タグの可能性が高く、該当店舗を特定できない",
+  "sourceUrl": "https://www.navitime.co.jp/poi?node=00062511",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "中目黒 焼肉はなび",
+  "id": 106,
+  "name": "中目黒 焼肉 はなび",
+  "newAddress": null,
+  "note": "食べログに「現在閉店しております」表示",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13280399/",
+  "status": "closed"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 107,
+  "name": "赤坂 鮨 大谷",
+  "newAddress": null,
+  "note": "食べログに2月28日をもって閉店の案内、2026/02訪問口コミと掲載保留、グルカレも表示",
+  "sourceUrl": "https://tabelog.com/tokyo/A1308/A130801/13285883/",
+  "status": "closed"
+ },
+ {
+  "id": 108,
+  "name": "魚力",
+  "status": "open",
+  "note": "2026年2月16日付の紹介記事あり。正しい店名は大浜丸 魚力",
+  "sourceUrl": "https://kitakan-navi.jp/archives/242275",
+  "checkedAt": "2026-12-11",
+  "correctedName": "大浜丸 魚力",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "チャンパー 伊勢丹会館店",
+  "id": 109,
+  "name": "チャンパー 新宿伊勢丹会館 4f",
+  "newAddress": null,
+  "note": "食べログメニュー更新2026/12/03、2026/10口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13009099/",
+  "status": "open"
+ },
+ {
+  "id": 110,
+  "name": "恵比寿　鮨はつめ",
+  "status": "open",
+  "note": "食べログに2026年6月訪問の口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13295650/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 111,
+  "name": "きしもと食堂",
+  "newAddress": null,
+  "note": "食べログに営業時間掲載、2025/07の投稿情報あり",
+  "sourceUrl": "https://tabelog.com/okinawa/A4702/A470202/47000068/",
+  "status": "open"
+ },
+ {
+  "id": 112,
+  "name": "King Tacos",
+  "status": "open",
+  "note": "2026年11月4日に営業時間確認した記事あり",
+  "sourceUrl": "https://okimap.jp/2167/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "キングタコス 金武本店",
+  "newAddress": null
+ },
+ {
+  "id": 113,
+  "name": "きんぱぎんぱ",
+  "status": "open",
+  "note": "食べログ営業時間が1ヶ月前更新（北谷町）",
+  "sourceUrl": "https://tabelog.com/okinawa/A4703/A470304/47001603/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 114,
+  "name": "旬菜処びいどろ",
+  "newAddress": null,
+  "note": "食べログ居酒屋WEST百名店2026選出、2026/05訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/okinawa/A4701/A470101/47002122/",
+  "status": "open"
+ },
+ {
+  "id": 115,
+  "name": "一心たん助　目黒店",
+  "status": "open",
+  "note": "公式HPに2026年現在目黒店含む5店舗、ホットペッパー2026/11/23更新",
+  "sourceUrl": "https://isshintansuke.tokyo/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "厚切り牛タン 焼肉 一心たん助 目黒店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 116,
+  "name": "磯丸",
+  "newAddress": null,
+  "note": "すしの磯丸平和通り店・仲見世店とも公式掲載、食べログ2026/11/03更新（店舗は特定不可）",
+  "sourceUrl": "https://tabelog.com/shizuoka/A2205/A220502/22015216/",
+  "status": "open"
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 117,
+  "name": "おでん菊一",
+  "newAddress": null,
+  "note": "2026年版金沢おでん特集に掲載、食べログ営業時間も1ヶ月前更新",
+  "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_490.html",
+  "status": "open"
+ },
+ {
+  "id": 118,
+  "name": "水口食堂",
+  "status": "open",
+  "note": "食べログ営業時間を1ヶ月前に更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131102/13020182/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼肉 冷麺 てっちゃん 中目黒店",
+  "id": 119,
+  "name": "焼肉冷麺 てっちゃん 中目黒",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13260214/",
+  "status": "open"
+ },
+ {
+  "id": 120,
+  "name": "やまに水産",
+  "status": "open",
+  "note": "公式サイトに2026年11月10日の更新・営業案内",
+  "sourceUrl": "https://yamanisuisan.com/toujinbou/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 121,
+  "name": "味の王様",
+  "newAddress": null,
+  "note": "Yahoo!マップで営業中表示、2026/11の口コミあり",
+  "sourceUrl": "https://map.yahoo.co.jp/v3/place/7ORHJlJ68lQ",
+  "status": "open"
+ },
+ {
+  "id": 122,
+  "name": "アンカラ",
+  "status": "open",
+  "note": "公式サイトで道玄坂店・宮益坂店とも営業時間掲載（来店店舗は特定できず）",
+  "sourceUrl": "https://www.ankara.jp/dogenzaka/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 123,
+  "name": "本田商店",
+  "status": "open",
+  "note": "食べログに2026/12訪問口コミあり（中目黒）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13279939/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼鳥酒場 本田商店 中目黒",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 124,
+  "name": "ジンギスカン",
+  "newAddress": null,
+  "note": "料理名のみで新宿の該当店舗を特定できず候補多数",
+  "sourceUrl": "",
+  "status": "unknown"
+ },
+ {
+  "id": 125,
+  "name": "sushi",
+  "status": "unknown",
+  "note": "店名が一般名詞のみで横浜の該当店舗を特定できない",
+  "sourceUrl": "https://tabelog.com/kanagawa/rstLst/sushi/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "酒処 いたや",
+  "id": 126,
+  "name": "酒処いたや",
+  "newAddress": null,
+  "note": "公式Instagramを2026年12月9日に確認した情報あり、営業時間掲載",
+  "sourceUrl": "https://umaiyonekoko.jp/shop/itaya-yokohama",
+  "status": "open"
+ },
+ {
+  "id": 127,
+  "name": "魚貞",
+  "status": "open",
+  "note": "食べログ営業時間が2026/04更新、予約可",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131807/13053980/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 128,
+  "name": "北海道&沖縄酒場【シブネコ】",
+  "status": "open",
+  "note": "2026年1月2日投稿の訪問口コミあり（移転は2022年で訪問前）",
+  "sourceUrl": "https://teriyaki.me/shops/8588",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮨処 一石三鳥",
+  "id": 129,
+  "name": "一石三鳥",
+  "newAddress": null,
+  "note": "食べログコース更新2026/12/09、直前予約コース掲載中",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13294162/",
+  "status": "open"
+ },
+ {
+  "id": 130,
+  "name": "ミツクニ",
+  "status": "unknown",
+  "note": "食べログ掲載保留で移転・閉店の事実確認ができていない旨の表示あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13241635/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼肉 ミツクニ 六本木",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 131,
+  "name": "InterContinental Yokohama Pier 8",
+  "newAddress": null,
+  "note": "公式Larboardページに2026/12/1〜のメニューと営業時間掲載",
+  "sourceUrl": "https://icyokohama-pier8.com/restaurant/larboard/",
+  "status": "open"
+ },
+ {
+  "id": 132,
+  "name": "恵比寿 今市",
+  "status": "open",
+  "note": "食べログ店舗情報が2026/10更新、2026年10月口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13238568/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 133,
+  "name": "TexMex Factory Shibuya Koen-dori",
+  "status": "open",
+  "note": "食べログ店舗ページに営業案内あり、閉店情報なし（渋谷）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13199134/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "TEXMEX FACTORY 渋谷公園通り店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "鳥よし 中目黒分店",
+  "id": 134,
+  "name": "鳥よし分店",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/11の口コミあり。正式名は鳥よし 中目黒分店",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13220997/",
+  "status": "open"
+ },
+ {
+  "id": 135,
+  "name": "鶏舎",
+  "status": "open",
+  "note": "食べログ中国料理TOKYO百名店2026選出、営業時間2026/05更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131705/13007279/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "三茶 貝介",
+  "id": 136,
+  "name": "貝介",
+  "newAddress": null,
+  "note": "三茶貝介、2026/08/31訪問レポートあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13278342/",
+  "status": "open"
+ },
+ {
+  "id": 137,
+  "name": "赤鬼",
+  "status": "open",
+  "note": "2026年1月店舗紹介記事と2026/8訪問口コミあり",
+  "sourceUrl": "https://syupo.com/archives/102594",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 138,
+  "name": "キミニアイタクナルカラ",
+  "status": "open",
+  "note": "食べログ ホットレストラン2026受賞店として掲載",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140101/14093540/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ネオ和食居酒屋 君に会いたくなるから。横浜店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 139,
+  "name": "正ちゃん",
+  "newAddress": null,
+  "note": "食べログに2026/07訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131102/13010507/",
+  "status": "open"
+ },
+ {
+  "id": 140,
+  "name": "Asakusa",
+  "status": "unknown",
+  "note": "Asakusaは地名のみで該当店を特定できず",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131102/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 141,
+  "name": "日本のお酒と馬肉料理　うまえびす",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13188572/",
+  "status": "open"
+ },
+ {
+  "id": 142,
+  "name": "バルデオピンチョ",
+  "status": "open",
+  "note": "2026/11訪問口コミあり",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE665/SUB2002/100001574337/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "バル デ オピンチョ",
+  "newAddress": null
+ },
+ {
+  "id": 143,
+  "name": "酒と焼肉 ニュートミー",
+  "status": "open",
+  "note": "食べログに2026/07訪問口コミあり（恵比寿）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13281629/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "恵比寿焼肉 酒と焼肉ニュートミー",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 144,
+  "name": "calore",
+  "newAddress": null,
+  "note": "食べログ掲載、メニュー更新2026/10/31、2026/10の口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1313/A131303/13279572/",
+  "status": "open"
+ },
+ {
+  "id": 145,
+  "name": "sqall",
+  "status": "open",
+  "note": "2026-01-11付紹介記事、食べログ・ホットペッパー掲載",
+  "sourceUrl": "https://tokyogourmet3.com/sqall/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 146,
+  "name": "立ち飲み居酒屋 ますらお",
+  "newAddress": null,
+  "note": "食べログ立ち飲み百名店2025選出、2026/11/15口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1313/A131303/13178222/",
+  "status": "open"
+ },
+ {
+  "id": 147,
+  "name": "魚寅本店",
+  "status": "open",
+  "note": "食べログ営業情報を店舗が2025/12更新、年末年始休業案内あり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140101/14006982/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 148,
+  "name": "焼きとん まるや",
+  "status": "open",
+  "note": "Rettyに2025/3訪問口コミ、店舗掲載継続中",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE7/SUB703/100001180749/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 149,
+  "name": "魚屋豪椀",
+  "newAddress": null,
+  "note": "食べログコース更新2026/10/15、2026/05訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13059750/",
+  "status": "open"
+ },
+ {
+  "id": 150,
+  "name": "萬太郎ジュニア",
+  "status": "open",
+  "note": "公式サイトに営業案内、ホットペッパー2025年7月更新。正しい店名は萬太郎 Jr.",
+  "sourceUrl": "https://mantaro-jr.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "萬太郎 Jr.",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "もつ焼 でん アメ横店",
+  "id": 151,
+  "name": "もつ焼きでん",
+  "newAddress": null,
+  "note": "上野アメ横店、食べログに2026/07訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131101/13256728/",
+  "status": "open"
+ },
+ {
+  "id": 152,
+  "name": "yourdining",
+  "status": "open",
+  "note": "食べログ店舗関係者公開情報・予約可として掲載",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131813/13282487/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "your dining",
+  "newAddress": null
+ },
+ {
+  "id": 153,
+  "name": "焼肉バズーカf",
+  "status": "open",
+  "note": "食べログ ホットレストラン2026受賞（西新宿）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13248269/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼肉バズーカF",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "Aburi TORA 熟成鮨と炙り鮨 二子玉川店",
+  "id": 154,
+  "name": "九州寿司寿司虎",
+  "newAddress": null,
+  "note": "旧店名九州寿司 寿司虎、現店名Aburi TORA熟成鮨と炙り鮨二子玉川店として営業、2026/10メニュー更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131708/13238180/",
+  "status": "open"
+ },
+ {
+  "id": 155,
+  "name": "Parlor Green Apple",
+  "status": "unknown",
+  "note": "食べログ掲載保留（運営状況確認できず）、公式ブログ最終更新2025-01-25。閉店の明記は確認できず",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13286101/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "PARLOR GREEN APPLE",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "#ヒロキヤ六本木",
+  "id": 156,
+  "name": "＃ヒロキヤ六本木",
+  "newAddress": null,
+  "note": "食べログ2026/11/09メニュー更新、12/11空席案内あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13283501/",
+  "status": "open"
+ },
+ {
+  "id": 157,
+  "name": "Okinawa Soba Eibun",
+  "status": "open",
+  "note": "2026年11月確認の営業時間・予約案内掲載",
+  "sourceUrl": "https://konomachi-note.jp/en/guides/eat-okinawa-soba-naha/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 158,
+  "name": "第一牧志公設市場",
+  "status": "open",
+  "note": "公式サイトに2026.12.01付のお知らせあり",
+  "sourceUrl": "https://www.makishi-public-market.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "那覇市第一牧志公設市場",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 159,
+  "name": "大安丸",
+  "newAddress": null,
+  "note": "食べログ営業時間2026/03更新、2026/04訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/okinawa/A4701/A470101/47001501/",
+  "status": "open"
+ },
+ {
+  "id": 160,
+  "name": "ゆうなんぎい沖縄",
+  "status": "open",
+  "note": "食べログに2026年10月訪問の口コミ。正しい店名はゆうなんぎい",
+  "sourceUrl": "https://tabelog.com/okinawa/A4701/A470101/47000017/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ゆうなんぎい",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 161,
+  "name": "じまんや 那覇店",
+  "newAddress": null,
+  "note": "食べログホットレストラン2026受賞、2026/02訪問口コミ",
+  "sourceUrl": "https://tabelog.com/okinawa/A4701/A470101/47009534/",
+  "status": "open"
+ },
+ {
+  "id": 162,
+  "name": "Clandestino",
+  "status": "open",
+  "note": "2026.08.18付訪問記事あり",
+  "sourceUrl": "https://italianity.jp/lifestyle/food/italiainjapan_clandestino-2",
+  "checkedAt": "2026-12-11",
+  "correctedName": "Clandestino 41",
+  "newAddress": null
+ },
+ {
+  "id": 163,
+  "name": "JAM17 Dining",
+  "status": "open",
+  "note": "食べログに2026/07訪問口コミあり（歌舞伎町タワー）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13284073/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "JAM17 DINING",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 164,
+  "name": "AMPM",
+  "newAddress": null,
+  "note": "野毛のAMPM、食べログメニュー更新2026/10/04",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14083825/",
+  "status": "open"
+ },
+ {
+  "id": 165,
+  "name": "暴飲暴食",
+  "status": "open",
+  "note": "2026-01-28訪問レビュー、食べログ予約受付中。正式名は中目黒 大衆焼肉 暴飲暴食",
+  "sourceUrl": "https://penguindays.hatenablog.com/entry/2026/01/28/190000",
+  "checkedAt": "2026-12-11",
+  "correctedName": "中目黒 大衆焼肉 暴飲暴食",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 166,
+  "name": "木の花",
+  "newAddress": null,
+  "note": "食べログ営業情報をお店が2026/01に更新、予約可",
+  "sourceUrl": "https://tabelog.com/saitama/A1101/A110101/11002166/",
+  "status": "open"
+ },
+ {
+  "id": 167,
+  "name": "まんまじぃま",
+  "status": "open",
+  "note": "杉並区公式ページ2026年11月16日更新に営業時間掲載、2026年秋の口コミもあり",
+  "sourceUrl": "https://www.city.suginami.tokyo.jp/s104/789.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 168,
+  "name": "三政",
+  "status": "open",
+  "note": "食べログ焼き鳥EAST百名店2026選出",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13001520/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "MOMO Stand Tokyo",
+  "id": 169,
+  "name": "momostandtokyo",
+  "newAddress": null,
+  "note": "食べログアジア・エスニックTOKYO百名店2026選出、2026/10訪問情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130703/13288199/",
+  "status": "open"
+ },
+ {
+  "id": 170,
+  "name": "Hatcoffee",
+  "status": "open",
+  "note": "2026年9月の訪問記録・食べログ営業情報更新あり。正しい店名はHATCOFFEE",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131102/13235744/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "HATCOFFEE",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 171,
+  "name": "志婦や",
+  "newAddress": null,
+  "note": "食べログに2026/04訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131102/13042389/",
+  "status": "open"
+ },
+ {
+  "id": 172,
+  "name": "武ちゃん",
+  "status": "open",
+  "note": "2026/5訪問口コミあり",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE2/SUB201/100000014056/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 173,
+  "name": "A9",
+  "status": "open",
+  "note": "食べログに2026/08訪問口コミあり（恵比寿）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13285873/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "naturam kazuya sugiura",
+  "id": 174,
+  "name": "Naturam",
+  "newAddress": null,
+  "note": "naturam kazuya sugiuraとして営業、2026/08訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131708/13170447/",
+  "status": "open"
+ },
+ {
+  "id": 175,
+  "name": "すこぶる",
+  "status": "open",
+  "note": "食べログ2026/11訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13162719/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 176,
+  "name": "角打ち割烹 三才",
+  "newAddress": null,
+  "note": "公式サイト・食べログに営業時間と予約情報掲載、閉店情報なし",
+  "sourceUrl": "https://aonisai.jp/sansai/",
+  "status": "open"
+ },
+ {
+  "id": 177,
+  "name": "焼き鳥とワイン 源",
+  "status": "closed",
+  "note": "食べログ備考に2025年7月6日に閉店と明記、掲載保留",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13227793/dtlmenu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 178,
+  "name": "〓凪",
+  "status": "unknown",
+  "note": "2023年の紹介情報のみで直近の営業情報・閉店情報とも確認できず",
+  "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000001.000131177.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鮨 〓凪",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 179,
+  "name": "寿司とワイン　サンフランスシコ",
+  "newAddress": null,
+  "note": "食べログに2026/05訪問口コミあり、公式サイトも営業案内中",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13273223/",
+  "status": "open"
+ },
+ {
+  "id": 180,
+  "name": "新仙",
+  "status": "open",
+  "note": "2026年11月の食べログ口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13268665/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "PiNCHO! 鉄板スペイン串",
+  "id": 181,
+  "name": "ぴんちょ",
+  "newAddress": "東京都渋谷区桜丘町1-4 渋谷サクラステージ SHIBUYAサイド 1F",
+  "note": "移転：目黒店は2023/11/30閉店し渋谷サクラステージへ移転オープン、公式に2026/06のニュースあり",
+  "sourceUrl": "https://pincho.tokyo/news/",
+  "status": "open"
+ },
+ {
+  "id": 182,
+  "name": "まくら とよかつ",
+  "status": "open",
+  "note": "2026/4訪問口コミあり",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE7/SUB701/100000541004/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 183,
+  "name": "焼肉西麻布 けんしろう",
+  "status": "open",
+  "note": "食べログのコース情報更新日2026/12/11（西麻布）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1307/A130703/13184885/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "西麻布けんしろう",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 184,
+  "name": "千石寿司",
+  "newAddress": null,
+  "note": "食べログ掲載、営業時間2026/02更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1323/A132304/13071752/",
+  "status": "open"
+ },
+ {
+  "id": 185,
+  "name": "Hagakure",
+  "status": "open",
+  "note": "2026/11/11付店舗投稿引用、食べログ掲載。正式名ははがくれ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13001464/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "はがくれ",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 186,
+  "name": "すし独楽",
+  "newAddress": null,
+  "note": "公式サイト・食べログ・ホットペッパーに営業時間と予約情報掲載、閉店情報なし",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13030903/",
+  "status": "open"
+ },
+ {
+  "id": 187,
+  "name": "Igorcosy",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/11/10、営業掲載あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13263607/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "炭焼居酒場 IGOR COSY 渋谷本店",
+  "newAddress": null
+ },
+ {
+  "id": 188,
+  "name": "小料理美好",
+  "status": "closed",
+  "note": "紹介記事に2023年10月27日に閉店と明記",
+  "sourceUrl": "https://kanzo.jp/archives/859",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼鳥 伊志井",
+  "id": 189,
+  "name": "焼き鳥の伊志井",
+  "newAddress": null,
+  "note": "食べログ掲載継続、2026/09付口コミあり",
+  "sourceUrl": "https://tabelog.com/hokkaido/A0106/A010601/1021724/",
+  "status": "open"
+ },
+ {
+  "id": 190,
+  "name": "はちきょう",
+  "status": "open",
+  "note": "食べログ居酒屋EAST百名店2026選出・2026年3月メニュー更新。正しい店名は海味はちきょう 本店",
+  "sourceUrl": "https://tabelog.com/hokkaido/A0101/A010103/1003784/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "海味はちきょう 本店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "ピカンティ",
+  "id": 191,
+  "name": "Picante Soup Curry",
+  "newAddress": null,
+  "note": "公式サイトに本店営業時間掲載、2026/07更新の店舗情報あり",
+  "sourceUrl": "https://www.picante.jp/",
+  "status": "open"
+ },
+ {
+  "id": 192,
+  "name": "話食屋 ひろ志",
+  "status": "open",
+  "note": "2026/9訪問口コミあり",
+  "sourceUrl": "https://retty.me/area/PRE01/ARE164/SUB43804/100001167292/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 193,
+  "name": "もつやき大膳学芸大学",
+  "status": "open",
+  "note": "食べログ本文確認：営業時間2026/04更新、閉店表示なし（学芸大学）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13093837/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "もつやき大膳 学芸大学",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 194,
+  "name": "江ノ島",
+  "newAddress": null,
+  "note": "地名のみで該当店舗を特定できず",
+  "sourceUrl": "",
+  "status": "unknown"
+ },
+ {
+  "id": 195,
+  "name": "呑める魚屋 魚草",
+  "status": "open",
+  "note": "公式サイト2026年歳末販売、食べログ営業時間1ヶ月前更新",
+  "sourceUrl": "https://www.uokusa.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "Ironbark Grill & Bar",
+  "id": 196,
+  "name": "Ginza Six",
+  "newAddress": null,
+  "note": "GINZA SIX内のIronbark Grill & Barは食べログ表示。2024/10/29にl’atelier de otoへ業態変更との情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130101/13207470/",
+  "status": "closed"
+ },
+ {
+  "id": 197,
+  "name": "The Pig & The Lady",
+  "status": "open",
+  "note": "食べログに2026年11月からの営業時間変更を店舗が1ヶ月前に更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13240144/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 198,
+  "name": "伸喜",
+  "status": "open",
+  "note": "食べログに2026/04訪問口コミ、焼き鳥EAST百名店2026選出",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14000552/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "自由軒 難波本店",
+  "id": 199,
+  "name": "自由軒",
+  "newAddress": null,
+  "note": "難波本店は食べログに2026/12訪問口コミあり（閉店したのは天保山店で別店舗）",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27001310/",
+  "status": "open"
+ },
+ {
+  "id": 200,
+  "name": "大安",
+  "status": "open",
+  "note": "食べログに2026年9月訪問の口コミ",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270103/27010824/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 201,
+  "name": "お好み焼き酒場 O",
+  "newAddress": null,
+  "note": "食べログ店舗情報お店更新2026/09、営業時間掲載",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27110200/",
+  "status": "open"
+ },
+ {
+  "id": 202,
+  "name": "神戸牛ステーキ　彩ダイニング",
+  "status": "open",
+  "note": "ホットペッパー情報2026/10/19更新、ネット予約可",
+  "sourceUrl": "https://www.hotpepper.jp/strJ001040155/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "神戸牛ステーキ 彩ダイニング",
+  "newAddress": null
+ },
+ {
+  "id": 203,
+  "name": "田無漁港直売所",
+  "status": "open",
+  "note": "食べログに2026/05訪問口コミあり（田無）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1328/A132801/13279735/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 204,
+  "name": "煮炊屋 金菜",
+  "newAddress": null,
+  "note": "食べログ掲載保留。物件は2025年にうのはな離れ菜の花が引き継ぎ開業したと報道",
+  "sourceUrl": "https://food-stadium.com/headline/37351/2/",
+  "status": "closed"
+ },
+ {
+  "id": 205,
+  "name": "La maison d'ami 　ラ メゾン ダミ",
+  "status": "open",
+  "note": "Retty目黒フレンチ一覧（2026年11月更新）に掲載、予約可",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE13/SUB704/STAN1371/LCAT19/CAT170/PUR3/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "京華樓 本館",
+  "id": 206,
+  "name": "京華樓本館",
+  "newAddress": null,
+  "note": "食べログ2026/10/02メニュー更新、予約受付中",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140105/14001178/",
+  "status": "open"
+ },
+ {
+  "id": 207,
+  "name": "evolta",
+  "status": "open",
+  "note": "ホテル公式にレストラン営業時間掲載、食べログ店舗更新2025/12",
+  "sourceUrl": "https://www.gardenhotels.co.jp/yokohama-minatomirai-premier/restaurant/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "RISTORANTE E'VOLTA Unico Polo",
+  "newAddress": null
+ },
+ {
+  "id": 208,
+  "name": "北前そば高田屋川崎駅前店",
+  "status": "open",
+  "note": "公式サイトに店舗ページ・営業時間掲載",
+  "sourceUrl": "https://takada-ya.co.jp/shop_list/kanagawa_kawasaki/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "焼鳥 鳥美庵 新宿本店",
+  "id": 209,
+  "name": "鳥美庵",
+  "newAddress": null,
+  "note": "食べログに2026/11付口コミあり、公式サイトも営業案内中",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13235547/",
+  "status": "open"
+ },
+ {
+  "id": 210,
+  "name": "居酒屋いずみ",
+  "status": "open",
+  "note": "江戸川橋の店舗情報が直近クロールで営業時間付き掲載",
+  "sourceUrl": "https://www.lavietaste.com/en/restaurant/101625",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "激辛グルメ春祭り2023",
+  "id": 211,
+  "name": "新宿イベント",
+  "newAddress": null,
+  "note": "店舗ではなく激辛グルメ春祭り2023（2023/5/4〜5/16開催）のイベントで会期終了",
+  "sourceUrl": "https://www.fashion-press.net/news/102223",
+  "status": "closed"
+ },
+ {
+  "id": 212,
+  "name": "アジのたたき",
+  "status": "unknown",
+  "note": "料理名とみられ中野の該当店舗を特定できず",
+  "sourceUrl": "https://sakepw.com/?p=33765",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 213,
+  "name": "Chompoo",
+  "status": "open",
+  "note": "食べログのメニュー更新日2026/11/15（渋谷パルコ）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13241734/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "CHOMPOO 渋谷パルコ店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 214,
+  "name": "スタンドイン鳥",
+  "newAddress": null,
+  "note": "2024/1/14をもって閉店と明記した記事あり、食べログも掲載保留",
+  "sourceUrl": "https://ikkos-films.com/%e3%80%90%e4%ba%8c%e5%ad%90%e7%8e%89%e5%b7%9d%e3%80%91%e3%82%b9%e3%82%bf%e3%83%b3%e3%83%89%e3%82%a4%e3%83%b3%e9%b3%a5%e3%80%8c%e3%82%b9%e3%82%bf%e3%83%b3%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%81%a7/",
+  "status": "closed"
+ },
+ {
+  "id": 215,
+  "name": "とさかーな 新丸子創業本店",
+  "status": "open",
+  "note": "Yahooマップ営業中、2026-08-31食べログ口コミ。現表記はとさかーな 武蔵小杉創業本店",
+  "sourceUrl": "https://map.yahoo.co.jp/v3/place/p-ndFPKz8fI",
+  "checkedAt": "2026-12-11",
+  "correctedName": "とさかーな 武蔵小杉創業本店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "ろばた焼 北海",
+  "id": 216,
+  "name": "ろばた焼北海",
+  "newAddress": null,
+  "note": "ろばた焼北海、約5か月前の訪問ブログと予約掲載あり",
+  "sourceUrl": "https://tabelog.com/saitama/A1101/A110101/11005550/",
+  "status": "open"
+ },
+ {
+  "id": 217,
+  "name": "アテと音",
+  "status": "unknown",
+  "note": "グルカレで【休業】表示だが閉店の明記は確認できず",
+  "sourceUrl": "https://gourmet-calendar.com/restaurants/32431224",
+  "checkedAt": "2026-12-11",
+  "correctedName": "渋谷 #アテと音 酒場",
+  "newAddress": null
+ },
+ {
+  "id": 218,
+  "name": "ビーフキッチン",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/10/24",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13257752/dtlmenu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ビーフキッチン 渋谷店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "貝 刺身専門店 しらはら",
+  "id": 219,
+  "name": "しらはら野毛店",
+  "newAddress": null,
+  "note": "食べログに貝 刺身専門店 しらはらとして掲載、2026/11付口コミあり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140102/14086677/",
+  "status": "open"
+ },
+ {
+  "id": 220,
+  "name": "焼き鳥末広",
+  "status": "open",
+  "note": "野毛末廣として営業時間掲載・直近レビューあり",
+  "sourceUrl": "https://www.navitime.co.jp/poi?spot=01125-J000210415",
+  "checkedAt": "2026-12-11",
+  "correctedName": "野毛末廣",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 221,
+  "name": "貝せん",
+  "newAddress": null,
+  "note": "食べログに2026/12訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1319/A131904/13191955/",
+  "status": "open"
+ },
+ {
+  "id": 222,
+  "name": "恵比寿食堂 美星 - ビスタ",
+  "status": "open",
+  "note": "じゃらん情報更新日2026年06月14日",
+  "sourceUrl": "https://www.jalan.net/gourmet/grm_foomoojH000437484/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "恵比寿食堂 美星",
+  "newAddress": null
+ },
+ {
+  "id": 223,
+  "name": "NYU",
+  "status": "open",
+  "note": "2025/10/5に改装・改名リニューアル、2026/04訪問口コミあり（中目黒）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13131135/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "nyuly（NYU）",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 224,
+  "name": "焼肉おおにし 祐天寺店",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13242327/",
+  "status": "open"
+ },
+ {
+  "id": 225,
+  "name": "零や",
+  "status": "open",
+  "note": "2026-10-17食べログ口コミ、公式予約受付。正式名は串焼きと煮野菜 下北沢の零や",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13270698/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "串焼きと煮野菜 下北沢の零や",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 226,
+  "name": "レグリエ",
+  "newAddress": null,
+  "note": "公式マダムの2026/01/03投稿で2026年3月からのコース案内あり",
+  "sourceUrl": "https://note.com/regulier_madame/n/nddc3257a0ffd",
+  "status": "open"
+ },
+ {
+  "id": 227,
+  "name": "祐天寺bob",
+  "status": "open",
+  "note": "2026年12月時点の祐天寺居酒屋紹介に営業情報掲載",
+  "sourceUrl": "https://mainichi-meguro.com/yutenji-izakaya/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "祐天寺 Bob",
+  "newAddress": null
+ },
+ {
+  "id": 228,
+  "name": "酒場浮雲",
+  "status": "closed",
+  "note": "食べログに閉店表示",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13230131/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "本牧漁亭",
+  "id": 229,
+  "name": "本牧 漁亭",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140105/14010404/",
+  "status": "open"
+ },
+ {
+  "id": 230,
+  "name": "スパイラル",
+  "status": "open",
+  "note": "渋谷円山町14-2で営業、直近情報あり",
+  "sourceUrl": "https://www.lavietaste.com/en/restaurant/63071",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 231,
+  "name": "中国名菜景徳鎮",
+  "newAddress": null,
+  "note": "食べログ中国料理EAST百名店2026選出、2026/06訪問口コミ",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140105/14000499/",
+  "status": "open"
+ },
+ {
+  "id": 232,
+  "name": "L'AS",
+  "status": "open",
+  "note": "食べログ ホットレストラン2026受賞店として掲載、公式サイト現存",
+  "sourceUrl": "https://tabelog.com/tokyo/A1306/A130602/13137097/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "L'AS MINAMIAOYAMA",
+  "newAddress": null
+ },
+ {
+  "id": 233,
+  "name": "十四代焼酎",
+  "status": "unknown",
+  "note": "検索で該当店舗を特定できず。店名自体が酒の銘柄（高木酒造「十四代」の焼酎）の可能性あり",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 234,
+  "name": "和牛の神様",
+  "newAddress": null,
+  "note": "食べログ掲載、コース更新2026/10/09",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13274874/",
+  "status": "open"
+ },
+ {
+  "id": 235,
+  "name": "Nikunomori",
+  "status": "closed",
+  "note": "原宿の肉の森はPermanently Closedと明記",
+  "sourceUrl": "https://www.instagram.com/nikunomori_harajuku/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "肉の森",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "魚三四味家 すみよし",
+  "id": 236,
+  "name": "刺盛り",
+  "newAddress": null,
+  "note": "エリア情報の魚三四味家すみよし、ホットペッパーコース2026/09/11更新",
+  "sourceUrl": "https://www.hotpepper.jp/strJ003389111/",
+  "status": "open"
+ },
+ {
+  "id": 237,
+  "name": "イチカバチカ恵比寿",
+  "status": "open",
+  "note": "食べログ営業情報を店舗が2026/06更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13198167/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "博多うどん酒場イチカバチカ 恵比寿店",
+  "newAddress": null
+ },
+ {
+  "id": 238,
+  "name": "陽ノ鳥",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/06/22",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13198082/dtlmenu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 239,
+  "name": "三茶呑場 マルコ",
+  "newAddress": null,
+  "note": "食べログに12/11空席案内・メニュー更新2026/12/03あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13176568/",
+  "status": "open"
+ },
+ {
+  "id": 240,
+  "name": "小野田商店",
+  "status": "open",
+  "note": "食べログに2026年2月来店口コミ（中目黒店。エリア表記は学芸大学と不一致）",
+  "sourceUrl": "https://s.tabelog.com/en/tokyo/A1317/A131701/13021041/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 241,
+  "name": "立呑みソルト",
+  "newAddress": null,
+  "note": "食べログに2026/08訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1323/A132305/13254049/",
+  "status": "open"
+ },
+ {
+  "id": 242,
+  "name": "佐藤商店",
+  "status": "open",
+  "note": "Yahoo!マップで営業中表示、公式サイト現存",
+  "sourceUrl": "https://map.yahoo.co.jp/v3/place/DfawHBie0Jg",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 243,
+  "name": "スナック和",
+  "status": "open",
+  "note": "食べログに2026/04訪問口コミあり（石垣島）",
+  "sourceUrl": "https://tabelog.com/okinawa/A4705/A470501/47015496/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 244,
+  "name": "ひとし 石敢當店",
+  "newAddress": null,
+  "note": "食べログ居酒屋WEST百名店2026選出、2026/11訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/okinawa/A4705/A470501/47001357/",
+  "status": "open"
+ },
+ {
+  "id": 245,
+  "name": "いこい本店",
+  "status": "open",
+  "note": "赤羽で営業時間掲載、直近クロール",
+  "sourceUrl": "https://www.lavietaste.com/en/restaurant/62014",
+  "checkedAt": "2026-12-11",
+  "correctedName": "立ち飲み いこい 本店",
+  "newAddress": null
+ },
+ {
+  "id": 246,
+  "name": "丸健水産",
+  "status": "open",
+  "note": "2025年3月記事・直近口コミで赤羽店営業中",
+  "sourceUrl": "https://topics.smt.docomo.ne.jp/amp/article/san_tatsu/trend/san_tatsu-380457",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 247,
+  "name": "日本酒と私",
+  "status": "open",
+  "note": "食べログ公式掲載で営業時間あり、2025年1月訪問記事も確認",
+  "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27075190/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 248,
+  "name": "道頓堀 Dotonbori　道頓堀川 道頓堀周辺",
+  "status": "open",
+  "note": "店舗ではなく観光地・遊歩道（とんぼりリバーウォーク）として現存",
+  "sourceUrl": "https://osaka-info.jp/spot/tombori-riverwalk/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "道頓堀",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 249,
+  "name": "ROKU KYOTO, LXR Hotels & Resorts",
+  "newAddress": null,
+  "note": "公式サイトに2026.12.11付お知らせ等、営業継続を確認",
+  "sourceUrl": "https://www.rokukyoto.com/",
+  "status": "open"
+ },
+ {
+  "id": 250,
+  "name": "博多長浜ラーメン みよし",
+  "status": "open",
+  "note": "京都・木屋町で2026年10月訪問レビューあり",
+  "sourceUrl": "https://restaurantguru.jp/Hakata-Nagahama-Ramen-Miyoshi-Kyoto/reviews/8",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 251,
+  "name": "おにかい",
+  "newAddress": null,
+  "note": "食べログに2026/11訪問口コミ",
+  "sourceUrl": "https://tabelog.com/kyoto/A2601/A260201/26002004/",
+  "status": "open"
+ },
+ {
+  "id": 252,
+  "name": "八坂神社",
+  "status": "unknown",
+  "note": "神社名でカフェ店舗を特定できず判断材料不足",
+  "sourceUrl": "https://kanegasakigu.jp/sanpo/053.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 253,
+  "name": "鶴清",
+  "status": "open",
+  "note": "Leaf KYOTO 2026.2.25記事に2026年川床営業予定の記載（京都・鴨川）",
+  "sourceUrl": "https://www.leafkyoto.net/store/210427_tsuruse/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 254,
+  "name": "ブーミン",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/05訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1305/A130501/13008944/",
+  "status": "open"
+ },
+ {
+  "id": 255,
+  "name": "食べ飲み放題",
+  "status": "unknown",
+  "note": "店名でなく業態名のため特定不可（新宿・ユッケ等の候補複数）",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 256,
+  "name": "大衆酒場 牡蠣る。 赤坂店",
+  "status": "open",
+  "note": "2026年12月からの席予約受付・営業時間掲載",
+  "sourceUrl": "https://www.kkday.com/en-ph/product/204630",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 257,
+  "name": "丸万",
+  "status": "open",
+  "note": "鳥料理百名店2025選出、2026年8月時点の営業情報あり",
+  "sourceUrl": "https://tabelog.com/miyazaki/A4501/A450101/45000079/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "丸万焼鳥本店",
+  "newAddress": null
+ },
+ {
+  "id": 258,
+  "name": "二刀流 博多＆久留米",
+  "status": "open",
+  "note": "食べログ営業時間を2026/08に更新",
+  "sourceUrl": "https://tabelog.com/kumamoto/A4301/A430101/43004745/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "継ぎ足しとんこつ 二刀流",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 259,
+  "name": "熊本ホルモン",
+  "newAddress": null,
+  "note": "食べログ熊本市焼肉予約人気ランキング2026/12/11更新に掲載",
+  "sourceUrl": "https://tabelog.com/kumamoto/A4301/A430101/43001753/",
+  "status": "open"
+ },
+ {
+  "id": 260,
+  "name": "炭火・焼き鳥 鶫 熊本店",
+  "status": "open",
+  "note": "熊本新市街でActive・営業時間掲載",
+  "sourceUrl": "https://akr2505863639.owst.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "佐世保バーガー BigMan 佐世保ダイニング店",
+  "id": 261,
+  "name": "ビッグマン佐世保ダイニング",
+  "newAddress": null,
+  "note": "公式サイトで佐世保ダイニング店含む4店舗営業中と掲載",
+  "sourceUrl": "https://www.sasebo-bigman.jp/pages/access",
+  "status": "open"
+ },
+ {
+  "id": 262,
+  "name": "佐世保庶民の料亭 ささいずみ",
+  "status": "open",
+  "note": "公式サイトに2026年8月31日付営業お知らせあり",
+  "sourceUrl": "https://sasaizumi.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "庶民の料亭 ささいずみ",
+  "newAddress": null
+ },
+ {
+  "id": 263,
+  "name": "鳥きん",
+  "status": "open",
+  "note": "食べログに2026/05訪問口コミあり（佐世保）",
+  "sourceUrl": "https://tabelog.com/nagasaki/A4202/A420201/42000705/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鳥きん 本店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 264,
+  "name": "蘇州林ちゃんぽん店",
+  "newAddress": null,
+  "note": "食べログ掲載、2026/10訪問口コミあり（オープン日2026/4/24表記、移転再開の可能性は未確認）",
+  "sourceUrl": "https://tabelog.com/nagasaki/A4201/A420101/42015443/",
+  "status": "open"
+ },
+ {
+  "id": 265,
+  "name": "みますや",
+  "status": "open",
+  "note": "2026年11月最新情報として営業時間掲載",
+  "sourceUrl": "https://tokyolucci.jp/kanda-izakaya",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 266,
+  "name": "激辛グルメ祭り",
+  "status": "unknown",
+  "note": "イベント名で店舗特定不可",
+  "sourceUrl": "https://www.walkerplus.com/event/ar0313e438089/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 267,
+  "name": "産直かきと炉端焼 恵比寿牡蠣ツバ",
+  "status": "open",
+  "note": "公式サイト新着情報が2026年11月15日更新",
+  "sourceUrl": "https://kaki-tsubata.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "産直かきと炉端焼 恵比寿 牡蠣ツ端",
+  "newAddress": null
+ },
+ {
+  "id": 268,
+  "name": "俺の魚を食ってみろ 西新宿店",
+  "status": "open",
+  "note": "ホットペッパーに営業時間・ネット予約掲載",
+  "sourceUrl": "https://www.hotpepper.jp/strJ004698007/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "海底撈火鍋 新宿店",
+  "id": 269,
+  "name": "海底撈火鍋",
+  "newAddress": null,
+  "note": "新宿店が食べログホットレストラン2026受賞、ランチメニュー更新2026/07/31",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13213528/",
+  "status": "open"
+ },
+ {
+  "id": 270,
+  "name": "梅の花",
+  "status": "unknown",
+  "note": "チェーンは営業中だが訪問店舗（支店）が特定できず",
+  "sourceUrl": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS4=6343271",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 271,
+  "name": "串カツぼっちゃんと恵比寿",
+  "newAddress": null,
+  "note": "食べログに2026/07訪問口コミ",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13186897/",
+  "status": "open"
+ },
+ {
+  "id": 272,
+  "name": "なかめのてっぺん",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/11/28",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13031351/dtlmenu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "なかめのてっぺん 本店",
+  "newAddress": null
+ },
+ {
+  "id": 273,
+  "name": "青葉おでん街",
+  "status": "open",
+  "note": "入力名は通り名で実際の店は青葉おでん街内の「お茶々」。2026/01訪問口コミあり（静岡）",
+  "sourceUrl": "https://tabelog.com/shizuoka/A2201/A220101/22042089/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "お茶々",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "Äta 虎ノ門",
+  "id": 274,
+  "name": "Äta",
+  "newAddress": null,
+  "note": "Äta虎ノ門として営業、食べログメニュー更新2026/10/22",
+  "sourceUrl": "https://tabelog.com/tokyo/A1308/A130802/13247757/",
+  "status": "open"
+ },
+ {
+  "id": 275,
+  "name": "立喰い処 ちょこっと寿し",
+  "status": "open",
+  "note": "すすきので営業、2026/11/25情報",
+  "sourceUrl": "https://ekitan.com/local-info/gourmet/spot/spid-4e6579a1d49611e73d4f74dad720c1fc",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 276,
+  "name": "小樽運河",
+  "status": "open",
+  "note": "観光地。2026年11月〜2027年1月のライトアップ・クルーズ運航案内あり",
+  "sourceUrl": "https://hokkai-matsuri.jp/415.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 277,
+  "name": "麺屋 雪風",
+  "status": "open",
+  "note": "公式サイトにすすきの店等の営業時間掲載、2026年9月確認情報あり",
+  "sourceUrl": "https://menyayukikaze.com/shop/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 278,
+  "name": "さかなとお酒 うぉんたな",
+  "status": "open",
+  "note": "食べログ営業時間をお店が2026/05に更新",
+  "sourceUrl": "https://tabelog.com/hokkaido/A0101/A010103/1055522/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "酒場 ソレデモヤッパリ",
+  "id": 279,
+  "name": "酒場ソレデモヤッパリ",
+  "newAddress": null,
+  "note": "食べログに2026/09訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/hokkaido/A0101/A010103/1069006/",
+  "status": "open"
+ },
+ {
+  "id": 280,
+  "name": "せいすスタンド",
+  "status": "open",
+  "note": "札幌でActive・営業時間掲載",
+  "sourceUrl": "https://seis-stand.gorp.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "札幌二条市場大磯",
+  "id": 281,
+  "name": "大磯",
+  "newAddress": null,
+  "note": "2026/04店内リニューアル告知、メニュー更新2026/11/27",
+  "sourceUrl": "https://tabelog.com/hokkaido/A0101/A010103/1035973/",
+  "status": "open"
+ },
+ {
+  "id": 282,
+  "name": "下町バル ながおか屋",
+  "status": "open",
+  "note": "食べログ ホットレストラン2026受賞店、公式予約案内現存",
+  "sourceUrl": "https://tabelog.com/tokyo/A1311/A131101/13090654/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 283,
+  "name": "ツキ　シュール　ラメール",
+  "status": "open",
+  "note": "食べログに2026/06訪問口コミあり（竹芝）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1314/A131401/13049738/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 284,
+  "name": "焼鳥つかだ",
+  "status": "open",
+  "note": "2026年の中目黒焼鳥ガイドに営業店として掲載",
+  "sourceUrl": "https://companyinterviews.com/gourmet/yakitorinakameguro-81011/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 285,
+  "name": "大衆酒場レインカラー",
+  "status": "open",
+  "note": "直近の来店投稿・店舗一覧に学芸大学店が掲載",
+  "sourceUrl": "https://www.lemon8-app.com/discover/%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%A9%E3%83%BC?region=jp",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 286,
+  "name": "鳥金",
+  "status": "open",
+  "note": "下北沢のとり金 the2ndが営業時間掲載（同店と推定）",
+  "sourceUrl": "https://www.navitime.co.jp/around/category/poi?node=00000997&category=0305029002",
+  "checkedAt": "2026-12-11",
+  "correctedName": "とり金 the2nd",
+  "newAddress": null
+ },
+ {
+  "id": 287,
+  "name": "下北グレイヴィ餃子",
+  "status": "open",
+  "note": "2026年5月投稿のレビューと食べログ営業掲載あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13203917/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 288,
+  "name": "はじけました",
+  "status": "closed",
+  "note": "恵比寿店がPermanently Closedと明記",
+  "sourceUrl": "https://meta.ai?place_id=991446165392738",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 289,
+  "name": "五本木カフェ",
+  "newAddress": null,
+  "note": "同住所（目黒区五本木2-15-12）は現在UCC（祐天寺コミュニティセンター）運営と案内され、五本木カフェの直近営業情報も閉店明記も確認できず判断保留",
+  "sourceUrl": "http://utenjicc.co.jp/ucc/",
+  "status": "unknown"
+ },
+ {
+  "id": 290,
+  "name": "くまちゃん温泉",
+  "status": "open",
+  "note": "渋谷店が営業中、2026/12/11更新情報あり",
+  "sourceUrl": "https://hamoni.jp/area/tokyo/shibuya/shibuya/shops/nabe",
+  "checkedAt": "2026-12-11",
+  "correctedName": "北海道めんこい くまちゃん温泉 渋谷店",
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 291,
+  "name": "ハタハタ屋敷",
+  "newAddress": null,
+  "note": "食べログコース更新2026/11/26",
+  "sourceUrl": "https://tabelog.com/tokyo/A1301/A130102/13118104/",
+  "status": "open"
+ },
+ {
+  "id": 292,
+  "name": "まぐろとさば。中目黒",
+  "status": "open",
+  "note": "公式予約ページでネット予約受付・営業時間掲載",
+  "sourceUrl": "https://magurotosaba-nakame.owst.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "まぐろとさば。 中目黒",
+  "newAddress": null
+ },
+ {
+  "id": 293,
+  "name": "Shibuya Toriburan - Chicken Cuisine and Casual Wine",
+  "status": "open",
+  "note": "食べログに2026/06訪問口コミあり（渋谷）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13212940/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "渋谷 鳥ぶらん",
+  "newAddress": null
+ },
+ {
+  "id": 294,
+  "name": "熊の焼鳥中目黒",
+  "status": "open",
+  "note": "直近の紹介記事で営業時間・完全予約制を掲載",
+  "sourceUrl": "https://www.lemon8-app.com/discover/%E4%B8%AD%E7%9B%AE%E9%BB%92%20%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%83%87%E3%83%BC%E3%83%88?region=jp",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 295,
+  "name": "サンセットクルーズ",
+  "status": "unknown",
+  "note": "クルーズの一般名称で特定の店・運航を特定できず",
+  "sourceUrl": "https://guest.klook.com/en-US/activity/8948-tokyo-bay-sunset-cruise-tokyo/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 296,
+  "name": "下北沢で酒とチーズと激辛料理",
+  "status": "unknown",
+  "note": "下北沢はしご酒イベント（2026年2月開催）で単一店舗でない",
+  "sourceUrl": "https://adv.tokyo-np.co.jp/prtimes/article111857/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 297,
+  "name": "タルタルnuma 渋谷",
+  "status": "closed",
+  "note": "食べログ【閉店】表示、2022年12月22日をもって閉店と明記",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13268704/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "タルタルNUMA",
+  "newAddress": null
+ },
+ {
+  "id": 298,
+  "name": "スペイン料理 パブロ",
+  "status": "open",
+  "note": "食べログ百名店2026選出・営業中（中目黒）",
+  "sourceUrl": "https://joinpearl.co/restaurants/tokyo/spanish-ryouri-pablo",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "BOUCHERIE AmiaBras",
+  "id": 299,
+  "name": "AmiaBras",
+  "newAddress": null,
+  "note": "食べログメニュー更新2026/11/09、2026/05訪問口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13193068/",
+  "status": "open"
+ },
+ {
+  "id": 300,
+  "name": "龍鳳酒家",
+  "status": "closed",
+  "note": "横浜中華街の同店が2025年12月25日で閉店と報道",
+  "sourceUrl": "https://news.yahoo.co.jp/articles/0b8c54c6774b6564a0322bb28bf04f61a1bb7b82",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 301,
+  "name": "カクニマル",
+  "newAddress": null,
+  "note": "食べログに2026/10訪問口コミ、営業時間2026/04更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13218029/",
+  "status": "open"
+ },
+ {
+  "id": 302,
+  "name": "鳥とサワー 鳥どシ",
+  "status": "open",
+  "note": "食べログ ホットレストラン2026受賞店、公式クーポン2026/04/06更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13267448/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鳥とサワー 鳥どシ 渋谷店",
+  "newAddress": null
+ },
+ {
+  "id": 303,
+  "name": "Kobe Yakitori Stand 野乃鳥 新宿店",
+  "status": "closed",
+  "note": "公式お知らせ：新宿横丁閉館に伴い2026年6月29日をもって閉店",
+  "sourceUrl": "https://nonotory.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e9%87%8e%e4%b9%83%e9%b3%a5-%e6%96%b0%e5%ae%bf%e5%ba%97-%e9%96%89%e5%ba%97%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "KOBE YAKITORI STAND 野乃鳥 新宿店",
+  "newAddress": null
+ },
+ {
+  "id": 304,
+  "name": "TreVite",
+  "status": "open",
+  "note": "代々木で営業中、2026年クリスマスコース掲載（2023年開業とあり訪問時期と齟齬あり）",
+  "sourceUrl": "https://www.tablecheck.com/en/trevite",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 305,
+  "name": "焼鳥スエヒロガリ",
+  "status": "open",
+  "note": "中目黒でActive・営業時間掲載",
+  "sourceUrl": "https://food-architect-lab.com/lp/suehirogari_nakameguro/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 306,
+  "name": "ビストロフジ",
+  "status": "open",
+  "note": "食べログ一覧に予約可で掲載（恵比寿、直近クロール）",
+  "sourceUrl": "https://tabelog.com/en/rstLst/french/24/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "bistro FUJI",
+  "newAddress": null
+ },
+ {
+  "id": 307,
+  "name": "ヘイメルミヤマス",
+  "status": "open",
+  "note": "Retty最終更新2026年12月3日、公式サイトに営業案内あり",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE8/SUB805/100000040419/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "WINE & Belgian Beer Hemel ミヤマス",
+  "newAddress": null
+ },
+ {
+  "id": 308,
+  "name": "bin",
+  "status": "open",
+  "note": "恵比寿bin公式・Activeで営業時間掲載",
+  "sourceUrl": "https://bin.vitaludensjapan.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 309,
+  "name": "Restaurant Re:",
+  "status": "unknown",
+  "note": "中目黒で該当店の情報が見つからず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 310,
+  "name": "立ち呑み 三ぶん",
+  "status": "open",
+  "note": "ぐるなび直近更新で東京ミッドタウン日比谷で営業",
+  "sourceUrl": "https://r.gnavi.co.jp/ha8pzuhh0000/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "CINA New Modern Chinese",
+  "id": 311,
+  "name": "Cina New Modern Chinese",
+  "newAddress": null,
+  "note": "公式サイトに物件契約満了のため2026/1/31営業をもって閉店と明記、食べログも閉店表示",
+  "sourceUrl": "http://www.cina.jp/",
+  "status": "closed"
+ },
+ {
+  "id": 312,
+  "name": "まぐろとさば",
+  "status": "open",
+  "note": "公式予約ページでネット予約受付・営業時間掲載（id292と同一店とみられる）",
+  "sourceUrl": "https://magurotosaba-nakame.owst.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "まぐろとさば。 中目黒",
+  "newAddress": null
+ },
+ {
+  "id": 313,
+  "name": "餃子歩兵 恵比寿店",
+  "status": "closed",
+  "note": "食べログに閉店表示。2023年6月末で閉店との情報あり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13235822/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 314,
+  "name": "寿司トおでん にのや 有楽町店",
+  "status": "open",
+  "note": "約1か月前の来店ブログあり、有楽町ガード下で営業",
+  "sourceUrl": "https://ameblo.jp/yuukanmadam/entry-12984358202.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 315,
+  "name": "Carnesio East",
+  "status": "open",
+  "note": "食べログに2026年11月来店口コミ、予約受付中",
+  "sourceUrl": "https://tabelog.com/en/tokyo/A1303/A130302/13211666/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 316,
+  "name": "獅子の里",
+  "status": "unknown",
+  "note": "日本酒の銘柄名（松浦酒造）で飲食店を特定できず",
+  "sourceUrl": "https://shishinosato.com/concept/concept-en/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 317,
+  "name": "WINE&Craft Beer Bistro ミヤマス",
+  "status": "open",
+  "note": "公式サイトに営業案内、2026年9月の紹介記事あり",
+  "sourceUrl": "https://bistro-miyamasu.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 318,
+  "name": "amme",
+  "status": "open",
+  "note": "恵比寿の北海道創作居酒屋、直近口コミ・営業情報あり",
+  "sourceUrl": "https://wanderlog.com/tl/place/details/9832694/amme",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 319,
+  "name": "味楽ゆめり",
+  "status": "open",
+  "note": "NAVITIMEに営業時間付きで掲載（金沢・直近1年内クロール）",
+  "sourceUrl": "https://www.navitime.co.jp/poi?spt=02022.1165795",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 320,
+  "name": "魚屋スタンドふじ子",
+  "status": "open",
+  "note": "ルクア大阪B2Fで営業時間掲載、直近クロール",
+  "sourceUrl": "https://www.mapion.co.jp/phonebook/M01001/27127/G7534866-001/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 321,
+  "name": "廻転鮨 銀座おのでら本店",
+  "newAddress": null,
+  "note": "食べログ店舗情報お店更新2026/10、公式に営業時間掲載",
+  "sourceUrl": "https://tabelog.com/tokyo/A1306/A130602/13264172/",
+  "status": "open"
+ },
+ {
+  "id": 322,
+  "name": "チーズバー「かるいごちそう」",
+  "status": "unknown",
+  "note": "直近口コミは2025/3投稿までで、1年以内の営業確認が取れず",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE1/SUB104/100001233098/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "かるいごちそう",
+  "newAddress": null
+ },
+ {
+  "id": 323,
+  "name": "純米酒専門八咫 新宿三丁目店",
+  "status": "open",
+  "note": "食べログに2026/05訪問口コミあり（新宿三丁目）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1304/A130401/13174784/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "純米酒専門YATA 新宿三丁目店",
+  "newAddress": null
+ },
+ {
+  "id": 324,
+  "name": "天寅 自由が丘店",
+  "status": "closed",
+  "note": "食べログ系情報でPermanently Closed（閉店）と明記",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131703/13233682/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 325,
+  "name": "カレーメンチカツ",
+  "status": "unknown",
+  "note": "料理名とみられ虎ノ門で店を特定できず",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE18/LCAT15/CAT300/PUR44/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 326,
+  "name": "エスプレッソディーワークス",
+  "status": "open",
+  "note": "恵比寿店が営業中と直近記事に掲載",
+  "sourceUrl": "https://tabipresso.com/ebisu_c5_lunch_dinner/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ESPRESSO D WORKS 恵比寿店",
+  "newAddress": null
+ },
+ {
+  "id": 327,
+  "name": "寿司とワイン サンチャモニカ",
+  "status": "open",
+  "note": "公式お知らせ2026年10月更新、年末年始営業案内あり",
+  "sourceUrl": "https://sancha-monica.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 328,
+  "name": "もんじゃ焼き",
+  "status": "open",
+  "note": "新橋・明太チーズ・紅スターもんじゃが一致する店が食べログで予約可（推定）",
+  "sourceUrl": "https://s.tabelog.com/tokyo/A1301/A130103/13251085/top_amp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鉄板焼 団",
+  "newAddress": null
+ },
+ {
+  "id": 329,
+  "name": "ホンカトリー カレーアンドスパイス",
+  "status": "open",
+  "note": "食べログ カレーTOKYO百名店2026に御茶ノ水で選出",
+  "sourceUrl": "https://shimeblog.com/other/1279",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 330,
+  "name": "七福餃子楼",
+  "status": "open",
+  "note": "恵比寿店が直近の店舗一覧・予約サイトに掲載",
+  "sourceUrl": "https://hamoni.jp/en/area/tokyo/shibuya/ebisu/shops/gyoza",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": "キッチン 大宮 MARK IS みなとみらい店",
+  "id": 331,
+  "name": "キッチン 大宮",
+  "newAddress": null,
+  "note": "MARK ISみなとみらい店、メニュー更新2026/09/20・2026/06訪問口コミ",
+  "sourceUrl": "https://tabelog.com/kanagawa/A1401/A140103/14051204/",
+  "status": "open"
+ },
+ {
+  "id": 332,
+  "name": "プロースト東京",
+  "status": "open",
+  "note": "公式サイトで営業時間・予約案内掲載、食べログメニュー2025/06/25更新",
+  "sourceUrl": "https://proost-tokyo-ueno.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "プロースト東京 ソーセージ＆燻製バル 上野店",
+  "newAddress": null
+ },
+ {
+  "id": 333,
+  "name": "Totorou",
+  "status": "open",
+  "note": "食べログに2026/02訪問口コミあり（中目黒。系列店「TOTOROU 浪漫」とは別店）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13212411/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "魚魚郎（ととろう）",
+  "newAddress": null
+ },
+ {
+  "id": 334,
+  "name": "タイ屋台 ラオラオ",
+  "status": "open",
+  "note": "恵比寿でActive、2026-11-27更新",
+  "sourceUrl": "https://www.corner.inc/place/pFBUmxiGNnjQ",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 335,
+  "name": "Hotel Gajoen Tokyo",
+  "status": "open",
+  "note": "2026-12-03に雅叙園東京 LXRホテルズ＆リゾーツとしてグランドオープン",
+  "sourceUrl": "https://www.asahi.com/and/pressrelease/17105961",
+  "checkedAt": "2026-12-11",
+  "correctedName": "雅叙園東京 LXR ホテルズ＆リゾーツ",
+  "newAddress": null
+ },
+ {
+  "id": 336,
+  "name": "Carboカルボ（洋食居酒屋）",
+  "status": "open",
+  "note": "学芸大学の洋食居酒屋カルボの直近来店投稿あり",
+  "sourceUrl": "https://www.lemon8-app.com/discover/%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6%20%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3?region=jp",
+  "checkedAt": "2026-12-11",
+  "correctedName": "囲炉裏バル カルボ",
+  "newAddress": null
+ },
+ {
+  "id": 337,
+  "name": "酒羅場",
+  "status": "open",
+  "note": "食べログに2026年12月1日焼鳥完全復活の案内",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131706/13249856/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 338,
+  "name": "hadaka kitchen",
+  "status": "open",
+  "note": "公式ブログに2026年12月の営業スケジュール",
+  "sourceUrl": "https://ameblo.jp/naked-shin/entry-12986230423.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 339,
+  "name": "Drunkard　恵比寿店",
+  "status": "open",
+  "note": "恵比寿でActive、2026年営業再開日程も掲載",
+  "sourceUrl": "https://brownbunny2019.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 340,
+  "name": "酒場 シナトラ 恵比寿",
+  "status": "open",
+  "note": "TableCheckで予約受付中・恵比寿店営業",
+  "sourceUrl": "https://www.tablecheck.com/en/shinatora-ebisu",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "id": 341,
+  "name": "Kanazawa, Ishikawa",
+  "newAddress": null,
+  "note": "店名が地名のみで、エリア・ジャンル（金沢・近江／海鮮・おでん）から店舗を特定できず",
+  "sourceUrl": "https://kanazawa-sanpo.com/ichibaya/",
+  "status": "unknown"
+ },
+ {
+  "id": 342,
+  "name": "松茸の土瓶蒸し",
+  "status": "unknown",
+  "note": "料理名とみられ銀座・日比谷の該当店舗を特定できず",
+  "sourceUrl": "https://hitosara.com/0006080285/food.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 343,
+  "name": "Sadaki Deli",
+  "status": "open",
+  "note": "不動前のビストロ。2026/09のSNS投稿・2026/05ブログ訪問記事あり。食べログに品川区西五反田4-2-3から移転の記載、現住所で営業中（移転時期は未確認）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131710/13224971/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "サダキ デリ（SADAKI deli）",
+  "newAddress": "東京都品川区西五反田3-14-6"
+ },
+ {
+  "id": 344,
+  "name": "ひょうたん寿司",
+  "status": "unknown",
+  "note": "エリア不明。同名店が複数（福岡天神店は直近営業）あり特定不可",
+  "sourceUrl": "https://stancylife.com/en/hyotan-sushi/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 345,
+  "name": "鳩乃湯 学芸大学店",
+  "status": "open",
+  "note": "店舗情報サイトに営業時間付きで掲載（直近クロール）",
+  "sourceUrl": "https://www.lavietaste.com/zh/restaurant/75480",
+  "checkedAt": "2026-12-11",
+  "correctedName": "酒場 鳩乃湯 学芸大学店",
+  "newAddress": null
+ },
+ {
+  "id": 346,
+  "name": "我舎我舎",
+  "status": "open",
+  "note": "千歳烏山でActive・営業時間掲載",
+  "sourceUrl": "https://m.facebook.com/profile.php?id=228844940599247",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 347,
+  "name": "烏山みくりや",
+  "status": "open",
+  "note": "移転。2025年10月7日に移転先でグランドオープンと公式案内",
+  "sourceUrl": "https://whatever-delis.com/karasuyama-mikuriya/?p=20749",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": "東京都世田谷区南烏山5-18-19 多胡ビル102"
+ },
+ {
+  "id": 348,
+  "name": "Nakameguro Galeria-中目黒ガレリア-イタリアン",
+  "status": "unknown",
+  "note": "食べログ掲載保留（休業期間未定・移転/閉店の可能性、未確認）",
+  "sourceUrl": "https://tabelog.com/en/tokyo/A1317/A131701/13222947/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 349,
+  "name": "オーロラサーモン",
+  "status": "unknown",
+  "note": "食材名と思われ、渋谷・恵比寿で同名店を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 350,
+  "name": "わんぱくサンド",
+  "status": "unknown",
+  "note": "祐天寺で該当店を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 351,
+  "name": "カルボナーラ",
+  "status": "unknown",
+  "note": "料理名のみで祐天寺の店舗を特定できず",
+  "sourceUrl": "https://www.instagram.com/explore/locations/123387814426213",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 352,
+  "name": "CheeseTable 渋谷店",
+  "status": "closed",
+  "note": "運営DDグループ公式に「CheeseTable 渋谷店 は閉店いたしました」と明記",
+  "sourceUrl": "https://www.dd-holdings.jp/shops/cheesetable/shibuya",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 353,
+  "name": "琉",
+  "status": "open",
+  "note": "旧「博多ダイナー琉」が2022年11月にリニューアル。食べログに2026/07訪問口コミあり（祐天寺）",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13281220/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "博多ラーメン 琉",
+  "newAddress": null
+ },
+ {
+  "id": 354,
+  "name": "呑ん所二〇九",
+  "status": "open",
+  "note": "2026年半ばの記事で渋谷・道玄坂の酒場として紹介",
+  "sourceUrl": "https://note.com/tabetaro_gurume/n/neaea15336693",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 355,
+  "name": "ひとひら",
+  "status": "open",
+  "note": "Retty 2026年11月更新の学芸大学一覧に掲載",
+  "sourceUrl": "https://retty.me/area/PRE13/ARE665/SUB2002/STAN5680/PUR29/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 356,
+  "name": "Bistro Horitetsu",
+  "status": "open",
+  "note": "渋谷宇田川町でActive・営業時間掲載",
+  "sourceUrl": "https://gd5r000.gorp.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 357,
+  "name": "博多ラーメン 琉",
+  "status": "open",
+  "note": "食べログ営業時間が2026/07更新、2026年11月の口コミあり",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13281220/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 358,
+  "name": "クラフトビアマーケット 三越前店",
+  "status": "open",
+  "note": "公式店舗ページ・直近の店舗紹介あり（COREDO室町3）",
+  "sourceUrl": "https://www.craftbeermarket.jp/store/mitsukoshimae/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 359,
+  "name": "Bistrot Boléro（ビストロ ボレロ）",
+  "status": "open",
+  "note": "食べログに2026年4月訪問・中目黒で営業",
+  "sourceUrl": "https://s.tabelog.com/en/tokyo/A1317/A131701/13182463/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "中目黒 Bistro Bolero",
+  "newAddress": null
+ },
+ {
+  "id": 360,
+  "name": "陳家私菜",
+  "status": "unknown",
+  "note": "チェーン各店は営業中（2026年12月案内あり）だが訪問店舗が特定できず",
+  "sourceUrl": "https://tabelog.com/tokyo/A1310/A131001/13117967/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 361,
+  "name": "ろまん亭",
+  "status": "unknown",
+  "note": "エリア情報なく同名店を特定できず、直近の営業・閉店証拠なし",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 362,
+  "name": "ふくべ",
+  "status": "unknown",
+  "note": "直近口コミは2025/07訪問までで、1年以内の営業確認が取れず",
+  "sourceUrl": "https://tabelog.com/tochigi/A0901/A090101/9001309/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 363,
+  "name": "まんぷく亭",
+  "status": "unknown",
+  "note": "エリア情報がなく同名店が全国に多数あり、該当店舗を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 364,
+  "name": "中目黒",
+  "status": "unknown",
+  "note": "地名のみで店舗特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 366,
+  "name": "黒毛和牛",
+  "status": "unknown",
+  "note": "食材名のみで恵比寿の店舗特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 367,
+  "name": "新白河",
+  "status": "unknown",
+  "note": "地名のみ。エビチリ・担々麺の候補（王王楼）はあるが確定できず",
+  "sourceUrl": "https://wanwanrou.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 368,
+  "name": "茶ばな",
+  "status": "unknown",
+  "note": "エリア不明で該当店を特定できず。中目黒店は表示だが同一店か確認不可",
+  "sourceUrl": "https://www.hotpepper.jp/strJ001283909/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 369,
+  "name": "伊勢五本店",
+  "status": "open",
+  "note": "公式サイト・中目黒店等Activeで営業時間掲載",
+  "sourceUrl": "https://isego.net/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 370,
+  "name": "から揚げ",
+  "status": "unknown",
+  "note": "料理名のみ。候補にランマン食堂京橋パクチー（からあげ定食）あるが特定不可",
+  "sourceUrl": "https://tabelog.com/tokyo/A1302/A130201/13155002/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 371,
+  "name": "かに",
+  "status": "open",
+  "note": "エリア情報から中目黒いろは寿司と推定、Activeで営業",
+  "sourceUrl": "http://www.irohasushi.com/megurogawa/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "いろは寿司",
+  "newAddress": null
+ },
+ {
+  "id": 372,
+  "name": "十四代",
+  "status": "unknown",
+  "note": "日本酒の銘柄名で飲食店を特定できず",
+  "sourceUrl": "http://ja.wikipedia.org/wiki/高木酒造",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 373,
+  "name": "パエリア",
+  "status": "unknown",
+  "note": "料理名とみられエリア情報もなく店舗を特定できず",
+  "sourceUrl": "https://r.gnavi.co.jp/52e1ufz30000/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 374,
+  "name": "成隆行蟹王府",
+  "status": "open",
+  "note": "訪問時期（2019年）から上海本店（九江路店）と推定。Trip.comに2026/09投稿口コミあり。東京・三越前の「蟹王府」は2020年開業の別店舗",
+  "sourceUrl": "https://jp.trip.com/restaurant/china/shanghai/detail/cheng-long-hang-340902/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 375,
+  "name": "Ryotei Yamanoi",
+  "status": "open",
+  "note": "松江・玉造温泉の旅館。直近の宿泊予約サイトに掲載",
+  "sourceUrl": "https://www.hotels.com/de727985/hotels-matsue-japan/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "旅亭 山の井",
+  "newAddress": null
+ },
+ {
+  "id": 376,
+  "name": "Hiroshima",
+  "status": "unknown",
+  "note": "店名でなく地名のため特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 377,
+  "name": "フィレ",
+  "status": "unknown",
+  "note": "料理名とみられ新宿で店を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 378,
+  "name": "Utsunomiya, Tochigi",
+  "status": "unknown",
+  "note": "店名が地名のみで該当店舗を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 379,
+  "name": "TOHOシネマズ 新宿 (TOHO CINEMAS Shinjuku)",
+  "status": "open",
+  "note": "Active、2026年リニューアル情報あり",
+  "sourceUrl": "https://hlo.tohotheater.jp/net/schedule/076/TNPI2000J01.do",
+  "checkedAt": "2026-12-11",
+  "correctedName": "TOHOシネマズ 新宿",
+  "newAddress": null
+ },
+ {
+  "id": 380,
+  "name": "恵比寿それがし",
+  "status": "open",
+  "note": "NAVITIMEに営業時間付きで掲載（直近1年内クロール）",
+  "sourceUrl": "https://www.navitime.co.jp/poi?spot=01125-ggmw903",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 381,
+  "name": "山下本気うどん",
+  "status": "open",
+  "note": "2026年12月に国内全24店舗でキャンペーン実施と公式発表",
+  "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000403.000027681.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 382,
+  "name": "Deli Fu Cious",
+  "status": "closed",
+  "note": "Permanently Closedと明記（中目黒・渋谷・虎ノ門各店）",
+  "sourceUrl": "https://wanderlog.com/place/details/985341/deli-fu-cious",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 383,
+  "name": "伊豆大島",
+  "status": "unknown",
+  "note": "地名で、べっこう寿司・焼鳥の該当店舗を特定できず",
+  "sourceUrl": "https://tabelog.com/matome/22849/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 384,
+  "name": "つなぎ",
+  "status": "open",
+  "note": "恵比寿のラーメン店。食べログに2026/12訪問口コミ、メニュー更新日2026/12/01",
+  "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13157556/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 385,
+  "name": "ゆうなんぎい",
+  "status": "open",
+  "note": "Tripadvisorに2026年4月のレビュー・営業時間掲載",
+  "sourceUrl": "https://www.tripadvisor.ca/Restaurant_Review-g298224-d1575654-Reviews-or45-Yunangi-Naha_Okinawa_Prefecture_Kyushu.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 386,
+  "name": "居酒屋すいか",
+  "status": "unknown",
+  "note": "同名店が複数ありエリア不明で特定できず",
+  "sourceUrl": "https://www.mapion.co.jp/phonebook/M01014/23202/G5169437-001/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 387,
+  "name": "鰻う おか冨士 - 名古屋のひつまぶし・うなぎ料理専門店 -",
+  "status": "open",
+  "note": "公式サイトに2026年のお知らせ・コース掲載",
+  "sourceUrl": "https://unagi-okafuji.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鰻う おか冨士",
+  "newAddress": null
+ },
+ {
+  "id": 388,
+  "name": "大甚本店",
+  "status": "open",
+  "note": "公式サイト・食べログに2026年12月〜2027年1月の休業日案内（1週間前更新）、名古屋伏見で営業中",
+  "sourceUrl": "https://tabelog.com/aichi/A2301/A230102/23000102/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 389,
+  "name": "Nagoya",
+  "status": "unknown",
+  "note": "店名でなく地名のため特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 390,
+  "name": "Suginami",
+  "status": "unknown",
+  "note": "地名のみで店を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 391,
+  "name": "らーめん恵本将裕中目黒店",
+  "status": "unknown",
+  "note": "古い来店記事と店舗一覧のみで直近1年の営業・閉店証拠なし",
+  "sourceUrl": "https://www.navitime.co.jp/category/0304001/13110/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 392,
+  "name": "Zepp Tokyo",
+  "status": "closed",
+  "note": "2022年1月1日に閉館と明記",
+  "sourceUrl": "https://www.weblio.jp/content/Zepp",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 393,
+  "name": "海南鶏飯食堂2 恵比寿店",
+  "status": "open",
+  "note": "2026.03.26付紹介記事あり",
+  "sourceUrl": "https://newsnext.jp/260326-2/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 394,
+  "name": "渋谷ヒカリエ",
+  "status": "open",
+  "note": "店舗ではなく商業施設。公式サイトに営業時間・2026/12/12イベント案内あり",
+  "sourceUrl": "https://www.hikarie.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 395,
+  "name": "Beer Bar Ushitora",
+  "status": "open",
+  "note": "下北沢壱号店が2026年11月時点で営業情報あり",
+  "sourceUrl": "https://blog.benstay.jp/en/posts/craft-beer-hamamatsucho-tokyo/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "ビアバー うしとら 壱号店",
+  "newAddress": null
+ },
+ {
+  "id": 396,
+  "name": "石窯ナポリピッツァとパスタの店 マンママリー郷ヶ丘店",
+  "status": "open",
+  "note": "いわき郷ヶ丘店、2026年3月訪問口コミ・営業時間掲載",
+  "sourceUrl": "https://s.tabelog.com/en/fukushima/A0704/A070401/7000483/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 397,
+  "name": "いちょう祭り",
+  "status": "closed",
+  "note": "神宮外苑いちょう祭りは2019年を最後に開催されていないと明記",
+  "sourceUrl": "https://giga-magazine.jp/archives/18783",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 398,
+  "name": "川勢",
+  "status": "open",
+  "note": "移転。荻窪から西荻窪へ移転し2026年3月6日に営業再開",
+  "sourceUrl": "https://suginami.goguynet.jp/2026/03/09/kawase-nishiogikubo/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": "東京都杉並区西荻北3-13-18"
+ },
+ {
+  "id": 399,
+  "name": "Yahoo! JAPAN（ヤフー）",
+  "status": "unknown",
+  "note": "飲食店ではなく店を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 400,
+  "name": "Kurand Sake Market 新宿三丁目",
+  "status": "open",
+  "note": "SAKE MARKET新宿店として2026年11月も営業中",
+  "sourceUrl": "https://eatdrinktokyo.com/places/sake-market-shinjuku/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "SAKE MARKET 新宿店",
+  "newAddress": null
+ },
+ {
+  "id": 401,
+  "name": "麺屋音",
+  "status": "open",
+  "note": "2026年11月更新の北千住一覧に営業中として掲載",
+  "sourceUrl": "https://hamoni.jp/area/tokyo/adachi/kitasenju/shops/ramen",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 402,
+  "name": "Taverna Uokin 西新宿",
+  "status": "open",
+  "note": "食べログに2026年10月訪問レビュー・予約可",
+  "sourceUrl": "https://tabelog.com/en/tokyo/A1304/A130401/13174515/dtlrvwlst/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 403,
+  "name": "もつ焼 でん 中目黒店",
+  "status": "open",
+  "note": "食べログメニュー更新日2026/06/24、店舗情報2026/03更新",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13181212/dtlmenu/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 404,
+  "name": "焼きあご塩らー麺 たかはし",
+  "status": "open",
+  "note": "訪問店舗は特定できないがチェーン営業中。公式サイトに新宿本店2026年11月27日新装開店のお知らせ",
+  "sourceUrl": "https://takahashi-ramen.com/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 405,
+  "name": "有楽町ぶんか横丁",
+  "status": "unknown",
+  "note": "該当施設の直近情報が見つからず特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 406,
+  "name": "Kawasaki Racecourse",
+  "status": "open",
+  "note": "川崎競馬場。2026年度の競走番組が公式発表されている",
+  "sourceUrl": "https://www.kawasaki-keiba.jp/info/news/index.img?cid=news&fid=pdf1&uid=5886",
+  "checkedAt": "2026-12-11",
+  "correctedName": "川崎競馬場",
+  "newAddress": null
+ },
+ {
+  "id": 407,
+  "name": "やきとり晩杯屋",
+  "status": "unknown",
+  "note": "晩杯屋チェーンは営業中だが訪問店舗を特定できず",
+  "sourceUrl": "https://ja.japantravel.com/places/tokyo/tachinomi-banpaiya-oimachi/334",
+  "checkedAt": "2026-12-11",
+  "correctedName": "晩杯屋",
+  "newAddress": null
+ },
+ {
+  "id": 408,
+  "name": "潮品集潮州餐廳",
+  "status": "open",
+  "note": "移転。台北・神旺大飯店閉業後、忠孝店と新光A4店で営業。2026年11月に尾牙春酒プラン案内あり",
+  "sourceUrl": "https://money.udn.com/money/story/5635/9853014",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": "台北市大安區忠孝東路四段166號2階（忠孝店）"
+ },
+ {
+  "id": 409,
+  "name": "ぎょうざ 新星",
+  "status": "open",
+  "note": "浜松駅近くで新星餃子を看板とする店が営業中と掲載",
+  "sourceUrl": "https://hamoni.jp/area/shizuoka/hamamatsu/shinhama-matsu/shops",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 410,
+  "name": "うなぎ塚本",
+  "status": "open",
+  "note": "浜松店のInstagram（2025年8月開設）・営業時間掲載",
+  "sourceUrl": "https://www.instagram.com/tsukamoto.2025.8.23?igsh=ZGxrN2hwOXhobjBy",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 411,
+  "name": "マンマ マリィ",
+  "status": "unknown",
+  "note": "同名チェーンは営業確認も対象店舗を特定できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 412,
+  "name": "中目黒　鰓呼吸",
+  "status": "open",
+  "note": "2026年11月更新で営業時間掲載",
+  "sourceUrl": "https://www.yelp.co.jp/biz/%E9%B0%93%E5%91%BC%E5%90%B8-%E4%B8%AD%E7%9B%AE%E9%BB%92%E5%BA%97-%E7%9B%AE%E9%BB%92%E5%8C%BA",
+  "checkedAt": "2026-12-11",
+  "correctedName": "鰓呼吸 中目黒店",
+  "newAddress": null
+ },
+ {
+  "id": 413,
+  "name": "吉祥寺 ぶどうや",
+  "status": "closed",
+  "note": "吉祥寺の老舗「葡萄屋」が2020年7月12日に閉店と明記",
+  "sourceUrl": "https://kichinavi.net/page/350/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "炭焼ステーキハウス 葡萄屋",
+  "newAddress": null
+ },
+ {
+  "id": 414,
+  "name": "TOHOシネマズ新宿",
+  "status": "open",
+  "note": "映画館。公式上映スケジュールに2026年12月の上映案内あり",
+  "sourceUrl": "https://hlo.tohotheater.jp/net/schedule/076/TNPI2000J01.do",
+  "checkedAt": "2026-12-11",
+  "correctedName": "TOHOシネマズ 新宿",
+  "newAddress": null
+ },
+ {
+  "id": 415,
+  "name": "梅丘寿司の美登利回し寿司活",
+  "status": "unknown",
+  "note": "西武池袋店は永久閉鎖表示と営業掲載が混在し判断不足",
+  "sourceUrl": "https://www.lavietaste.com/en/restaurant/62245",
+  "checkedAt": "2026-12-11",
+  "correctedName": "回し寿司 活 活美登利 西武池袋店",
+  "newAddress": null
+ },
+ {
+  "id": 416,
+  "name": "すする まる弐",
+  "status": "unknown",
+  "note": "該当するラーメン店の直近情報・閉店明記を確認できず",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 417,
+  "name": "開楽",
+  "status": "open",
+  "note": "池袋本店が2026/12/11更新で営業中",
+  "sourceUrl": "https://hamoni.jp/area/tokyo/toshima/ikebukuro/shops/gyoza",
+  "checkedAt": "2026-12-11",
+  "correctedName": "開楽 本店",
+  "newAddress": null
+ },
+ {
+  "id": 418,
+  "name": "Ore No Yakitori Ginza 9-chome",
+  "status": "open",
+  "note": "俺の割烹ブランドへ改称し営業中。食べログ2026/01更新、ホットペッパー2026/08/31更新",
+  "sourceUrl": "https://www.oreno.co.jp/restaurant/yakitori_ginza9",
+  "checkedAt": "2026-12-11",
+  "correctedName": "俺の割烹 やきとり 銀座9丁目",
+  "newAddress": null
+ },
+ {
+  "id": 419,
+  "name": "神宮花火",
+  "status": "open",
+  "note": "神宮外苑花火大会は2026年8月8日に開催",
+  "sourceUrl": "https://weathernews.jp/hanabi/spot/2201006/?fm=onebox",
+  "checkedAt": "2026-12-11",
+  "correctedName": "神宮外苑花火大会",
+  "newAddress": null
+ },
+ {
+  "id": 420,
+  "name": "人類みな麺類",
+  "status": "open",
+  "note": "2026年11月に本店限定メニュー提供・営業中",
+  "sourceUrl": "https://www.mapion.co.jp/news/release/000000275.000081646-all/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 421,
+  "name": "大阪",
+  "status": "unknown",
+  "note": "店名でなく地名のため特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 422,
+  "name": "醤丸",
+  "status": "unknown",
+  "note": "同名ラーメン店の直近情報が見つからず特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 423,
+  "name": "中華おぐにちゃん",
+  "status": "closed",
+  "note": "祐天寺店がPermanently Closedと明記",
+  "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13119059/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 424,
+  "name": "漁師の島答志島温泉寿々波",
+  "status": "open",
+  "note": "宿泊施設。楽天トラベル掲載情報の最終更新日2026-10-23、公式サイトで宿泊プラン案内あり",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/9646/9646.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": "答志島温泉 海心の宿 寿々波",
+  "newAddress": null
+ },
+ {
+  "id": 425,
+  "name": "コメダ珈琲 栄四丁目店",
+  "status": "open",
+  "note": "2026年12月更新記事で営業時間掲載",
+  "sourceUrl": "https://shop.hosabelakuartisans.org/articles/コメダ珈琲店栄四丁目店の混雑や電源は栄の穴場モーニングと設備を解説-6uqzanhw.html",
+  "checkedAt": "2026-12-11",
+  "correctedName": "コメダ珈琲店 栄四丁目店",
+  "newAddress": null
+ },
+ {
+  "id": 426,
+  "name": "蓬莱",
+  "status": "open",
+  "note": "あつた蓬莱軒が2026-12-10確認で営業中（エリア情報に蓬莱軒）",
+  "sourceUrl": "https://port-of-japan.com/nagoya/do/hitsumabushi-at-atsuta-horaiken/",
+  "checkedAt": "2026-12-11",
+  "correctedName": "あつた蓬莱軒",
+  "newAddress": null
+ },
+ {
+  "id": 427,
+  "name": "食べ物",
+  "status": "unknown",
+  "note": "店名でなく一般名詞のため特定不可",
+  "sourceUrl": "",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 428,
+  "name": "中目黒ひつじ 目黒川店",
+  "status": "open",
+  "note": "公式サイトに2026年2月3日お花見予約案内、ホットペッパー2026/12/07更新",
+  "sourceUrl": "https://www.nakameguro-hitsuji.tokyo/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 429,
+  "name": "とら食堂",
+  "status": "open",
+  "note": "2026年最新として白河・とら食堂の営業時間掲載",
+  "sourceUrl": "https://blog.immunebytes.com/anime/shirakawaraamenrankingu-71511/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 430,
+  "name": "ヴィレッジヴァンガード ダイナー吉祥寺",
+  "status": "open",
+  "note": "吉祥寺でActive・営業時間掲載",
+  "sourceUrl": "https://www.vv-diner.jp/",
+  "checkedAt": "2026-12-11",
+  "correctedName": null,
+  "newAddress": null
+ },
+ {
+  "id": 431,
+  "name": "五ノ神製作所",
+  "status": "open",
+  "note": "2026年11月確認で新宿店11:00-21:30営業",
+  "sourceUrl": "https://japanbystation.com/food-near-shinjuku-station",
+  "checkedAt": "2026-12-11",
+  "correctedName": "つけ麺 五ノ神製作所",
+  "newAddress": null
+ }
+]

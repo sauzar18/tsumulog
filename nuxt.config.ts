@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite'
+import shops from './data/shops.json'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -24,6 +25,6 @@ export default defineNuxtConfig({
     },
   },
   nitro: {
-    prerender: { routes: ['/'] },
+    prerender: { routes: ['/', ...shops.map(s => `/shops/${s.id}`)] },
   },
 })
