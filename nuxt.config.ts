@@ -1,5 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
 import shops from './data/shops.json'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from './app/utils/site'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -12,17 +13,24 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'ja' },
-      title: 'つむログ | 東京のうまい店を、歩いて集めた記録',
+      title: SITE_TITLE,
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { name: 'description', content: 'Instagram「つむログ」で訪れた飲食店434店の紹介サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店は結果から除外します。' },
+        { name: 'description', content: SITE_DESCRIPTION },
         { name: 'theme-color', content: '#26201a' },
-        { property: 'og:title', content: 'つむログ | 東京のうまい店を、歩いて集めた記録' },
-        { property: 'og:description', content: '実際に訪れた飲食店を、写真と紹介コラムで綴るグルメ記録。エリア・ジャンル・店名で検索できます。' },
+        { name: 'robots', content: 'index, follow, max-image-preview:large' },
+        { property: 'og:title', content: SITE_TITLE },
+        { property: 'og:description', content: SITE_DESCRIPTION },
         { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: SITE_NAME },
+        { property: 'og:locale', content: 'ja_JP' },
+        { property: 'og:url', content: `${SITE_URL}/` },
+        { property: 'og:image', content: `${SITE_URL}/logo.svg` },
+        { name: 'twitter:card', content: 'summary_large_image' },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'apple-touch-icon', href: '/favicon.svg' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

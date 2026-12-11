@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
+import { SITE_URL, SITE_NAME } from '~/utils/site'
 
 const route = useRoute()
 const shops = shopsData as Shop[]
@@ -80,18 +81,69 @@ const infoRows = computed(() => {
   return rows
 })
 
+const pageUrl = computed(() => shop.value ? `${SITE_URL}/shops/${shop.value.id}` : `${SITE_URL}/`)
+const pageTitle = computed(() => shop.value
+  ? `${shop.value.name}（${[...shop.value.areas.slice(0, 1), ...shop.value.genres.slice(0, 1)].join('・')}）| ${SITE_NAME}`
+  : SITE_NAME)
+const pageDescription = computed(() => shop.value
+  ? `${shop.value.catch ?? ''} ${shop.value.column[0]?.slice(0, 110) ?? ''}`.trim()
+  : 'つむログの店舗紹介')
+
 useHead(() => ({
-  title: shop.value ? `${shop.value.name}（${shop.value.areas[0] ?? ''}）| つむログ` : 'つむログ',
+  title: pageTitle.value,
+  link: [{ rel: 'canonical', href: pageUrl.value }],
   meta: [
-    {
-      name: 'description',
-      content: shop.value
-        ? `${shop.value.catch ?? ''} ${shop.value.column[0]?.slice(0, 100) ?? ''}`.trim()
-        : 'つむログの店舗紹介',
-    },
-    ...(shop.value?.photo ? [{ property: 'og:image', content: shop.value.photo }] : []),
+    { name: 'description', content: pageDescription.value },
+    { property: 'og:title', content: pageTitle.value },
+    { property: 'og:description', content: pageDescription.value },
     { property: 'og:type', content: 'article' },
+    { property: 'og:url', content: pageUrl.value },
+    ...(shop.value?.photo
+      ? [
+          { property: 'og:image', content: `${SITE_URL}${shop.value.photo}` },
+          { property: 'og:image:width', content: '800' },
+          { property: 'og:image:height', content: '600' },
+          { property: 'og:image:alt', content: `${shop.value.name}の料理写真` },
+        ]
+      : []),
+    ...(shop.value?.lastVisit ? [{ property: 'article:modified_time', content: shop.value.lastVisit }] : []),
   ],
+  script: shop.value
+    ? [
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Restaurant',
+            'name': shop.value.name,
+            'description': pageDescription.value,
+            'url': pageUrl.value,
+            ...(shop.value.photo ? { image: `${SITE_URL}${shop.value.photo}` } : {}),
+            ...(shop.value.genres.length ? { servesCuisine: shop.value.genres } : {}),
+            ...(shop.value.address
+              ? { address: { '@type': 'PostalAddress', 'streetAddress': shop.value.address, 'addressCountry': 'JP' } }
+              : {}),
+            ...(shop.value.phone ? { telephone: shop.value.phone } : {}),
+            ...(shop.value.hours ? { openingHours: shop.value.hours } : {}),
+            ...(shop.value.sourceUrl ? { sameAs: [shop.value.sourceUrl] } : {}),
+          }).replace(/</g, '\\u003c'),
+        },
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            'itemListElement': [
+              { '@type': 'ListItem', 'position': 1, 'name': SITE_NAME, 'item': `${SITE_URL}/` },
+              ...(shop.value.areas[0]
+                ? [{ '@type': 'ListItem', 'position': 2, 'name': shop.value.areas[0], 'item': `${SITE_URL}/?area=${encodeURIComponent(shop.value.areas[0])}` }]
+                : []),
+              { '@type': 'ListItem', 'position': shop.value.areas[0] ? 3 : 2, 'name': shop.value.name, 'item': pageUrl.value },
+            ],
+          }).replace(/</g, '\\u003c'),
+        },
+      ]
+    : [],
 }))
 </script>
 
@@ -105,7 +157,9 @@ useHead(() => ({
           つむログ
         </NuxtLink>
         <span aria-hidden="true">/</span>
-        <span v-if="shop.areas[0]">{{ shop.areas[0] }}</span>
+        <NuxtLink v-if="shop.areas[0]" :to="`/?area=${encodeURIComponent(shop.areas[0])}`" class="font-medium transition-colors hover:text-shu">
+          {{ shop.areas[0] }}
+        </NuxtLink>
         <span v-if="shop.areas[0]" aria-hidden="true">/</span>
         <span class="truncate text-ink-soft">{{ shop.name }}</span>
       </nav>
@@ -164,6 +218,45 @@ useHead(() => ({
             「{{ shop.comment }}」
           </p>
         </aside>
+
+
+        <section v-if="shop.photos.length" class="mt-10">
+          <h2 class="flex items-center gap-3 font-serif text-lg font-bold tracking-wide">
+            他の投稿写真
+            <span class="h-px flex-1 bg-line" aria-hidden="true" />
+          </h2>
+          <ul class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <li v-for="photo in shop.photos" :key="photo.src">
+              <a
+                v-if="photo.url"
+                :href="photo.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group block"
+              >
+                <img
+                  :src="photo.src"
+                  :alt="`${shop.name}の投稿写真（${formatDate(photo.date)}）`"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line transition-transform duration-500 group-hover:scale-[1.02]"
+                  :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
+                >
+                <span class="mt-1.5 block text-xs text-ink-faint">{{ formatDate(photo.date) }} の投稿</span>
+              </a>
+              <img
+                v-else
+                :src="photo.src"
+                :alt="`${shop.name}の投稿写真（${formatDate(photo.date)}）`"
+                width="800"
+                height="600"
+                loading="lazy"
+                class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line"
+              >
+            </li>
+          </ul>
+        </section>
 
         <section class="mt-12">
           <h2 class="flex items-center gap-3 font-serif text-lg font-bold tracking-wide">

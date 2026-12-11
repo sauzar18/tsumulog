@@ -1,12 +1,32 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '~/utils/site'
 
 const shops = shopsData as Shop[]
 
-const keyword = ref('')
-const selectedArea = ref('')
-const selectedGenre = ref('')
+const route = useRoute()
+const keyword = ref(typeof route.query.q === 'string' ? route.query.q : '')
+const selectedArea = ref(typeof route.query.area === 'string' ? route.query.area : '')
+const selectedGenre = ref(typeof route.query.genre === 'string' ? route.query.genre : '')
+
+// 静的書き出しでは初期表示時にクエリが空のため、マウント後にURLから復元する
+function applyQuery() {
+  const params = new URLSearchParams(window.location.search)
+  if (params.get('q')) keyword.value = params.get('q')!
+  if (params.get('area')) selectedArea.value = params.get('area')!
+  if (params.get('genre')) selectedGenre.value = params.get('genre')!
+}
+onMounted(() => {
+  applyQuery()
+  // ルーターがクエリを復元するタイミングに備えて次フレームでも適用する
+  requestAnimationFrame(applyQuery)
+})
+watch(() => route.query, () => {
+  if (typeof route.query.area === 'string') selectedArea.value = route.query.area
+  if (typeof route.query.genre === 'string') selectedGenre.value = route.query.genre
+  if (typeof route.query.q === 'string') keyword.value = route.query.q
+})
 const statusFilter = ref<'not-closed' | 'open' | 'all'>('not-closed')
 const sortBy = ref<'lastVisit' | 'visitCount' | 'name'>('lastVisit')
 const visibleCount = ref(48)
@@ -17,7 +37,11 @@ function countBy(values: string[][]) {
   return [...map.entries()].sort((a, b) => b[1] - a[1])
 }
 
-const areas = computed(() => countBy(shops.map(s => s.areas)).filter(([, n]) => n >= 2))
+const areas = computed(() =>
+  countBy(shops.map(s => s.areas))
+    .filter(([, n]) => n >= 2)
+    .sort((a, b) => (a[0] === 'その他' ? 1 : 0) - (b[0] === 'その他' ? 1 : 0) || b[1] - a[1] || a[0].localeCompare(b[0], 'ja')),
+)
 const genres = computed(() => countBy(shops.map(s => s.genres)))
 const topAreas = computed(() => areas.value.slice(0, 10))
 const topGenres = computed(() => genres.value.slice(0, 8))
@@ -81,6 +105,54 @@ function toggleArea(area: string) {
 function toggleGenre(genre: string) {
   selectedGenre.value = selectedGenre.value === genre ? '' : genre
 }
+
+useHead({
+  title: SITE_TITLE,
+  link: [{ rel: 'canonical', href: `${SITE_URL}/` }],
+  meta: [
+    { name: 'description', content: SITE_DESCRIPTION },
+    { property: 'og:title', content: SITE_TITLE },
+    { property: 'og:description', content: SITE_DESCRIPTION },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: `${SITE_URL}/` },
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        'name': SITE_NAME,
+        'url': `${SITE_URL}/`,
+        'description': SITE_DESCRIPTION,
+        'inLanguage': 'ja',
+        'potentialAction': {
+          '@type': 'SearchAction',
+          'target': `${SITE_URL}/?q={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      }).replace(/</g, '\\u003c'),
+    },
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        'name': 'つむログ 掲載店',
+        'numberOfItems': shops.length,
+        'itemListElement': shops
+          .filter(shop => shop.status !== 'closed')
+          .slice(0, 50)
+          .map((shop, i) => ({
+            '@type': 'ListItem',
+            'position': i + 1,
+            'name': shop.name,
+            'url': `${SITE_URL}/shops/${shop.id}`,
+          })),
+      }).replace(/</g, '\\u003c'),
+    },
+  ],
+})
 </script>
 
 <template>
@@ -159,20 +231,20 @@ function toggleGenre(genre: string) {
             >
           </label>
           <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:w-auto">
-            <select v-model="selectedArea" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="selectedArea" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">エリアすべて</option>
               <option v-for="[area, n] in areas" :key="area" :value="area">{{ area }}（{{ n }}）</option>
             </select>
-            <select v-model="selectedGenre" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="selectedGenre" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">ジャンルすべて</option>
               <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genre }}（{{ n }}）</option>
             </select>
-            <select v-model="statusFilter" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="statusFilter" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="not-closed">閉店を除く</option>
               <option value="open">営業確認済みのみ</option>
               <option value="all">閉店も含める</option>
             </select>
-            <select v-model="sortBy" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="sortBy" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="lastVisit">最近行った順</option>
               <option value="visitCount">訪問回数が多い順</option>
               <option value="name">店名順</option>
