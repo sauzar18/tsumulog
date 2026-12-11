@@ -1,6 +1,6 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店434店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは356店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店434店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは357店。記録期間は2014年〜2026年。
 
 ## 主要ページ
 
@@ -84,12 +84,12 @@
 ## ジャンル別（件数順）
 
 - [居酒屋（170店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
-- [海鮮（70店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
+- [海鮮（71店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
 - [バー（52店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%90%E3%83%BC)
 - [定食・食堂（47店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AE%9A%E9%A3%9F%E3%83%BB%E9%A3%9F%E5%A0%82)
 - [日本酒（39店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
+- [寿司（37店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AF%BF%E5%8F%B8)
 - [中華（37店）](https://tsumulog-6b4ea.web.app/?genre=%E4%B8%AD%E8%8F%AF)
-- [寿司（36店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AF%BF%E5%8F%B8)
 - [焼鳥（36店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E9%B3%A5)
 - [和食（28店）](https://tsumulog-6b4ea.web.app/?genre=%E5%92%8C%E9%A3%9F)
 - [ワイン（26店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%AF%E3%82%A4%E3%83%B3)

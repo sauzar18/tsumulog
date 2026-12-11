@@ -1504,13 +1504,15 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/140",
-   "title": "Asakusa（浅草）| つむログ",
+   "title": "浅草 ASA虎（浅草）| つむログ",
    "type": "restaurant",
    "area": "浅草",
    "genres": [
-    "居酒屋"
+    "居酒屋",
+    "海鮮",
+    "寿司"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/141",
