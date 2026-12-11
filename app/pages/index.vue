@@ -18,9 +18,24 @@ function applyQuery() {
   if (params.get('genre')) selectedGenre.value = params.get('genre')!
 }
 onMounted(() => {
+  const hasQuery = Boolean(new URLSearchParams(window.location.search).toString())
+  if (!hasQuery) restoreListState()
+  else {
+    // エリア等のクエリリンクで来た場合は復元せず、保留中の復元も解除する
+    try {
+      const raw = sessionStorage.getItem(LIST_STATE_KEY)
+      if (raw) sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ ...JSON.parse(raw), pendingReturn: undefined }))
+    }
+    catch { /* noop */ }
+  }
   applyQuery()
   // ルーターがクエリを復元するタイミングに備えて次フレームでも適用する
   requestAnimationFrame(applyQuery)
+  window.addEventListener('scroll', onScroll, { passive: true })
+})
+onBeforeUnmount(() => {
+  saveListState(true)
+  window.removeEventListener('scroll', onScroll)
 })
 watch(() => route.query, () => {
   if (typeof route.query.area === 'string') selectedArea.value = route.query.area
@@ -87,9 +102,93 @@ const filtered = computed(() => {
   })
 })
 
+// 一覧の状態（絞り込み・表示件数・スクロール位置）を保持し、詳細から戻ったときに復元する
+const LIST_STATE_KEY = 'tsumulog-list-state'
+let restoring = false
+let scrollTicking = false
+let anchorId: number | null = null
+let anchorOffset = 0
+
+function saveListState(markReturn = false) {
+  try {
+    sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({
+      keyword: keyword.value,
+      area: selectedArea.value,
+      genre: selectedGenre.value,
+      status: statusFilter.value,
+      sort: sortBy.value,
+      visible: visibleCount.value,
+      scrollY: window.scrollY,
+      anchorId,
+      anchorOffset,
+      pendingReturn: markReturn || undefined,
+    }))
+  }
+  catch { /* sessionStorage不可の環境では保持しない */ }
+}
+
+function restoreListState() {
+  let raw: string | null = null
+  try { raw = sessionStorage.getItem(LIST_STATE_KEY) }
+  catch { return }
+  if (!raw) return
+  try {
+    const state = JSON.parse(raw)
+    restoring = true
+    keyword.value = state.keyword ?? ''
+    selectedArea.value = state.area ?? ''
+    selectedGenre.value = state.genre ?? ''
+    if (['not-closed', 'open', 'all'].includes(state.status)) statusFilter.value = state.status
+    if (['lastVisit', 'visitCount', 'name'].includes(state.sort)) sortBy.value = state.sort
+    visibleCount.value = Math.max(48, Number(state.visible) || 48)
+    nextTick(() => { restoring = false })
+    anchorId = state.anchorId ?? null
+    anchorOffset = Number(state.anchorOffset) || 0
+    if (state.pendingReturn && (anchorId || Number(state.scrollY) > 0)) {
+      const y = Number(state.scrollY) || 0
+      // クリックしたカードを目印に元の位置へ戻す。レイアウト確定まで数回補正する
+      const align = () => {
+        const card = anchorId
+          ? document.querySelector(`article a[href="/shops/${anchorId}"]`)?.closest('article')
+          : null
+        if (card) window.scrollTo({ top: window.scrollY + card.getBoundingClientRect().top - anchorOffset, behavior: 'instant' as ScrollBehavior })
+        else if (y > 0) window.scrollTo({ top: y, behavior: 'instant' as ScrollBehavior })
+      }
+      nextTick(() => requestAnimationFrame(() => requestAnimationFrame(align)))
+      setTimeout(align, 150)
+      setTimeout(align, 450)
+      setTimeout(align, 900)
+      setTimeout(align, 1800)
+      document.fonts?.ready.then(align).catch(() => {})
+    }
+    // 復元は一度だけ。次回以降の通常アクセスで勝手にスクロールしない
+    sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ ...state, pendingReturn: undefined }))
+  }
+  catch { restoring = false }
+}
+
+function onCardClick(event: MouseEvent) {
+  const link = (event.target as HTMLElement).closest('a[href^="/shops/"]')
+  const card = link?.closest('article')
+  if (!link || !card) return
+  anchorId = Number(link.getAttribute('href')!.split('/')[2]) || null
+  anchorOffset = card.getBoundingClientRect().top
+  saveListState(true)
+}
+
+function onScroll() {
+  if (scrollTicking) return
+  scrollTicking = true
+  requestAnimationFrame(() => {
+    scrollTicking = false
+    saveListState()
+  })
+}
+
 watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy], () => {
-  visibleCount.value = 48
+  if (!restoring) visibleCount.value = 48
 })
+watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount], () => saveListState())
 
 function reset() {
   keyword.value = ''
@@ -293,7 +392,7 @@ useHead({
         </p>
       </div>
 
-      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" @click.capture="onCardClick">
         <ShopCard v-for="shop in filtered.slice(0, visibleCount)" :key="shop.id" :shop="shop" />
       </div>
 

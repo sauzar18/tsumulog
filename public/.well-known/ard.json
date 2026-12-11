@@ -3678,15 +3678,15 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/342",
-   "title": "松茸の土瓶蒸し（銀座）| つむログ",
+   "title": "板前バル LIVE FISH MARKET 日比谷グルメゾン店（日比谷）| つむログ",
    "type": "restaurant",
-   "area": "銀座",
+   "area": "日比谷",
    "genres": [
-    "寿司",
     "居酒屋",
-    "海鮮"
+    "海鮮",
+    "寿司"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/343",
@@ -3782,7 +3782,7 @@
    "type": "restaurant",
    "area": "祐天寺",
    "genres": [
-    "定食・食堂"
+    "イタリアン"
    ],
    "status": "open"
   },
@@ -3916,11 +3916,14 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/364",
-   "title": "中目黒（中目黒）| つむログ",
+   "title": "シュマッツ 中目黒（中目黒）| つむログ",
    "type": "restaurant",
    "area": "中目黒",
-   "genres": [],
-   "status": "unknown"
+   "genres": [
+    "バー",
+    "居酒屋"
+   ],
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/365",
@@ -3941,8 +3944,8 @@
    "type": "restaurant",
    "area": "恵比寿",
    "genres": [
-    "カフェ",
-    "定食・食堂"
+    "イタリアン",
+    "ビストロ"
    ],
    "status": "open"
   },
