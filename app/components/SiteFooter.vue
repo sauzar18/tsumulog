@@ -5,7 +5,7 @@
         <div>
           <SiteLogo tone="paper" />
           <p class="mt-4 max-w-md text-sm leading-relaxed">
-            東京のうまい店を、歩いて集めた記録。Instagram「@tsumu_log」で実際に訪れた飲食店を、写真と紹介コラムで綴っています。
+            うまい店を、歩いて集めた記録。Instagram「@tsumu_log」で実際に訪れた飲食店を、写真と紹介コラムで綴っています。
           </p>
         </div>
         <div class="text-sm leading-loose">

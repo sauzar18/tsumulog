@@ -267,10 +267,10 @@ useHead({
       </div>
       <div class="mx-auto w-full max-w-6xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16">
         <p class="text-xs font-bold tracking-[0.4em] text-shu">
-          TOKYO GOURMET RECORD
+          GOURMET RECORD
         </p>
         <h1 class="mt-4 font-serif text-4xl font-black leading-[1.25] tracking-wide sm:text-5xl sm:leading-[1.2]">
-          東京のうまい店を、<br>
+          うまい店を、<br>
           歩いて集めた記録。
         </h1>
         <p class="mt-5 max-w-2xl leading-[1.95] text-ink-soft">

@@ -112,7 +112,7 @@ writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
     { type: 'robots', url: `${SITE_URL}/robots.txt` },
   ],
   pages: [
-    { url: `${SITE_URL}/`, title: 'つむログ | 東京のうまい店を、歩いて集めた記録', type: 'index' },
+    { url: `${SITE_URL}/`, title: 'つむログ | うまい店を、歩いて集めた記録', type: 'index' },
     ...shops.map(s => ({
       url: `${SITE_URL}/shops/${s.id}`,
       title: `${s.name}（${s.areas[0] ?? ''}）| つむログ`,
