@@ -31,6 +31,15 @@ const searchUrl = computed(() => {
   return `https://www.google.com/search?q=${q}`
 })
 
+/** アフィリエイト予約リンク（A8.net提携済み：Retty／一休.comレストラン） */
+const ikyuUrl = computed(() => {
+  if (!shop.value) return '#'
+  const keyword = encodeURIComponent(`${shop.value.name} ${shop.value.areas[0] ?? ''}`.trim())
+  const target = `https://restaurant.ikyu.com/search?keyword=${keyword}`
+  return `https://px.a8.net/svt/ejp?a8mat=4BIOXJ+GGEBOY+1OK+TR8TE&a8ejpredirect=${encodeURIComponent(target)}`
+})
+const rettyUrl = 'https://px.a8.net/svt/ejp?a8mat=4BIOXJ+GFSW36+4EI4+BX3J6'
+
 function formatDate(date: string | null) {
   if (!date) return ''
   const [y, m, d] = date.split('-')
@@ -298,6 +307,34 @@ useHead(() => ({
               rel="noopener noreferrer"
               class="rounded-full border border-line bg-card px-5 py-2.5 font-medium text-ink-soft transition-colors hover:border-kin hover:text-ink"
             >店舗ページを見る</a>
+          </div>
+
+          <div v-if="shop.status !== 'closed'" class="relative mt-8 rounded-xl bg-paper-deep/70 px-5 py-5 ring-1 ring-line sm:px-6">
+            <span class="absolute -top-3 left-5 bg-paper px-2 text-[11px] font-bold tracking-[0.28em] text-kin">
+              予約する
+            </span>
+            <span class="absolute -top-3 right-5 rounded-sm bg-shu px-1.5 py-0.5 text-[10px] font-black tracking-[0.2em] text-white">
+              PR
+            </span>
+            <p class="text-sm leading-relaxed text-ink-soft">
+              予約サイトでこの店を探せます。掲載がない場合もあります。
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2.5 text-sm">
+              <a
+                :href="ikyuUrl"
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                class="rounded-full bg-shu px-5 py-2.5 font-bold tracking-wider text-white transition-colors hover:bg-shu-deep"
+              >一休.comで予約を探す</a>
+              <a
+                :href="rettyUrl"
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                class="rounded-full border border-kin bg-card px-5 py-2.5 font-bold tracking-wider text-ink transition-colors hover:border-shu hover:text-shu"
+              >Rettyでお店を探す</a>
+            </div>
+            <img src="https://www15.a8.net/0.gif?a8mat=4BIOXJ+GGEBOY+1OK+TR8TE" alt="" width="1" height="1" class="absolute h-px w-px opacity-0" aria-hidden="true">
+            <img src="https://www15.a8.net/0.gif?a8mat=4BIOXJ+GFSW36+4EI4+BX3J6" alt="" width="1" height="1" class="absolute h-px w-px opacity-0" aria-hidden="true">
           </div>
         </section>
 
