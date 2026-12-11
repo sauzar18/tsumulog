@@ -1,0 +1,4376 @@
+{
+ "name": "つむログ",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店407店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "url": "https://tsumulog-6b4ea.web.app/",
+ "language": "ja",
+ "resources": [
+  {
+   "type": "sitemap",
+   "url": "https://tsumulog-6b4ea.web.app/sitemap.xml"
+  },
+  {
+   "type": "llms",
+   "url": "https://tsumulog-6b4ea.web.app/llms.txt"
+  },
+  {
+   "type": "llms-full",
+   "url": "https://tsumulog-6b4ea.web.app/llms-full.txt"
+  },
+  {
+   "type": "robots",
+   "url": "https://tsumulog-6b4ea.web.app/robots.txt"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tsumulog-6b4ea.web.app/",
+   "title": "つむログ | うまい店を、歩いて集めた記録",
+   "type": "index"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/1",
+   "title": "居酒屋 ホドケバ（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/2",
+   "title": "ゆうゆ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/3",
+   "title": "大衆酒場ひので（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/4",
+   "title": "御料理 みかん（赤坂見附）| つむログ",
+   "type": "restaurant",
+   "area": "赤坂見附",
+   "genres": [
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/5",
+   "title": "やきとり鶏弘（神楽坂）| つむログ",
+   "type": "restaurant",
+   "area": "神楽坂",
+   "genres": [
+    "焼鳥",
+    "フレンチ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/6",
+   "title": "セルフ飲み放題居酒屋 いっちょやってみっか 大宮店（大宮）| つむログ",
+   "type": "restaurant",
+   "area": "大宮",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/7",
+   "title": "花葉根（野毛）| つむログ",
+   "type": "restaurant",
+   "area": "野毛",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/8",
+   "title": "ごはん処一石三鳥（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/9",
+   "title": "大衆酒場 若林（船橋）| つむログ",
+   "type": "restaurant",
+   "area": "船橋",
+   "genres": [
+    "焼肉",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/10",
+   "title": "ユースタンド（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/11",
+   "title": "ちいかわラーメン 豚 渋谷パルコ（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/12",
+   "title": "鳥たか 新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/13",
+   "title": "さすけ食堂（金谷）| つむログ",
+   "type": "restaurant",
+   "area": "金谷",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/14",
+   "title": "串焼きサンニイ新橋（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/15",
+   "title": "旧ヤム邸 シモキタ荘（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "カレー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/16",
+   "title": "らーめん　カッパハウス（所沢）| つむログ",
+   "type": "restaurant",
+   "area": "所沢",
+   "genres": [
+    "ラーメン",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/17",
+   "title": "YAKITORI燃（六本木）| つむログ",
+   "type": "restaurant",
+   "area": "六本木",
+   "genres": [
+    "焼鳥",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/18",
+   "title": "梅乃葉（山口）| つむログ",
+   "type": "restaurant",
+   "area": "山口",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/19",
+   "title": "萩観光ホテル（山口）| つむログ",
+   "type": "restaurant",
+   "area": "山口",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/20",
+   "title": "唐戸市場（唐戸）| つむログ",
+   "type": "restaurant",
+   "area": "唐戸",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/21",
+   "title": "三枡（下関）| つむログ",
+   "type": "restaurant",
+   "area": "下関",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/22",
+   "title": "手打 親鶏中華そば　綾川（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "ラーメン",
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/23",
+   "title": "とり澤（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/24",
+   "title": "エスコンフィールド北海道（北海道）| つむログ",
+   "type": "restaurant",
+   "area": "北海道",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/25",
+   "title": "第三モッキリセンター（札幌）| つむログ",
+   "type": "restaurant",
+   "area": "札幌",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/26",
+   "title": "炭火焼きリリー 新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/27",
+   "title": "inai（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/28",
+   "title": "MOMO Stand Tokyo 2nd（西新宿）| つむログ",
+   "type": "restaurant",
+   "area": "西新宿",
+   "genres": [
+    "ワイン"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/29",
+   "title": "ラーメンニキ 新橋（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "ラーメン",
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/30",
+   "title": "のみしろ（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/31",
+   "title": "ステーキライスとカレーの店 センタービーフ 中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/32",
+   "title": "鮨匠 一石三鳥（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/33",
+   "title": "ホルモンのマンモス（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/34",
+   "title": "400℃ PIZZA SHINAGAWA（品川）| つむログ",
+   "type": "restaurant",
+   "area": "品川",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/35",
+   "title": "ジンギスカンの国際秘羊館（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/36",
+   "title": "鮨 浜はち（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "寿司",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/37",
+   "title": "焼鳥佐田十郎恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/38",
+   "title": "大吉田（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/39",
+   "title": "焼鳥サントラ（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/40",
+   "title": "銀座 際際（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [
+    "和食",
+    "鍋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/41",
+   "title": "渋谷鉄火場（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/42",
+   "title": "にくといろ（表参道）| つむログ",
+   "type": "restaurant",
+   "area": "表参道",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/43",
+   "title": "umedaya（東新宿）| つむログ",
+   "type": "restaurant",
+   "area": "東新宿",
+   "genres": [
+    "フレンチ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/44",
+   "title": "les aromes（飯田橋）| つむログ",
+   "type": "restaurant",
+   "area": "飯田橋",
+   "genres": [
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/45",
+   "title": "SAKE and（新宿御苑前）| つむログ",
+   "type": "restaurant",
+   "area": "新宿御苑前",
+   "genres": [
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/46",
+   "title": "颯爽（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/47",
+   "title": "ダイタリア（新代田）| つむログ",
+   "type": "restaurant",
+   "area": "新代田",
+   "genres": [
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/48",
+   "title": "T’astous（麻布十番）| つむログ",
+   "type": "restaurant",
+   "area": "麻布十番",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/49",
+   "title": "DRIFTWOOD BAR & GRILL（フェアモント東京）（浜松町）| つむログ",
+   "type": "restaurant",
+   "area": "浜松町",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/50",
+   "title": "にしんば（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/51",
+   "title": "Blue Entrance Kitchen 東京中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/52",
+   "title": "小昼堂 松本店（松本）| つむログ",
+   "type": "restaurant",
+   "area": "松本",
+   "genres": [
+    "カフェ",
+    "そば・うどん",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/53",
+   "title": "もんじゃ 竹の子（月島）| つむログ",
+   "type": "restaurant",
+   "area": "月島",
+   "genres": [
+    "中華",
+    "もんじゃ・お好み焼き"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/54",
+   "title": "すし処 漁美 上野店（御徒町）| つむログ",
+   "type": "restaurant",
+   "area": "御徒町",
+   "genres": [
+    "寿司",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/55",
+   "title": "ALLEY CATS YUTENJI（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "カフェ",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/56",
+   "title": "鮪 専門 銀座はなたれ（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/57",
+   "title": "五燠堂（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "ダイニングバー",
+    "薪火料理"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/58",
+   "title": "小料理 奈良（奈良）| つむログ",
+   "type": "restaurant",
+   "area": "奈良",
+   "genres": [
+    "寿司",
+    "居酒屋",
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/59",
+   "title": "和食 ごしき（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/60",
+   "title": "Latina Parrilla（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/61",
+   "title": "野毛 かど平（野毛）| つむログ",
+   "type": "restaurant",
+   "area": "野毛",
+   "genres": [
+    "寿司",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/62",
+   "title": "だいごろう（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "焼肉",
+    "そば・うどん",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/63",
+   "title": "酒パンダ（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/64",
+   "title": "乍旨司（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/65",
+   "title": "鮨おにかい＋1（たすいち）（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "寿司",
+    "日本酒",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/66",
+   "title": "イヨサンソウル（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "韓国料理",
+    "居酒屋",
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/67",
+   "title": "鮨よしかわ勝（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/68",
+   "title": "オクユカシハナレ（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/69",
+   "title": "酒解本店（難波）| つむログ",
+   "type": "restaurant",
+   "area": "難波",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/70",
+   "title": "日本酒 青い林檎（肥後橋）| つむログ",
+   "type": "restaurant",
+   "area": "肥後橋",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/71",
+   "title": "ああああ（難波）| つむログ",
+   "type": "restaurant",
+   "area": "難波",
+   "genres": [
+    "居酒屋",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/72",
+   "title": "キング（大阪）| つむログ",
+   "type": "restaurant",
+   "area": "大阪",
+   "genres": [
+    "居酒屋",
+    "そば・うどん",
+    "もんじゃ・お好み焼き"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/73",
+   "title": "ダテダチ（大阪）| つむログ",
+   "type": "restaurant",
+   "area": "大阪",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/74",
+   "title": "中華そば 辻（天満橋）| つむログ",
+   "type": "restaurant",
+   "area": "天満橋",
+   "genres": [
+    "ラーメン",
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/75",
+   "title": "田田（DENDA）（本町）| つむログ",
+   "type": "restaurant",
+   "area": "本町",
+   "genres": [
+    "定食・食堂",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/76",
+   "title": "春木屋（荻窪）| つむログ",
+   "type": "restaurant",
+   "area": "荻窪",
+   "genres": [
+    "ラーメン",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/77",
+   "title": "月。（五反田）| つむログ",
+   "type": "restaurant",
+   "area": "五反田",
+   "genres": [
+    "和食",
+    "海鮮",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/79",
+   "title": "Bihotza（伊勢佐木町）| つむログ",
+   "type": "restaurant",
+   "area": "伊勢佐木町",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/80",
+   "title": "neo（神泉）| つむログ",
+   "type": "restaurant",
+   "area": "神泉",
+   "genres": [
+    "居酒屋",
+    "フレンチ",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/81",
+   "title": "立呑み　なぎ（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/82",
+   "title": "えどもんど 新橋（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/83",
+   "title": "寿司玄（鮨裕葉）（西麻布）| つむログ",
+   "type": "restaurant",
+   "area": "西麻布",
+   "genres": [
+    "寿司",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/84",
+   "title": "大衆フレンチ酒場 BOUILLON ESPRIT（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "フレンチ",
+    "ビストロ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/85",
+   "title": "かに地獄 新橋（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/86",
+   "title": "KUSHI TO BUDOU 新宿（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "居酒屋",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/87",
+   "title": "お酒とビストロデリシュ（大塚）| つむログ",
+   "type": "restaurant",
+   "area": "大塚",
+   "genres": [
+    "フレンチ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/88",
+   "title": "鮨飛鳥（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/89",
+   "title": "ホルモン青木 大宮駅すずらん通り店（大宮）| つむログ",
+   "type": "restaurant",
+   "area": "大宮",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/90",
+   "title": "翔び翔（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/91",
+   "title": "地酒や もっと（新大塚）| つむログ",
+   "type": "restaurant",
+   "area": "新大塚",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/92",
+   "title": "肉バル SHOUTAIAN 渋谷店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "寿司",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/93",
+   "title": "たきした（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "和食",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/94",
+   "title": "大衆酒場 カラカゼ（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋",
+    "イタリアン",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/95",
+   "title": "EUREKA！（ユリーカ）（西麻布）| つむログ",
+   "type": "restaurant",
+   "area": "西麻布",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/96",
+   "title": "かかと（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/97",
+   "title": "元気厨房力こぶ（武蔵小杉）| つむログ",
+   "type": "restaurant",
+   "area": "武蔵小杉",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/98",
+   "title": "横浜みかん（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "居酒屋",
+    "イタリアン",
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/99",
+   "title": "オモウツボ 武蔵小杉店（武蔵小杉）| つむログ",
+   "type": "restaurant",
+   "area": "武蔵小杉",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/100",
+   "title": "FISH MARKET 恵比寿（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "イタリアン",
+    "ビストロ",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/101",
+   "title": "祭（御茶ノ水）| つむログ",
+   "type": "restaurant",
+   "area": "御茶ノ水",
+   "genres": [
+    "もんじゃ・お好み焼き",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/102",
+   "title": "焼肉ホルモンぼんず〜絆〜 新宿本館（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "寿司",
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/103",
+   "title": "大衆酒場こいさご 大井町本店（大井町）| つむログ",
+   "type": "restaurant",
+   "area": "大井町",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/104",
+   "title": "立食い寿司 根室花まる エキュートエディション新橋店（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "寿司",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/105",
+   "title": "バー＆ラウンジZATTA（ヒルトン東京）（西新宿）| つむログ",
+   "type": "restaurant",
+   "area": "西新宿",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/106",
+   "title": "中目黒 焼肉はなび（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/107",
+   "title": "赤坂 鮨 大谷（赤坂）| つむログ",
+   "type": "restaurant",
+   "area": "赤坂",
+   "genres": [
+    "寿司",
+    "日本酒"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/108",
+   "title": "大浜丸 魚力（北茨城）| つむログ",
+   "type": "restaurant",
+   "area": "北茨城",
+   "genres": [
+    "海鮮",
+    "定食・食堂",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/109",
+   "title": "チャンパー 伊勢丹会館店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "タイ料理"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/110",
+   "title": "恵比寿　鮨はつめ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/111",
+   "title": "きしもと食堂（沖縄）| つむログ",
+   "type": "restaurant",
+   "area": "沖縄",
+   "genres": [
+    "そば・うどん",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/112",
+   "title": "キングタコス 金武本店（金武）| つむログ",
+   "type": "restaurant",
+   "area": "金武",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/113",
+   "title": "きんぱぎんぱ（北谷）| つむログ",
+   "type": "restaurant",
+   "area": "北谷",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/114",
+   "title": "旬菜処びいどろ（那覇）| つむログ",
+   "type": "restaurant",
+   "area": "那覇",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/115",
+   "title": "厚切り牛タン 焼肉 一心たん助 目黒店（目黒）| つむログ",
+   "type": "restaurant",
+   "area": "目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/116",
+   "title": "磯丸（熱海）| つむログ",
+   "type": "restaurant",
+   "area": "熱海",
+   "genres": [
+    "寿司",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/117",
+   "title": "おでん菊一（金沢）| つむログ",
+   "type": "restaurant",
+   "area": "金沢",
+   "genres": [
+    "居酒屋",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/118",
+   "title": "水口食堂（浅草）| つむログ",
+   "type": "restaurant",
+   "area": "浅草",
+   "genres": [
+    "居酒屋",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/119",
+   "title": "焼肉 冷麺 てっちゃん 中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/120",
+   "title": "やまに水産（福井）| つむログ",
+   "type": "restaurant",
+   "area": "福井",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/121",
+   "title": "味の王様（福井）| つむログ",
+   "type": "restaurant",
+   "area": "福井",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/122",
+   "title": "アンカラ（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/123",
+   "title": "焼鳥酒場 本田商店 中目黒（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/124",
+   "title": "炭火焼 生ラム ジンギスカン だるまや 新宿三丁目店（新宿三丁目）| つむログ",
+   "type": "restaurant",
+   "area": "新宿三丁目",
+   "genres": [
+    "ジンギスカン",
+    "肉料理",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/125",
+   "title": "天寿し 横浜店（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "寿司",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/126",
+   "title": "酒処 いたや（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/127",
+   "title": "魚貞（幡ヶ谷）| つむログ",
+   "type": "restaurant",
+   "area": "幡ヶ谷",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/128",
+   "title": "北海道&沖縄酒場【シブネコ】（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "焼肉",
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/129",
+   "title": "鮨処 一石三鳥（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "寿司",
+    "日本酒",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/130",
+   "title": "焼肉 ミツクニ 六本木（西麻布）| つむログ",
+   "type": "restaurant",
+   "area": "西麻布",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/131",
+   "title": "InterContinental Yokohama Pier 8（みなとみらい）| つむログ",
+   "type": "restaurant",
+   "area": "みなとみらい",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/132",
+   "title": "恵比寿 今市（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/133",
+   "title": "TEXMEX FACTORY 渋谷公園通り店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/134",
+   "title": "鳥よし 中目黒分店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/135",
+   "title": "鶏舎（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "ラーメン",
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/136",
+   "title": "三茶 貝介（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/137",
+   "title": "赤鬼（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/138",
+   "title": "ネオ和食居酒屋 君に会いたくなるから。横浜店（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/139",
+   "title": "正ちゃん（浅草）| つむログ",
+   "type": "restaurant",
+   "area": "浅草",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/140",
+   "title": "浅草 ASA虎（浅草）| つむログ",
+   "type": "restaurant",
+   "area": "浅草",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/141",
+   "title": "日本のお酒と馬肉料理　うまえびす（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "寿司",
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/142",
+   "title": "バル デ オピンチョ（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/143",
+   "title": "恵比寿焼肉 酒と焼肉ニュートミー（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/144",
+   "title": "calore（門前仲町）| つむログ",
+   "type": "restaurant",
+   "area": "門前仲町",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/145",
+   "title": "sqall（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/146",
+   "title": "立ち飲み居酒屋 ますらお（門前仲町）| つむログ",
+   "type": "restaurant",
+   "area": "門前仲町",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/147",
+   "title": "魚寅本店（横浜）| つむログ",
+   "type": "restaurant",
+   "area": "横浜",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/148",
+   "title": "焼きとん まるや（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/149",
+   "title": "魚屋豪椀（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/150",
+   "title": "萬太郎 Jr.（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/151",
+   "title": "もつ焼 でん アメ横店（上野）| つむログ",
+   "type": "restaurant",
+   "area": "上野",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/152",
+   "title": "your dining（千歳船橋）| つむログ",
+   "type": "restaurant",
+   "area": "千歳船橋",
+   "genres": [
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/153",
+   "title": "焼肉バズーカF（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/154",
+   "title": "Aburi TORA 熟成鮨と炙り鮨 二子玉川店（二子玉川）| つむログ",
+   "type": "restaurant",
+   "area": "二子玉川",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/155",
+   "title": "PARLOR GREEN APPLE（六本木）| つむログ",
+   "type": "restaurant",
+   "area": "六本木",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/156",
+   "title": "#ヒロキヤ六本木（六本木）| つむログ",
+   "type": "restaurant",
+   "area": "六本木",
+   "genres": [
+    "焼肉",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/157",
+   "title": "Okinawa Soba Eibun（沖縄）| つむログ",
+   "type": "restaurant",
+   "area": "沖縄",
+   "genres": [
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/158",
+   "title": "那覇市第一牧志公設市場（牧志）| つむログ",
+   "type": "restaurant",
+   "area": "牧志",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/159",
+   "title": "大安丸（沖縄）| つむログ",
+   "type": "restaurant",
+   "area": "沖縄",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/160",
+   "title": "ゆうなんぎい（沖縄）| つむログ",
+   "type": "restaurant",
+   "area": "沖縄",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/161",
+   "title": "じまんや 那覇店（那覇）| つむログ",
+   "type": "restaurant",
+   "area": "那覇",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/162",
+   "title": "Clandestino 41（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "イタリアン",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/163",
+   "title": "JAM17 DINING（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/164",
+   "title": "AMPM（神戸）| つむログ",
+   "type": "restaurant",
+   "area": "神戸",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/165",
+   "title": "中目黒 大衆焼肉 暴飲暴食（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/166",
+   "title": "木の花（大宮）| つむログ",
+   "type": "restaurant",
+   "area": "大宮",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/167",
+   "title": "まんまじぃま（高円寺）| つむログ",
+   "type": "restaurant",
+   "area": "高円寺",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/168",
+   "title": "三政（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/169",
+   "title": "MOMO Stand Tokyo（広尾）| つむログ",
+   "type": "restaurant",
+   "area": "広尾",
+   "genres": [
+    "バー",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/170",
+   "title": "HATCOFFEE（浅草）| つむログ",
+   "type": "restaurant",
+   "area": "浅草",
+   "genres": [
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/171",
+   "title": "志婦や（浅草）| つむログ",
+   "type": "restaurant",
+   "area": "浅草",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/172",
+   "title": "武ちゃん（東銀座）| つむログ",
+   "type": "restaurant",
+   "area": "東銀座",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/173",
+   "title": "A9（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/174",
+   "title": "naturam kazuya sugiura（二子玉川）| つむログ",
+   "type": "restaurant",
+   "area": "二子玉川",
+   "genres": [
+    "フレンチ",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/175",
+   "title": "すこぶる（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/176",
+   "title": "角打ち割烹 三才（中野）| つむログ",
+   "type": "restaurant",
+   "area": "中野",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/177",
+   "title": "焼き鳥とワイン 源（六本木）| つむログ",
+   "type": "restaurant",
+   "area": "六本木",
+   "genres": [
+    "焼鳥",
+    "中華",
+    "ワイン"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/178",
+   "title": "鮨 〓凪（六本木）| つむログ",
+   "type": "restaurant",
+   "area": "六本木",
+   "genres": [
+    "寿司",
+    "バー"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/179",
+   "title": "寿司とワイン　サンフランスシコ（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "寿司",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/180",
+   "title": "新仙（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/181",
+   "title": "PiNCHO! 鉄板スペイン串（目黒）| つむログ",
+   "type": "restaurant",
+   "area": "目黒",
+   "genres": [
+    "居酒屋",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/182",
+   "title": "まくら とよかつ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/183",
+   "title": "西麻布けんしろう（西麻布）| つむログ",
+   "type": "restaurant",
+   "area": "西麻布",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/184",
+   "title": "千石寿司（千石）| つむログ",
+   "type": "restaurant",
+   "area": "千石",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/185",
+   "title": "はがくれ（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/186",
+   "title": "すし独楽（都立大学）| つむログ",
+   "type": "restaurant",
+   "area": "都立大学",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/187",
+   "title": "炭焼居酒場 IGOR COSY 渋谷本店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/188",
+   "title": "小料理美好（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/189",
+   "title": "焼鳥 伊志井（小樽）| つむログ",
+   "type": "restaurant",
+   "area": "小樽",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/190",
+   "title": "海味はちきょう 本店（すすきの）| つむログ",
+   "type": "restaurant",
+   "area": "すすきの",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/191",
+   "title": "ピカンティ（札幌）| つむログ",
+   "type": "restaurant",
+   "area": "札幌",
+   "genres": [
+    "カレー",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/192",
+   "title": "話食屋 ひろ志（すすきの）| つむログ",
+   "type": "restaurant",
+   "area": "すすきの",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/193",
+   "title": "もつやき大膳 学芸大学（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/195",
+   "title": "呑める魚屋 魚草（上野）| つむログ",
+   "type": "restaurant",
+   "area": "上野",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/196",
+   "title": "Ironbark Grill & Bar（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [
+    "バー"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/197",
+   "title": "The Pig & The Lady（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/198",
+   "title": "伸喜（野毛）| つむログ",
+   "type": "restaurant",
+   "area": "野毛",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/199",
+   "title": "自由軒 難波本店（難波）| つむログ",
+   "type": "restaurant",
+   "area": "難波",
+   "genres": [
+    "カレー",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/200",
+   "title": "大安（天満）| つむログ",
+   "type": "restaurant",
+   "area": "天満",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/201",
+   "title": "お好み焼き酒場 O（難波）| つむログ",
+   "type": "restaurant",
+   "area": "難波",
+   "genres": [
+    "そば・うどん",
+    "もんじゃ・お好み焼き",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/202",
+   "title": "神戸牛ステーキ 彩ダイニング（神戸）| つむログ",
+   "type": "restaurant",
+   "area": "神戸",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/203",
+   "title": "田無漁港直売所（田無）| つむログ",
+   "type": "restaurant",
+   "area": "田無",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/204",
+   "title": "煮炊屋 金菜（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "和食"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/205",
+   "title": "La maison d'ami 　ラ メゾン ダミ（目黒）| つむログ",
+   "type": "restaurant",
+   "area": "目黒",
+   "genres": [
+    "フレンチ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/206",
+   "title": "京華樓 本館（横浜中華街）| つむログ",
+   "type": "restaurant",
+   "area": "横浜中華街",
+   "genres": [
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/207",
+   "title": "RISTORANTE E'VOLTA Unico Polo（みなとみらい）| つむログ",
+   "type": "restaurant",
+   "area": "みなとみらい",
+   "genres": [
+    "イタリアン",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/208",
+   "title": "北前そば高田屋川崎駅前店（川崎）| つむログ",
+   "type": "restaurant",
+   "area": "川崎",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/209",
+   "title": "焼鳥 鳥美庵 新宿本店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/210",
+   "title": "居酒屋いずみ（江戸川橋）| つむログ",
+   "type": "restaurant",
+   "area": "江戸川橋",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/211",
+   "title": "激辛グルメ春祭り2023（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "ラーメン",
+    "中華"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/212",
+   "title": "第二力酒蔵（中野）| つむログ",
+   "type": "restaurant",
+   "area": "中野",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/213",
+   "title": "CHOMPOO 渋谷パルコ店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "カレー",
+    "タイ料理"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/214",
+   "title": "スタンドイン鳥（二子玉川）| つむログ",
+   "type": "restaurant",
+   "area": "二子玉川",
+   "genres": [
+    "居酒屋",
+    "中華"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/215",
+   "title": "とさかーな 武蔵小杉創業本店（武蔵小杉）| つむログ",
+   "type": "restaurant",
+   "area": "武蔵小杉",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/216",
+   "title": "ろばた焼 北海（大宮）| つむログ",
+   "type": "restaurant",
+   "area": "大宮",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/217",
+   "title": "渋谷 #アテと音 酒場（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "焼鳥",
+    "バー"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/218",
+   "title": "ビーフキッチン 渋谷店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/219",
+   "title": "貝 刺身専門店 しらはら（野毛）| つむログ",
+   "type": "restaurant",
+   "area": "野毛",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/220",
+   "title": "野毛末廣（野毛）| つむログ",
+   "type": "restaurant",
+   "area": "野毛",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/221",
+   "title": "貝せん（高円寺）| つむログ",
+   "type": "restaurant",
+   "area": "高円寺",
+   "genres": [
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/222",
+   "title": "恵比寿食堂 美星（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/223",
+   "title": "nyuly（NYU）（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/224",
+   "title": "焼肉おおにし 祐天寺店（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "焼肉",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/225",
+   "title": "串焼きと煮野菜 下北沢の零や（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/226",
+   "title": "レグリエ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "フレンチ",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/227",
+   "title": "祐天寺 Bob（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "居酒屋",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/228",
+   "title": "酒場浮雲（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "ワイン"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/229",
+   "title": "本牧漁亭（山下公園）| つむログ",
+   "type": "restaurant",
+   "area": "山下公園",
+   "genres": [
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/230",
+   "title": "スパイラル（円山町）| つむログ",
+   "type": "restaurant",
+   "area": "円山町",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/231",
+   "title": "中国名菜景徳鎮（横浜中華街）| つむログ",
+   "type": "restaurant",
+   "area": "横浜中華街",
+   "genres": [
+    "ラーメン",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/232",
+   "title": "L'AS MINAMIAOYAMA（表参道）| つむログ",
+   "type": "restaurant",
+   "area": "表参道",
+   "genres": [
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/234",
+   "title": "和牛の神様（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "焼肉",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/235",
+   "title": "肉の森（原宿）| つむログ",
+   "type": "restaurant",
+   "area": "原宿",
+   "genres": [
+    "バー",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/236",
+   "title": "魚三四味家 すみよし（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/237",
+   "title": "博多うどん酒場イチカバチカ 恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/238",
+   "title": "陽ノ鳥（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/239",
+   "title": "三茶呑場 マルコ（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/240",
+   "title": "小野田商店（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/241",
+   "title": "立呑みソルト（赤羽）| つむログ",
+   "type": "restaurant",
+   "area": "赤羽",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/242",
+   "title": "佐藤商店（赤羽）| つむログ",
+   "type": "restaurant",
+   "area": "赤羽",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/243",
+   "title": "スナック和（石垣島）| つむログ",
+   "type": "restaurant",
+   "area": "石垣島",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/244",
+   "title": "ひとし 石敢當店（石垣島）| つむログ",
+   "type": "restaurant",
+   "area": "石垣島",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/245",
+   "title": "立ち飲み いこい 本店（赤羽）| つむログ",
+   "type": "restaurant",
+   "area": "赤羽",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/246",
+   "title": "丸健水産（赤羽）| つむログ",
+   "type": "restaurant",
+   "area": "赤羽",
+   "genres": [
+    "居酒屋",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/247",
+   "title": "日本酒と私（大阪）| つむログ",
+   "type": "restaurant",
+   "area": "大阪",
+   "genres": [
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/249",
+   "title": "ROKU KYOTO, LXR Hotels & Resorts（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/250",
+   "title": "博多長浜ラーメン みよし（先斗町）| つむログ",
+   "type": "restaurant",
+   "area": "先斗町",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/251",
+   "title": "おにかい（先斗町）| つむログ",
+   "type": "restaurant",
+   "area": "先斗町",
+   "genres": [
+    "居酒屋",
+    "和食",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/252",
+   "title": "菊乃井無碍山房（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/253",
+   "title": "鶴清（京都）| つむログ",
+   "type": "restaurant",
+   "area": "京都",
+   "genres": [
+    "定食・食堂",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/254",
+   "title": "ブーミン（志賀高原）| つむログ",
+   "type": "restaurant",
+   "area": "志賀高原",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/255",
+   "title": "肉ダイニング 暴れ牛 新宿三丁目店（新宿三丁目）| つむログ",
+   "type": "restaurant",
+   "area": "新宿三丁目",
+   "genres": [
+    "居酒屋",
+    "ステーキ",
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/256",
+   "title": "大衆酒場 牡蠣る。 赤坂店（赤坂）| つむログ",
+   "type": "restaurant",
+   "area": "赤坂",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/257",
+   "title": "丸万焼鳥本店（宮崎）| つむログ",
+   "type": "restaurant",
+   "area": "宮崎",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/258",
+   "title": "継ぎ足しとんこつ 二刀流（熊本）| つむログ",
+   "type": "restaurant",
+   "area": "熊本",
+   "genres": [
+    "ラーメン",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/259",
+   "title": "熊本ホルモン（熊本）| つむログ",
+   "type": "restaurant",
+   "area": "熊本",
+   "genres": [
+    "焼肉"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/260",
+   "title": "炭火・焼き鳥 鶫 熊本店（熊本）| つむログ",
+   "type": "restaurant",
+   "area": "熊本",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/261",
+   "title": "佐世保バーガー BigMan 佐世保ダイニング店（佐世保）| つむログ",
+   "type": "restaurant",
+   "area": "佐世保",
+   "genres": [
+    "カフェ",
+    "バー",
+    "ハンバーガー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/262",
+   "title": "庶民の料亭 ささいずみ（佐世保）| つむログ",
+   "type": "restaurant",
+   "area": "佐世保",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/263",
+   "title": "鳥きん 本店（佐世保）| つむログ",
+   "type": "restaurant",
+   "area": "佐世保",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/264",
+   "title": "蘇州林ちゃんぽん店（長崎中華街）| つむログ",
+   "type": "restaurant",
+   "area": "長崎中華街",
+   "genres": [
+    "中華",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/265",
+   "title": "みますや（小川町）| つむログ",
+   "type": "restaurant",
+   "area": "小川町",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/266",
+   "title": "激辛グルメ祭り（その他）| つむログ",
+   "type": "restaurant",
+   "area": "その他",
+   "genres": [
+    "中華"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/267",
+   "title": "産直かきと炉端焼 恵比寿 牡蠣ツ端（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/268",
+   "title": "俺の魚を食ってみろ 西新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/269",
+   "title": "海底撈火鍋 新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/270",
+   "title": "湯葉と豆腐の店 梅の花（その他）| つむログ",
+   "type": "restaurant",
+   "area": "その他",
+   "genres": [
+    "和食"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/271",
+   "title": "串カツぼっちゃんと恵比寿（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/272",
+   "title": "なかめのてっぺん 本店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/273",
+   "title": "お茶々（静岡）| つむログ",
+   "type": "restaurant",
+   "area": "静岡",
+   "genres": [
+    "居酒屋",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/274",
+   "title": "Äta 虎ノ門（虎ノ門）| つむログ",
+   "type": "restaurant",
+   "area": "虎ノ門",
+   "genres": [
+    "フレンチ",
+    "海鮮",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/275",
+   "title": "立喰い処 ちょこっと寿し（札幌）| つむログ",
+   "type": "restaurant",
+   "area": "札幌",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/277",
+   "title": "麺屋 雪風（札幌）| つむログ",
+   "type": "restaurant",
+   "area": "札幌",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/278",
+   "title": "さかなとお酒 うぉんたな（狸小路）| つむログ",
+   "type": "restaurant",
+   "area": "狸小路",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/279",
+   "title": "酒場 ソレデモヤッパリ（すすきの）| つむログ",
+   "type": "restaurant",
+   "area": "すすきの",
+   "genres": [
+    "居酒屋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/280",
+   "title": "せいすスタンド（すすきの）| つむログ",
+   "type": "restaurant",
+   "area": "すすきの",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/281",
+   "title": "札幌二条市場大磯（二条）| つむログ",
+   "type": "restaurant",
+   "area": "二条",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/282",
+   "title": "下町バル ながおか屋（上野）| つむログ",
+   "type": "restaurant",
+   "area": "上野",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/283",
+   "title": "ツキ　シュール　ラメール（竹芝）| つむログ",
+   "type": "restaurant",
+   "area": "竹芝",
+   "genres": [
+    "フレンチ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/284",
+   "title": "焼鳥つかだ（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/285",
+   "title": "大衆酒場レインカラー（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/286",
+   "title": "とり金 the2nd（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/287",
+   "title": "下北グレイヴィ餃子（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "居酒屋",
+    "中華",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/288",
+   "title": "はじけました（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "バー"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/289",
+   "title": "五本木カフェ（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/290",
+   "title": "北海道めんこい くまちゃん温泉 渋谷店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/291",
+   "title": "ハタハタ屋敷（有楽町）| つむログ",
+   "type": "restaurant",
+   "area": "有楽町",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/292",
+   "title": "まぐろとさば。 中目黒（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "バー",
+    "ハンバーガー",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/293",
+   "title": "渋谷 鳥ぶらん（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "ラーメン",
+    "居酒屋",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/294",
+   "title": "熊の焼鳥中目黒（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/295",
+   "title": "サンセットクルーズ（その他）| つむログ",
+   "type": "restaurant",
+   "area": "その他",
+   "genres": [
+    "寿司",
+    "和食",
+    "そば・うどん"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/296",
+   "title": "下北沢で酒とチーズと激辛料理（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "焼鳥",
+    "居酒屋",
+    "中華"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/297",
+   "title": "タルタルNUMA（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/298",
+   "title": "スペイン料理 パブロ（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/299",
+   "title": "BOUCHERIE AmiaBras（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "フレンチ",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/300",
+   "title": "龍鳳酒家（横浜中華街）| つむログ",
+   "type": "restaurant",
+   "area": "横浜中華街",
+   "genres": [
+    "中華",
+    "海鮮",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/301",
+   "title": "カクニマル（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/302",
+   "title": "鳥とサワー 鳥どシ 渋谷店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/303",
+   "title": "KOBE YAKITORI STAND 野乃鳥 新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "焼鳥",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/304",
+   "title": "TreVite（代々木）| つむログ",
+   "type": "restaurant",
+   "area": "代々木",
+   "genres": [
+    "イタリアン",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/305",
+   "title": "焼鳥スエヒロガリ（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/306",
+   "title": "bistro FUJI（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "フレンチ",
+    "バー",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/307",
+   "title": "WINE & Belgian Beer Hemel ミヤマス（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "フレンチ",
+    "バー",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/308",
+   "title": "bin（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "バー",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/309",
+   "title": "Restaurant Re:（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "日本酒",
+    "ワイン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/310",
+   "title": "立ち呑み 三ぶん（日比谷）| つむログ",
+   "type": "restaurant",
+   "area": "日比谷",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/311",
+   "title": "CINA New Modern Chinese（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "ラーメン",
+    "中華",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/313",
+   "title": "餃子歩兵 恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "中華"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/314",
+   "title": "寿司トおでん にのや 有楽町店（有楽町）| つむログ",
+   "type": "restaurant",
+   "area": "有楽町",
+   "genres": [
+    "寿司",
+    "海鮮",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/315",
+   "title": "Carnesio East（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "海鮮",
+    "カフェ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/317",
+   "title": "WINE&Craft Beer Bistro ミヤマス（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "フレンチ",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/318",
+   "title": "amme（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/319",
+   "title": "味楽ゆめり（金沢）| つむログ",
+   "type": "restaurant",
+   "area": "金沢",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/320",
+   "title": "魚屋スタンドふじ子（大阪）| つむログ",
+   "type": "restaurant",
+   "area": "大阪",
+   "genres": [
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/321",
+   "title": "廻転鮨 銀座おのでら本店（表参道）| つむログ",
+   "type": "restaurant",
+   "area": "表参道",
+   "genres": [
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/322",
+   "title": "かるいごちそう（新宿三丁目）| つむログ",
+   "type": "restaurant",
+   "area": "新宿三丁目",
+   "genres": [
+    "バー",
+    "ワイン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/323",
+   "title": "純米酒専門YATA 新宿三丁目店（新宿三丁目）| つむログ",
+   "type": "restaurant",
+   "area": "新宿三丁目",
+   "genres": [
+    "中華",
+    "バー",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/324",
+   "title": "天寅 自由が丘店（自由が丘）| つむログ",
+   "type": "restaurant",
+   "area": "自由が丘",
+   "genres": [
+    "天ぷら"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/325",
+   "title": "酒食堂 虎ノ門蒸留所（虎ノ門）| つむログ",
+   "type": "restaurant",
+   "area": "虎ノ門",
+   "genres": [
+    "居酒屋",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/326",
+   "title": "ESPRESSO D WORKS 恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/327",
+   "title": "寿司とワイン サンチャモニカ（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "寿司",
+    "海鮮",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/328",
+   "title": "鉄板焼 団（新橋）| つむログ",
+   "type": "restaurant",
+   "area": "新橋",
+   "genres": [
+    "もんじゃ・お好み焼き"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/329",
+   "title": "ホンカトリー カレーアンドスパイス（御茶ノ水）| つむログ",
+   "type": "restaurant",
+   "area": "御茶ノ水",
+   "genres": [
+    "カレー",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/330",
+   "title": "七福餃子楼（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/331",
+   "title": "キッチン 大宮 MARK IS みなとみらい店（みなとみらい）| つむログ",
+   "type": "restaurant",
+   "area": "みなとみらい",
+   "genres": [
+    "フレンチ",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/332",
+   "title": "プロースト東京 ソーセージ＆燻製バル 上野店（上野）| つむログ",
+   "type": "restaurant",
+   "area": "上野",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/333",
+   "title": "魚魚郎（ととろう）（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "おでん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/334",
+   "title": "タイ屋台 ラオラオ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "もんじゃ・お好み焼き",
+    "タイ料理"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/335",
+   "title": "雅叙園東京 LXR ホテルズ＆リゾーツ（目黒）| つむログ",
+   "type": "restaurant",
+   "area": "目黒",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/336",
+   "title": "囲炉裏バル カルボ（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "焼鳥",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/337",
+   "title": "酒羅場（三軒茶屋）| つむログ",
+   "type": "restaurant",
+   "area": "三軒茶屋",
+   "genres": [
+    "天ぷら"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/338",
+   "title": "hadaka kitchen（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "バー",
+    "ワイン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/339",
+   "title": "Drunkard　恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/340",
+   "title": "酒場 シナトラ 恵比寿（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "鍋",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/342",
+   "title": "板前バル LIVE FISH MARKET 日比谷グルメゾン店（日比谷）| つむログ",
+   "type": "restaurant",
+   "area": "日比谷",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "寿司"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/343",
+   "title": "サダキ デリ（SADAKI deli）（五反田）| つむログ",
+   "type": "restaurant",
+   "area": "五反田",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/344",
+   "title": "ひょうたん寿司（博多）| つむログ",
+   "type": "restaurant",
+   "area": "博多",
+   "genres": [
+    "寿司",
+    "海鮮",
+    "日本酒"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/345",
+   "title": "酒場 鳩乃湯 学芸大学店（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "居酒屋",
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/346",
+   "title": "我舎我舎（千歳烏山）| つむログ",
+   "type": "restaurant",
+   "area": "千歳烏山",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/347",
+   "title": "烏山みくりや（千歳烏山）| つむログ",
+   "type": "restaurant",
+   "area": "千歳烏山",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/348",
+   "title": "Nakameguro Galeria-中目黒ガレリア-イタリアン（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "居酒屋",
+    "イタリアン",
+    "和食"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/350",
+   "title": "ベリーギャレット（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "カフェ"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/351",
+   "title": "クッキアイオ（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/352",
+   "title": "CheeseTable 渋谷店（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/353",
+   "title": "博多ラーメン 琉（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/354",
+   "title": "呑ん所二〇九（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "天ぷら",
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/355",
+   "title": "ひとひら（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "和食",
+    "天ぷら",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/356",
+   "title": "Bistro Horitetsu（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "フレンチ",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/358",
+   "title": "クラフトビアマーケット 三越前店（三越前）| つむログ",
+   "type": "restaurant",
+   "area": "三越前",
+   "genres": [
+    "海鮮",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/359",
+   "title": "中目黒 Bistro Bolero（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/360",
+   "title": "陳家私菜（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "中華",
+    "鍋"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/361",
+   "title": "ろまん亭（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "カフェ",
+    "バー"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/362",
+   "title": "ふくべ（宇都宮）| つむログ",
+   "type": "restaurant",
+   "area": "宇都宮",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/363",
+   "title": "まん福亭（神泉）| つむログ",
+   "type": "restaurant",
+   "area": "神泉",
+   "genres": [
+    "居酒屋",
+    "和食"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/364",
+   "title": "シュマッツ 中目黒（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "バー",
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/365",
+   "title": "恵比寿 夜ノ森（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "居酒屋",
+    "海鮮",
+    "おでん",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/366",
+   "title": "LOVAT（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "イタリアン",
+    "ビストロ"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/367",
+   "title": "清来軒（新白河）| つむログ",
+   "type": "restaurant",
+   "area": "新白河",
+   "genres": [
+    "ラーメン",
+    "中華",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/368",
+   "title": "茶ばな（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "もんじゃ・お好み焼き"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/369",
+   "title": "伊勢五本店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "焼鳥",
+    "カレー",
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/370",
+   "title": "めっちゃらんまん食堂 中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/371",
+   "title": "いろは寿司（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "寿司",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/374",
+   "title": "成隆行蟹王府（上海）| つむログ",
+   "type": "restaurant",
+   "area": "上海",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/375",
+   "title": "旅亭 山の井（玉造温泉）| つむログ",
+   "type": "restaurant",
+   "area": "玉造温泉",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/377",
+   "title": "DRAセブン（西新宿）| つむログ",
+   "type": "restaurant",
+   "area": "西新宿",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/380",
+   "title": "恵比寿それがし（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/381",
+   "title": "山下本気うどん（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "そば・うどん",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/382",
+   "title": "Deli Fu Cious（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "バー",
+    "定食・食堂",
+    "ハンバーガー"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/384",
+   "title": "つなぎ（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "ラーメン",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/386",
+   "title": "居酒屋すいか（沖縄）| つむログ",
+   "type": "restaurant",
+   "area": "沖縄",
+   "genres": [
+    "居酒屋",
+    "天ぷら"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/387",
+   "title": "鰻う おか冨士（名古屋）| つむログ",
+   "type": "restaurant",
+   "area": "名古屋",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/388",
+   "title": "大甚本店（名古屋）| つむログ",
+   "type": "restaurant",
+   "area": "名古屋",
+   "genres": [
+    "居酒屋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/391",
+   "title": "らーめん恵本将裕中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/392",
+   "title": "Zepp Tokyo（その他）| つむログ",
+   "type": "restaurant",
+   "area": "その他",
+   "genres": [],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/393",
+   "title": "海南鶏飯食堂2 恵比寿店（恵比寿）| つむログ",
+   "type": "restaurant",
+   "area": "恵比寿",
+   "genres": [
+    "カフェ",
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/395",
+   "title": "ビアバー うしとら 壱号店（下北沢）| つむログ",
+   "type": "restaurant",
+   "area": "下北沢",
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/396",
+   "title": "石窯ナポリピッツァとパスタの店 マンママリー郷ヶ丘店（郷ヶ丘）| つむログ",
+   "type": "restaurant",
+   "area": "郷ヶ丘",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/397",
+   "title": "いちょう祭り（神宮外苑）| つむログ",
+   "type": "restaurant",
+   "area": "神宮外苑",
+   "genres": [],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/398",
+   "title": "川勢（荻窪）| つむログ",
+   "type": "restaurant",
+   "area": "荻窪",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/400",
+   "title": "SAKE MARKET 新宿店（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "日本酒"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/401",
+   "title": "麺屋音（北千住）| つむログ",
+   "type": "restaurant",
+   "area": "北千住",
+   "genres": [
+    "ラーメン",
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/402",
+   "title": "Taverna Uokin 西新宿（西新宿）| つむログ",
+   "type": "restaurant",
+   "area": "西新宿",
+   "genres": [
+    "イタリアン",
+    "海鮮"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/403",
+   "title": "もつ焼 でん 中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/404",
+   "title": "焼きあご塩らー麺 たかはし（新宿）| つむログ",
+   "type": "restaurant",
+   "area": "新宿",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/405",
+   "title": "有楽町ぶんか横丁（有楽町）| つむログ",
+   "type": "restaurant",
+   "area": "有楽町",
+   "genres": [
+    "そば・うどん"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/407",
+   "title": "晩杯屋（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/408",
+   "title": "潮品集潮州餐廳（台北）| つむログ",
+   "type": "restaurant",
+   "area": "台北",
+   "genres": [
+    "鍋"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/409",
+   "title": "ぎょうざ 新星（浜松）| つむログ",
+   "type": "restaurant",
+   "area": "浜松",
+   "genres": [
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/410",
+   "title": "うなぎ塚本（浜松）| つむログ",
+   "type": "restaurant",
+   "area": "浜松",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/411",
+   "title": "マンマ マリィ（郡山）| つむログ",
+   "type": "restaurant",
+   "area": "郡山",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/412",
+   "title": "鰓呼吸 中目黒店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/413",
+   "title": "炭焼ステーキハウス 葡萄屋（吉祥寺）| つむログ",
+   "type": "restaurant",
+   "area": "吉祥寺",
+   "genres": [
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/415",
+   "title": "回し寿司 活 活美登利 西武池袋店（池袋）| つむログ",
+   "type": "restaurant",
+   "area": "池袋",
+   "genres": [
+    "寿司"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/416",
+   "title": "すする まる弐（学芸大学）| つむログ",
+   "type": "restaurant",
+   "area": "学芸大学",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/417",
+   "title": "開楽 本店（池袋）| つむログ",
+   "type": "restaurant",
+   "area": "池袋",
+   "genres": [
+    "中華"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/418",
+   "title": "俺の割烹 やきとり 銀座9丁目（銀座）| つむログ",
+   "type": "restaurant",
+   "area": "銀座",
+   "genres": [
+    "焼鳥"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/420",
+   "title": "人類みな麺類（大阪）| つむログ",
+   "type": "restaurant",
+   "area": "大阪",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/422",
+   "title": "醤丸（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "ラーメン",
+    "カフェ"
+   ],
+   "status": "unknown"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/423",
+   "title": "中華おぐにちゃん（祐天寺）| つむログ",
+   "type": "restaurant",
+   "area": "祐天寺",
+   "genres": [
+    "中華",
+    "定食・食堂"
+   ],
+   "status": "closed"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/424",
+   "title": "答志島温泉 海心の宿 寿々波（答志島）| つむログ",
+   "type": "restaurant",
+   "area": "答志島",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/425",
+   "title": "コメダ珈琲店 栄四丁目店（名古屋）| つむログ",
+   "type": "restaurant",
+   "area": "名古屋",
+   "genres": [
+    "そば・うどん"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/426",
+   "title": "あつた蓬莱軒（名古屋）| つむログ",
+   "type": "restaurant",
+   "area": "名古屋",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/428",
+   "title": "中目黒ひつじ 目黒川店（中目黒）| つむログ",
+   "type": "restaurant",
+   "area": "中目黒",
+   "genres": [],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/429",
+   "title": "とら食堂（福島）| つむログ",
+   "type": "restaurant",
+   "area": "福島",
+   "genres": [
+    "ラーメン",
+    "定食・食堂"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/430",
+   "title": "ヴィレッジヴァンガード ダイナー吉祥寺（吉祥寺）| つむログ",
+   "type": "restaurant",
+   "area": "吉祥寺",
+   "genres": [
+    "バー",
+    "ハンバーガー"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/431",
+   "title": "つけ麺 五ノ神製作所（新宿三丁目）| つむログ",
+   "type": "restaurant",
+   "area": "新宿三丁目",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/432",
+   "title": "渋DRA（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "イタリアン"
+   ],
+   "status": "open"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/433",
+   "title": "酒呑気まるこ（渋谷）| つむログ",
+   "type": "restaurant",
+   "area": "渋谷",
+   "genres": [
+    "居酒屋",
+    "海鮮"
+   ],
+   "status": "open"
+  }
+ ]
+}

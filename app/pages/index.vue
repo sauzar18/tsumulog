@@ -1,12 +1,47 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '~/utils/site'
 
 const shops = shopsData as Shop[]
 
-const keyword = ref('')
-const selectedArea = ref('')
-const selectedGenre = ref('')
+const route = useRoute()
+const keyword = ref(typeof route.query.q === 'string' ? route.query.q : '')
+const selectedArea = ref(typeof route.query.area === 'string' ? route.query.area : '')
+const selectedGenre = ref(typeof route.query.genre === 'string' ? route.query.genre : '')
+
+// 静的書き出しでは初期表示時にクエリが空のため、マウント後にURLから復元する
+function applyQuery() {
+  const params = new URLSearchParams(window.location.search)
+  if (params.get('q')) keyword.value = params.get('q')!
+  if (params.get('area')) selectedArea.value = params.get('area')!
+  if (params.get('genre')) selectedGenre.value = params.get('genre')!
+}
+onMounted(() => {
+  const hasQuery = Boolean(new URLSearchParams(window.location.search).toString())
+  if (!hasQuery) restoreListState()
+  else {
+    // エリア等のクエリリンクで来た場合は復元せず、保留中の復元も解除する
+    try {
+      const raw = sessionStorage.getItem(LIST_STATE_KEY)
+      if (raw) sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ ...JSON.parse(raw), pendingReturn: undefined }))
+    }
+    catch { /* noop */ }
+  }
+  applyQuery()
+  // ルーターがクエリを復元するタイミングに備えて次フレームでも適用する
+  requestAnimationFrame(applyQuery)
+  window.addEventListener('scroll', onScroll, { passive: true })
+})
+onBeforeUnmount(() => {
+  saveListState(true)
+  window.removeEventListener('scroll', onScroll)
+})
+watch(() => route.query, () => {
+  if (typeof route.query.area === 'string') selectedArea.value = route.query.area
+  if (typeof route.query.genre === 'string') selectedGenre.value = route.query.genre
+  if (typeof route.query.q === 'string') keyword.value = route.query.q
+})
 const statusFilter = ref<'not-closed' | 'open' | 'all'>('not-closed')
 const sortBy = ref<'lastVisit' | 'visitCount' | 'name'>('lastVisit')
 const visibleCount = ref(48)
@@ -17,7 +52,11 @@ function countBy(values: string[][]) {
   return [...map.entries()].sort((a, b) => b[1] - a[1])
 }
 
-const areas = computed(() => countBy(shops.map(s => s.areas)).filter(([, n]) => n >= 2))
+const areas = computed(() =>
+  countBy(shops.map(s => s.areas))
+    .filter(([, n]) => n >= 2)
+    .sort((a, b) => (a[0] === 'その他' ? 1 : 0) - (b[0] === 'その他' ? 1 : 0) || b[1] - a[1] || a[0].localeCompare(b[0], 'ja')),
+)
 const genres = computed(() => countBy(shops.map(s => s.genres)))
 const topAreas = computed(() => areas.value.slice(0, 10))
 const topGenres = computed(() => genres.value.slice(0, 8))
@@ -63,9 +102,93 @@ const filtered = computed(() => {
   })
 })
 
+// 一覧の状態（絞り込み・表示件数・スクロール位置）を保持し、詳細から戻ったときに復元する
+const LIST_STATE_KEY = 'tsumulog-list-state'
+let restoring = false
+let scrollTicking = false
+let anchorId: number | null = null
+let anchorOffset = 0
+
+function saveListState(markReturn = false) {
+  try {
+    sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({
+      keyword: keyword.value,
+      area: selectedArea.value,
+      genre: selectedGenre.value,
+      status: statusFilter.value,
+      sort: sortBy.value,
+      visible: visibleCount.value,
+      scrollY: window.scrollY,
+      anchorId,
+      anchorOffset,
+      pendingReturn: markReturn || undefined,
+    }))
+  }
+  catch { /* sessionStorage不可の環境では保持しない */ }
+}
+
+function restoreListState() {
+  let raw: string | null = null
+  try { raw = sessionStorage.getItem(LIST_STATE_KEY) }
+  catch { return }
+  if (!raw) return
+  try {
+    const state = JSON.parse(raw)
+    restoring = true
+    keyword.value = state.keyword ?? ''
+    selectedArea.value = state.area ?? ''
+    selectedGenre.value = state.genre ?? ''
+    if (['not-closed', 'open', 'all'].includes(state.status)) statusFilter.value = state.status
+    if (['lastVisit', 'visitCount', 'name'].includes(state.sort)) sortBy.value = state.sort
+    visibleCount.value = Math.max(48, Number(state.visible) || 48)
+    nextTick(() => { restoring = false })
+    anchorId = state.anchorId ?? null
+    anchorOffset = Number(state.anchorOffset) || 0
+    if (state.pendingReturn && (anchorId || Number(state.scrollY) > 0)) {
+      const y = Number(state.scrollY) || 0
+      // クリックしたカードを目印に元の位置へ戻す。レイアウト確定まで数回補正する
+      const align = () => {
+        const card = anchorId
+          ? document.querySelector(`article a[href="/shops/${anchorId}"]`)?.closest('article')
+          : null
+        if (card) window.scrollTo({ top: window.scrollY + card.getBoundingClientRect().top - anchorOffset, behavior: 'instant' as ScrollBehavior })
+        else if (y > 0) window.scrollTo({ top: y, behavior: 'instant' as ScrollBehavior })
+      }
+      nextTick(() => requestAnimationFrame(() => requestAnimationFrame(align)))
+      setTimeout(align, 150)
+      setTimeout(align, 450)
+      setTimeout(align, 900)
+      setTimeout(align, 1800)
+      document.fonts?.ready.then(align).catch(() => {})
+    }
+    // 復元は一度だけ。次回以降の通常アクセスで勝手にスクロールしない
+    sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ ...state, pendingReturn: undefined }))
+  }
+  catch { restoring = false }
+}
+
+function onCardClick(event: MouseEvent) {
+  const link = (event.target as HTMLElement).closest('a[href^="/shops/"]')
+  const card = link?.closest('article')
+  if (!link || !card) return
+  anchorId = Number(link.getAttribute('href')!.split('/')[2]) || null
+  anchorOffset = card.getBoundingClientRect().top
+  saveListState(true)
+}
+
+function onScroll() {
+  if (scrollTicking) return
+  scrollTicking = true
+  requestAnimationFrame(() => {
+    scrollTicking = false
+    saveListState()
+  })
+}
+
 watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy], () => {
-  visibleCount.value = 48
+  if (!restoring) visibleCount.value = 48
 })
+watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount], () => saveListState())
 
 function reset() {
   keyword.value = ''
@@ -81,6 +204,54 @@ function toggleArea(area: string) {
 function toggleGenre(genre: string) {
   selectedGenre.value = selectedGenre.value === genre ? '' : genre
 }
+
+useHead({
+  title: SITE_TITLE,
+  link: [{ rel: 'canonical', href: `${SITE_URL}/` }],
+  meta: [
+    { name: 'description', content: SITE_DESCRIPTION },
+    { property: 'og:title', content: SITE_TITLE },
+    { property: 'og:description', content: SITE_DESCRIPTION },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: `${SITE_URL}/` },
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        'name': SITE_NAME,
+        'url': `${SITE_URL}/`,
+        'description': SITE_DESCRIPTION,
+        'inLanguage': 'ja',
+        'potentialAction': {
+          '@type': 'SearchAction',
+          'target': `${SITE_URL}/?q={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      }).replace(/</g, '\\u003c'),
+    },
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        'name': 'つむログ 掲載店',
+        'numberOfItems': shops.length,
+        'itemListElement': shops
+          .filter(shop => shop.status !== 'closed')
+          .slice(0, 50)
+          .map((shop, i) => ({
+            '@type': 'ListItem',
+            'position': i + 1,
+            'name': shop.name,
+            'url': `${SITE_URL}/shops/${shop.id}`,
+          })),
+      }).replace(/</g, '\\u003c'),
+    },
+  ],
+})
 </script>
 
 <template>
@@ -96,10 +267,10 @@ function toggleGenre(genre: string) {
       </div>
       <div class="mx-auto w-full max-w-6xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16">
         <p class="text-xs font-bold tracking-[0.4em] text-shu">
-          TOKYO GOURMET RECORD
+          GOURMET RECORD
         </p>
         <h1 class="mt-4 font-serif text-4xl font-black leading-[1.25] tracking-wide sm:text-5xl sm:leading-[1.2]">
-          東京のうまい店を、<br>
+          うまい店を、<br>
           歩いて集めた記録。
         </h1>
         <p class="mt-5 max-w-2xl leading-[1.95] text-ink-soft">
@@ -159,20 +330,20 @@ function toggleGenre(genre: string) {
             >
           </label>
           <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:w-auto">
-            <select v-model="selectedArea" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="selectedArea" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">エリアすべて</option>
               <option v-for="[area, n] in areas" :key="area" :value="area">{{ area }}（{{ n }}）</option>
             </select>
-            <select v-model="selectedGenre" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="selectedGenre" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">ジャンルすべて</option>
               <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genre }}（{{ n }}）</option>
             </select>
-            <select v-model="statusFilter" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="statusFilter" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="not-closed">閉店を除く</option>
               <option value="open">営業確認済みのみ</option>
               <option value="all">閉店も含める</option>
             </select>
-            <select v-model="sortBy" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+            <select v-model="sortBy" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="lastVisit">最近行った順</option>
               <option value="visitCount">訪問回数が多い順</option>
               <option value="name">店名順</option>
@@ -221,7 +392,7 @@ function toggleGenre(genre: string) {
         </p>
       </div>
 
-      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" @click.capture="onCardClick">
         <ShopCard v-for="shop in filtered.slice(0, visibleCount)" :key="shop.id" :shop="shop" />
       </div>
 

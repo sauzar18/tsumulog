@@ -3,11 +3,9 @@
     <div class="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6">
       <div class="flex flex-wrap items-start justify-between gap-8">
         <div>
-          <p class="font-serif text-2xl font-black tracking-[0.18em] text-paper">
-            つむログ
-          </p>
-          <p class="mt-2 max-w-md text-sm leading-relaxed">
-            東京のうまい店を、歩いて集めた記録。Instagram「@tsumu_log」で実際に訪れた飲食店を、写真と紹介コラムで綴っています。
+          <SiteLogo tone="paper" />
+          <p class="mt-4 max-w-md text-sm leading-relaxed">
+            うまい店を、歩いて集めた記録。Instagram「@tsumu_log」で実際に訪れた飲食店を、写真と紹介コラムで綴っています。
           </p>
         </div>
         <div class="text-sm leading-loose">

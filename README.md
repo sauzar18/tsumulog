@@ -28,18 +28,20 @@ pnpm generate   # .output/public に静的書き出し
 ## デプロイ
 
 Firebase プロジェクト `tsumulog-6b4ea`（`.firebaserc` に設定済み）へデプロイします。
-事前に `firebase login` 済みであることと、写真ZIPの配置（下記）が必要です。
+事前に写真ZIPの配置（下記）が必要です。firebase-tools は devDependencies に
+入っているので、グローバルインストールは不要です。
 
 ```bash
-pnpm generate
-firebase deploy --only hosting
+pnpm install
+pnpm exec firebase login   # 初回のみ
+pnpm deploy                # SEOファイル生成 → nuxt generate → firebase deploy --only hosting
 ```
 
 公開URL: https://tsumulog-6b4ea.web.app/
 
 ## データについて
 
-店舗データは `data/shops.json` です（434店）。
+店舗データは `data/shops.json` です（407店）。
 
 - 元データ: Instagram 投稿679件（2014-07-07〜2026-12-03、全件取得）から、
   位置情報タグ・キャプション・ハッシュタグをもとに店名／エリア／ジャンルを抽出・名寄せ。
@@ -71,10 +73,27 @@ unknown 64店は、店名が料理名・地名のみで特定できない店や�
 
 ### 写真について
 
-メイン画像は `public/images/shops/<id>.webp` を参照します。
+メイン画像は `public/images/shops/<id>.webp`、他の投稿画像は
+`public/images/shops/<id>-2.webp` 等（`data/shops.json` の `photos`）を参照します。
+詳細ページの「つむけんの一言」の下にギャラリーとして表示されます。
 全434店分を **4:3（800×600）・中央やや上寄せクロップ・ホワイトバランスと
 コントラスト・彩度を統一**して加工済みです（投稿写真が無い旧掲載3店は
 統一デザインのプレースホルダー画像）。
 
 GitHubコネクタではバイナリをpushできないため、画像はZIPで別途納品します。
 解凍して `public/images/shops/` に配置してからデプロイしてください。
+
+## SEO / LLM対策
+
+`pnpm generate`（と `pnpm deploy`）の前段で `scripts/seo.mjs` が
+`data/shops.json` から以下を `public/` に生成します。
+
+- `sitemap.xml`（トップ＋全407詳細ページ）
+- `robots.txt`（主要AIクローラーを明示的に許可）
+- `llms.txt` / `llms-full.txt`（サイト概要と全店要約）
+- `.well-known/ard.json`
+
+各ページには canonical / OGP / Twitter Card、JSON-LD
+（トップ: WebSite・ItemList、詳細: Restaurant・BreadcrumbList）が入ります。
+基準URLは `app/utils/site.ts` の `SITE_URL` で一元管理しています
+（独自ドメイン移行時はここと `scripts/seo.mjs` の同名定数を差し替え）。

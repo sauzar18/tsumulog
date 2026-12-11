@@ -1,0 +1,127 @@
+/**
+ * SEO / LLM対策ファイルの生成（pnpm generate / pnpm deploy の前段で実行）。
+ * data/shops.json から sitemap.xml / robots.txt / llms.txt / llms-full.txt /
+ * .well-known/ard.json を public/ に書き出す。
+ */
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const SITE_URL = 'https://tsumulog-6b4ea.web.app' // app/utils/site.ts と同じ値
+const shops = JSON.parse(readFileSync(join(root, 'data/shops.json'), 'utf8'))
+const today = new Date().toISOString().slice(0, 10)
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+const countBy = (lists) => {
+  const map = new Map()
+  for (const list of lists) for (const v of list) map.set(v, (map.get(v) ?? 0) + 1)
+  return [...map.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja'))
+}
+const areas = countBy(shops.map(s => s.areas))
+const genres = countBy(shops.map(s => s.genres))
+const open = shops.filter(s => s.status === 'open').length
+const closed = shops.filter(s => s.status === 'closed').length
+
+// --- sitemap.xml ---
+const urls = [
+  { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'weekly' },
+  ...shops.map(s => ({
+    loc: `${SITE_URL}/shops/${s.id}`,
+    priority: s.status === 'closed' ? '0.3' : '0.8',
+    changefreq: 'monthly',
+    lastmod: s.lastVisit ?? today,
+  })),
+]
+writeFileSync(join(root, 'public/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(u => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod ?? today}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+</urlset>
+`)
+
+// --- robots.txt（主要AIクローラーは明示的に許可） ---
+const aiBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Web', 'anthropic-ai',
+  'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bytespider', 'meta-externalagent']
+writeFileSync(join(root, 'public/robots.txt'), `# つむログ robots.txt
+User-agent: *
+Allow: /
+
+# AI検索・LLMクローラー（引用・要約での利用を許可）
+${aiBots.map(b => `User-agent: ${b}\nAllow: /`).join('\n\n')}
+
+Sitemap: ${SITE_URL}/sitemap.xml
+`)
+
+// --- llms.txt ---
+writeFileSync(join(root, 'public/llms.txt'), `# つむログ
+
+> Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（${closed}店）は検索結果から除外している。営業確認済みは${open}店。記録期間は2014年〜2026年。
+
+## 主要ページ
+
+- [トップ（お店検索）](${SITE_URL}/): エリア・ジャンル・キーワードで店を探せる
+- [全店一覧（LLM向け要約）](${SITE_URL}/llms-full.txt): 全${shops.length}店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
+
+## エリア別（件数順）
+
+${areas.filter(([, n]) => n >= 2).map(([a, n]) => `- [${a}（${n}店）](${SITE_URL}/?area=${encodeURIComponent(a)})`).join('\n')}
+
+## ジャンル別（件数順）
+
+${genres.filter(([, n]) => n >= 2).map(([g, n]) => `- [${g}（${n}店）](${SITE_URL}/?genre=${encodeURIComponent(g)})`).join('\n')}
+
+## 店詳細ページ
+
+各店の紹介コラム・写真・店舗情報は ${SITE_URL}/shops/<id> 形式（idは1〜${Math.max(...shops.map(s => s.id))}）。全店分は llms-full.txt と sitemap.xml に列挙している。
+
+## 注意
+
+- 店名・エリア・ジャンルはInstagram投稿からの抽出・推定を含む
+- 営業状況は確認できた店のみ「営業確認済み」と表示。営業時間・定休日は来店前に店舗へ確認が必要
+- 閉店が判明した店のページは記録として残し、閉店である旨を明記している
+`)
+
+// --- llms-full.txt ---
+const statusJa = { open: '営業確認済み', closed: '閉店', unknown: '営業未確認' }
+writeFileSync(join(root, 'public/llms-full.txt'), `# つむログ 全店一覧
+
+Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店の要約一覧。各店の詳細（紹介コラム・写真・店舗情報）は詳細URLを参照。
+
+${shops.map(s => [
+  `## ${s.name}`,
+  `- エリア: ${s.areas.join('・') || 'その他'} / ジャンル: ${s.genres.join('・') || '-'}`,
+  s.catch ? `- キャッチ: ${s.catch}` : null,
+  `- 営業状況: ${statusJa[s.status]}${s.lastVisit ? ` / 最終訪問: ${s.lastVisit}` : ''}${s.visitCount > 1 ? ` / 訪問${s.visitCount}回` : ''}`,
+  s.address ? `- 住所: ${s.address}` : null,
+  `- 詳細: ${SITE_URL}/shops/${s.id}`,
+].filter(Boolean).join('\n')).join('\n\n')}
+`)
+
+// --- .well-known/ard.json ---
+mkdirSync(join(root, 'public/.well-known'), { recursive: true })
+writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
+  name: 'つむログ',
+  description: `Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。`,
+  url: `${SITE_URL}/`,
+  language: 'ja',
+  resources: [
+    { type: 'sitemap', url: `${SITE_URL}/sitemap.xml` },
+    { type: 'llms', url: `${SITE_URL}/llms.txt` },
+    { type: 'llms-full', url: `${SITE_URL}/llms-full.txt` },
+    { type: 'robots', url: `${SITE_URL}/robots.txt` },
+  ],
+  pages: [
+    { url: `${SITE_URL}/`, title: 'つむログ | うまい店を、歩いて集めた記録', type: 'index' },
+    ...shops.map(s => ({
+      url: `${SITE_URL}/shops/${s.id}`,
+      title: `${s.name}（${s.areas[0] ?? ''}）| つむログ`,
+      type: 'restaurant',
+      area: s.areas[0] ?? null,
+      genres: s.genres,
+      status: s.status,
+    })),
+  ],
+}, null, 1) + '\n')
+
+console.log(`seo: sitemap ${urls.length} urls, areas ${areas.length}, genres ${genres.length}, shops ${shops.length}`)

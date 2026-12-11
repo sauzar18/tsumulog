@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96">
+  <rect width="320" height="96" fill="#faf6ee"/>
+  <g transform="translate(16 16) scale(1.3333)">
+    <rect x="2" y="2" width="44" height="44" rx="11" fill="#b23a2a"/>
+    <rect x="5.5" y="5.5" width="37" height="37" rx="8.5" fill="none" stroke="#faf6ee" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M17.5 17c-2.2-2.4 2.2-3.4 0-6" fill="none" stroke="#faf6ee" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M24.5 17c-2.2-2.4 2.2-3.4 0-6" fill="none" stroke="#faf6ee" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M37.5 9.5 28 23" stroke="#e9c88f" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M40.5 13.5 31.5 24" stroke="#e9c88f" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M10.5 24h27c-.9 6.4-5.8 10.4-13.5 10.4S11.4 30.4 10.5 24Z" fill="#faf6ee"/>
+    <path d="M16.5 29.6c2.2 1.7 13.8 1.7 15 0" fill="none" stroke="#a97c2f" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="18.5" y="37" width="11" height="2.2" rx="1.1" fill="#faf6ee"/>
+  </g>
+  <text x="96" y="54" font-family="'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif" font-size="38" font-weight="900" letter-spacing="5" fill="#26201a">つむ<tspan fill="#b23a2a">ログ</tspan></text>
+  <line x1="98" y1="70" x2="118" y2="70" stroke="#a97c2f" stroke-width="1.5"/>
+  <text x="126" y="74" font-family="'Noto Sans JP',sans-serif" font-size="11" font-weight="700" letter-spacing="5" fill="#8a7f70">TSUMULOG</text>
+  <line x1="228" y1="70" x2="248" y2="70" stroke="#a97c2f" stroke-width="1.5"/>
+</svg>
