@@ -146,20 +146,42 @@ function restoreListState() {
     anchorOffset = Number(state.anchorOffset) || 0
     if (state.pendingReturn && (anchorId || Number(state.scrollY) > 0)) {
       const y = Number(state.scrollY) || 0
-      // クリックしたカードを目印に元の位置へ戻す。レイアウト確定まで数回補正する
+      // クリックしたカードを目印に元の位置へ戻す。
+      // 補正はレイアウトが落ち着くまでの短時間だけ行い、ユーザーが
+      // スクロールし始めたら即座に打ち切って位置を上書きしない
+      let cancelled = false
+      const timers: ReturnType<typeof setTimeout>[] = []
+      const cancel = () => {
+        if (cancelled) return
+        cancelled = true
+        timers.forEach(clearTimeout)
+        window.removeEventListener('wheel', cancel)
+        window.removeEventListener('touchmove', cancel)
+        window.removeEventListener('pointerdown', cancel)
+        window.removeEventListener('keydown', cancel)
+      }
       const align = () => {
+        if (cancelled) return
         const card = anchorId
           ? document.querySelector(`article a[href="/shops/${anchorId}"]`)?.closest('article')
           : null
-        if (card) window.scrollTo({ top: window.scrollY + card.getBoundingClientRect().top - anchorOffset, behavior: 'instant' as ScrollBehavior })
-        else if (y > 0) window.scrollTo({ top: y, behavior: 'instant' as ScrollBehavior })
+        const target = card
+          ? window.scrollY + card.getBoundingClientRect().top - anchorOffset
+          : y
+        // ずれが小さいときは動かさない（微調整のがたつき防止）
+        if (Math.abs(target - window.scrollY) > 2)
+          window.scrollTo({ top: target, behavior: 'instant' as ScrollBehavior })
       }
-      nextTick(() => requestAnimationFrame(() => requestAnimationFrame(align)))
-      setTimeout(align, 150)
-      setTimeout(align, 450)
-      setTimeout(align, 900)
-      setTimeout(align, 1800)
+      window.addEventListener('wheel', cancel, { passive: true })
+      window.addEventListener('touchmove', cancel, { passive: true })
+      window.addEventListener('pointerdown', cancel, { passive: true })
+      window.addEventListener('keydown', cancel)
+      nextTick(() => requestAnimationFrame(align))
+      // Webフォント適用による文字の折り返し変化だけを短時間で吸収する
       document.fonts?.ready.then(align).catch(() => {})
+      timers.push(setTimeout(align, 400))
+      // 復元は最大1秒で終了し、リスナー・タイマーを全て解除する
+      timers.push(setTimeout(cancel, 1000))
     }
     // 復元は一度だけ。次回以降の通常アクセスで勝手にスクロールしない
     sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ ...state, pendingReturn: undefined }))
