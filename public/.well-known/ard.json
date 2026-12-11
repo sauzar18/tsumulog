@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店433店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店431店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -4070,14 +4070,6 @@
    "status": "unknown"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/379",
-   "title": "TOHOシネマズ 新宿（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/380",
    "title": "恵比寿それがし（恵比寿）| つむログ",
    "type": "restaurant",
@@ -4403,14 +4395,6 @@
     "定食・食堂"
    ],
    "status": "closed"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/414",
-   "title": "TOHOシネマズ 新宿（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [],
-   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/415",

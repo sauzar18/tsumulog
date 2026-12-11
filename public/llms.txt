@@ -1,11 +1,11 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店433店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは360店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店431店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは358店。記録期間は2014年〜2026年。
 
 ## 主要ページ
 
 - [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
-- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全433店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全431店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
 ## エリア別（件数順）
@@ -13,7 +13,7 @@
 - [中目黒（39店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%AD%E7%9B%AE%E9%BB%92)
 - [恵比寿（37店）](https://tsumulog-6b4ea.web.app/?area=%E6%81%B5%E6%AF%94%E5%AF%BF)
 - [渋谷（35店）](https://tsumulog-6b4ea.web.app/?area=%E6%B8%8B%E8%B0%B7)
-- [新宿（25店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E5%AE%BF)
+- [新宿（23店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E5%AE%BF)
 - [祐天寺（19店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%90%E5%A4%A9%E5%AF%BA)
 - [学芸大学（14店）](https://tsumulog-6b4ea.web.app/?area=%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6)
 - [新橋（13店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E6%A9%8B)
