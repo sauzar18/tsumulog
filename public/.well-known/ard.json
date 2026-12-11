@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店413店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店407店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -386,7 +386,8 @@
    "type": "restaurant",
    "area": "横浜",
    "genres": [
-    "寿司"
+    "寿司",
+    "海鮮"
    ],
    "status": "open"
   },
@@ -831,17 +832,6 @@
     "和食",
     "海鮮",
     "鍋"
-   ],
-   "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/78",
-   "title": "鮨浜はち（桜木町）| つむログ",
-   "type": "restaurant",
-   "area": "桜木町",
-   "genres": [
-    "寿司",
-    "海鮮"
    ],
    "status": "open"
   },
@@ -3115,7 +3105,9 @@
    "genres": [
     "居酒屋",
     "バー",
-    "ハンバーガー"
+    "ハンバーガー",
+    "海鮮",
+    "日本酒"
    ],
    "status": "open"
   },
@@ -3334,18 +3326,6 @@
     "定食・食堂"
    ],
    "status": "closed"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/312",
-   "title": "まぐろとさば。 中目黒（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/313",
@@ -3713,17 +3693,6 @@
    "status": "unknown"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/349",
-   "title": "恵比寿 夜ノ森（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/350",
    "title": "ベリーギャレット（祐天寺）| つむログ",
    "type": "restaurant",
@@ -3799,16 +3768,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/357",
-   "title": "博多ラーメン 琉（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/358",
    "title": "クラフトビアマーケット 三越前店（三越前）| つむログ",
    "type": "restaurant",
@@ -3867,7 +3826,8 @@
    "type": "restaurant",
    "area": "神泉",
    "genres": [
-    "居酒屋"
+    "居酒屋",
+    "和食"
    ],
    "status": "open"
   },
@@ -4030,16 +3990,6 @@
    "genres": [
     "ラーメン",
     "定食・食堂"
-   ],
-   "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/385",
-   "title": "ゆうなんぎい（国際通り）| つむログ",
-   "type": "restaurant",
-   "area": "国際通り",
-   "genres": [
-    "居酒屋"
    ],
    "status": "open"
   },
@@ -4419,17 +4369,6 @@
    "genres": [
     "居酒屋",
     "海鮮"
-   ],
-   "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/434",
-   "title": "まん福亭（神泉）| つむログ",
-   "type": "restaurant",
-   "area": "神泉",
-   "genres": [
-    "居酒屋",
-    "和食"
    ],
    "status": "open"
   }

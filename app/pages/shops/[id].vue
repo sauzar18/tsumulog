@@ -31,7 +31,8 @@ const searchUrl = computed(() => {
   return `https://www.google.com/search?q=${q}`
 })
 
-function formatDate(date: string) {
+function formatDate(date: string | null) {
+  if (!date) return ''
   const [y, m, d] = date.split('-')
   return `${y}年${Number(m)}月${Number(d)}日`
 }
@@ -236,19 +237,19 @@ useHead(() => ({
               >
                 <img
                   :src="photo.src"
-                  :alt="`${shop.name}の投稿写真（${formatDate(photo.date)}）`"
+                  :alt="photo.date ? `${shop.name}の投稿写真（${formatDate(photo.date)}）` : `${shop.name}の写真`"
                   width="800"
                   height="600"
                   loading="lazy"
                   class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line transition-transform duration-500 group-hover:scale-[1.02]"
                   :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
                 >
-                <span class="mt-1.5 block text-xs text-ink-faint">{{ formatDate(photo.date) }} の投稿</span>
+                <span v-if="photo.date" class="mt-1.5 block text-xs text-ink-faint">{{ formatDate(photo.date) }} の投稿</span>
               </a>
               <img
                 v-else
                 :src="photo.src"
-                :alt="`${shop.name}の投稿写真（${formatDate(photo.date)}）`"
+                :alt="photo.date ? `${shop.name}の投稿写真（${formatDate(photo.date)}）` : `${shop.name}の写真`"
                 width="800"
                 height="600"
                 loading="lazy"

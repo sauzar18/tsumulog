@@ -30,7 +30,7 @@ export type Shop = {
   /** メイン画像（public/images/shops/<id>.webp、4:3統一加工済み） */
   photo: string | null
   /** 他の投稿画像（public/images/shops/<id>-2.webp 等、メイン画像以外） */
-  photos: { src: string, date: string, url: string | null }[]
+  photos: { src: string, date: string | null, url: string | null }[]
   /** 一行キャッチコピー */
   catch: string | null
   /** 紹介コラム（段落の配列） */
