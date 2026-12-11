@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店425店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店413店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -744,7 +744,7 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/70",
-   "title": "日本臓器製薬（肥後橋）| つむログ",
+   "title": "日本酒 青い林檎（肥後橋）| つむログ",
    "type": "restaurant",
    "area": "肥後橋",
    "genres": [
@@ -752,7 +752,7 @@
     "和食",
     "日本酒"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/71",
@@ -1134,11 +1134,13 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/105",
-   "title": "ヒルトン東京 バス停（西新宿）| つむログ",
+   "title": "バー＆ラウンジZATTA（ヒルトン東京）（西新宿）| つむログ",
    "type": "restaurant",
    "area": "西新宿",
-   "genres": [],
-   "status": "unknown"
+   "genres": [
+    "バー"
+   ],
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/106",
@@ -1700,7 +1702,9 @@
    "title": "那覇市第一牧志公設市場（牧志）| つむログ",
    "type": "restaurant",
    "area": "牧志",
-   "genres": [],
+   "genres": [
+    "海鮮"
+   ],
    "status": "open"
   },
   {
@@ -2084,14 +2088,6 @@
     "バー"
    ],
    "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/194",
-   "title": "江ノ島（江の島）| つむログ",
-   "type": "restaurant",
-   "area": "江の島",
-   "genres": [],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/195",
@@ -2662,14 +2658,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/248",
-   "title": "道頓堀（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/249",
    "title": "ROKU KYOTO, LXR Hotels & Resorts（京都）| つむログ",
    "type": "restaurant",
@@ -2703,13 +2691,13 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/252",
-   "title": "八坂神社（京都）| つむログ",
+   "title": "菊乃井無碍山房（京都）| つむログ",
    "type": "restaurant",
    "area": "京都",
    "genres": [
     "カフェ"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/253",
@@ -2897,11 +2885,11 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/270",
-   "title": "梅の花（その他）| つむログ",
+   "title": "湯葉と豆腐の店 梅の花（その他）| つむログ",
    "type": "restaurant",
    "area": "その他",
    "genres": [
-    "定食・食堂"
+    "和食"
    ],
    "status": "unknown"
   },
@@ -2958,14 +2946,6 @@
    "genres": [
     "寿司"
    ],
-   "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/276",
-   "title": "小樽運河（小樽）| つむログ",
-   "type": "restaurant",
-   "area": "小樽",
-   "genres": [],
    "status": "open"
   },
   {
@@ -3401,17 +3381,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/316",
-   "title": "獅子の里（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/317",
    "title": "WINE&Craft Beer Bistro ミヤマス（新橋）| つむログ",
    "type": "restaurant",
@@ -3666,17 +3635,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/341",
-   "title": "Kanazawa, Ishikawa（金沢）| つむログ",
-   "type": "restaurant",
-   "area": "金沢",
-   "genres": [
-    "海鮮",
-    "おでん"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/342",
    "title": "板前バル LIVE FISH MARKET 日比谷グルメゾン店（日比谷）| つむログ",
    "type": "restaurant",
@@ -3905,13 +3863,13 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/363",
-   "title": "まんぷく亭（神泉）| つむログ",
+   "title": "まん福亭（神泉）| つむログ",
    "type": "restaurant",
    "area": "神泉",
    "genres": [
     "居酒屋"
    ],
-   "status": "unknown"
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/364",
@@ -4004,26 +3962,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/372",
-   "title": "十四代（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "日本酒"
-   ],
-   "status": "unknown"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/373",
-   "title": "パエリア（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/374",
    "title": "成隆行蟹王府（上海）| つむログ",
    "type": "restaurant",
@@ -4042,16 +3980,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/376",
-   "title": "Hiroshima（広島）| つむログ",
-   "type": "restaurant",
-   "area": "広島",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/377",
    "title": "DRAセブン（西新宿）| つむログ",
    "type": "restaurant",
@@ -4060,14 +3988,6 @@
     "居酒屋"
    ],
    "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/378",
-   "title": "Utsunomiya, Tochigi（宇都宮）| つむログ",
-   "type": "restaurant",
-   "area": "宇都宮",
-   "genres": [],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/380",
@@ -4101,17 +4021,6 @@
     "ハンバーガー"
    ],
    "status": "closed"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/383",
-   "title": "伊豆大島（伊豆大島）| つむログ",
-   "type": "restaurant",
-   "area": "伊豆大島",
-   "genres": [
-    "焼鳥",
-    "寿司"
-   ],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/384",
@@ -4162,14 +4071,6 @@
     "居酒屋"
    ],
    "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/389",
-   "title": "Nagoya（名古屋）| つむログ",
-   "type": "restaurant",
-   "area": "名古屋",
-   "genres": [],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/391",
@@ -4413,16 +4314,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/421",
-   "title": "大阪（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "unknown"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/422",
    "title": "醤丸（祐天寺）| つむログ",
    "type": "restaurant",
@@ -4502,10 +4393,12 @@
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/431",
-   "title": "つけ麺 五ノ神製作所（その他）| つむログ",
+   "title": "つけ麺 五ノ神製作所（新宿三丁目）| つむログ",
    "type": "restaurant",
-   "area": "その他",
-   "genres": [],
+   "area": "新宿三丁目",
+   "genres": [
+    "ラーメン"
+   ],
    "status": "open"
   },
   {
