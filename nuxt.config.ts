@@ -19,6 +19,7 @@ export default defineNuxtConfig({
         { name: 'description', content: SITE_DESCRIPTION },
         { name: 'theme-color', content: '#26201a' },
         { name: 'robots', content: 'index, follow, max-image-preview:large' },
+        { name: 'google-site-verification', content: 'eESRCLAPhwXhcqOqVcmJeBSJiETDGJXsqCsY3q_h4So' },
         { property: 'og:title', content: SITE_TITLE },
         { property: 'og:description', content: SITE_DESCRIPTION },
         { property: 'og:type', content: 'website' },
