@@ -19,6 +19,11 @@
               Instagram @tsumu_log
             </a>
           </p>
+          <p>
+            <a href="https://dopa-game.web.app/" target="_blank" rel="noopener noreferrer" class="underline-offset-4 hover:text-paper hover:underline">
+              飲み会パーティーゲーム ドパゲー
+            </a>
+          </p>
         </div>
       </div>
       <div class="mt-10 space-y-1 border-t border-paper/15 pt-6 text-xs leading-relaxed text-paper/50">
