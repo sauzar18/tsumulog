@@ -1,25 +1,25 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店431店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは358店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店428店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（29店）は検索結果から除外している。営業確認済みは356店。記録期間は2014年〜2026年。
 
 ## 主要ページ
 
 - [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
-- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全431店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全428店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
 ## エリア別（件数順）
 
 - [中目黒（39店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%AD%E7%9B%AE%E9%BB%92)
 - [恵比寿（37店）](https://tsumulog-6b4ea.web.app/?area=%E6%81%B5%E6%AF%94%E5%AF%BF)
-- [渋谷（35店）](https://tsumulog-6b4ea.web.app/?area=%E6%B8%8B%E8%B0%B7)
+- [渋谷（34店）](https://tsumulog-6b4ea.web.app/?area=%E6%B8%8B%E8%B0%B7)
 - [新宿（23店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E5%AE%BF)
 - [祐天寺（19店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%90%E5%A4%A9%E5%AF%BA)
 - [学芸大学（14店）](https://tsumulog-6b4ea.web.app/?area=%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6)
 - [新橋（13店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E6%A9%8B)
 - [大阪（12店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E9%98%AA)
 - [札幌（10店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%AD%E5%B9%8C)
-- [その他（9店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
+- [その他（8店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [横浜（8店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C)
 - [京都（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%BA%AC%E9%83%BD)
 - [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B)
@@ -72,7 +72,6 @@
 - [赤坂見附（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E5%9D%82%E8%A6%8B%E9%99%84)
 - [先斗町（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%85%88%E6%96%97%E7%94%BA)
 - [千歳烏山（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%8D%83%E6%AD%B3%E7%83%8F%E5%B1%B1)
-- [川崎（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%B7%9D%E5%B4%8E)
 - [中野（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%AD%E9%87%8E)
 - [二条（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%BA%8C%E6%9D%A1)
 - [日本橋（2店）](https://tsumulog-6b4ea.web.app/?area=%E6%97%A5%E6%9C%AC%E6%A9%8B)

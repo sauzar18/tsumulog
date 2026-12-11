@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店431店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店428店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -4211,14 +4211,6 @@
    "status": "open"
   },
   {
-   "url": "https://tsumulog-6b4ea.web.app/shops/394",
-   "title": "渋谷ヒカリエ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [],
-   "status": "open"
-  },
-  {
    "url": "https://tsumulog-6b4ea.web.app/shops/395",
    "title": "ビアバー うしとら 壱号店（下北沢）| つむログ",
    "type": "restaurant",
@@ -4255,14 +4247,6 @@
     "定食・食堂"
    ],
    "status": "open"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/399",
-   "title": "Yahoo! JAPAN（ヤフー）（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [],
-   "status": "unknown"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/400",
@@ -4323,14 +4307,6 @@
     "そば・うどん"
    ],
    "status": "unknown"
-  },
-  {
-   "url": "https://tsumulog-6b4ea.web.app/shops/406",
-   "title": "川崎競馬場（川崎）| つむログ",
-   "type": "restaurant",
-   "area": "川崎",
-   "genres": [],
-   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/407",
