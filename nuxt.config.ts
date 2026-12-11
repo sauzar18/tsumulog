@@ -1,89 +1,29 @@
-import { Configuration } from '@nuxt/types'
-const config: Configuration = {
-  mode: 'universal',
-  /*
-  ** Headers of the page
-  */
-  head: {
-    titleTemplate: '%s｜つむログ',
-    meta: [
-      { charset: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'format-detection', content: 'telephone=no' },
-      { name: 'theme-color', content: '#ffe79a' },
-      { property: 'og:type', content: 'https://tsumulog.jp/' },
-      { property: 'og:image', content: 'https://tsumulog.jp/images/ogp.png' },
-      { name: 'twitter:card', content: 'summary' },
-      { name: 'twitter:site', content: '@slboy18' }
-    ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-      { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css?family=Kosugi+Maru&display=swap&subset=japanese' }
-    ]
+import tailwindcss from '@tailwindcss/vite'
+
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-11',
+  devtools: { enabled: false },
+  css: ['~/assets/css/main.css'],
+  vite: {
+    plugins: [tailwindcss()],
   },
-  /*
-  ** Customize the progress-bar color
-  */
-  loading: { color: '#fff' },
-  /*
-  ** Global CSS
-  */
-  css: [
-  ],
-  /*
-  ** Plugins to load before mounting the App
-  */
-  plugins: [
-  ],
-  /*
-  ** Nuxt.js dev-modules
-  */
-  buildModules: [
-    // Doc: https://github.com/nuxt-community/eslint-module
-    '@nuxtjs/eslint-module',
-    // Doc: https://github.com/nuxt-community/stylelint-module
-    '@nuxtjs/stylelint-module',
-    '@nuxt/typescript-build'
-  ],
-  /*
-  ** Nuxt.js modules
-  */
-  modules: [
-    // Doc: https://axios.nuxtjs.org/usage
-    '@nuxtjs/axios',
-    '@nuxtjs/pwa'
-  ],
-  pwa: {
-    manifest: {
-      name: 'つむログ',
-      lang: 'ja',
-      short_name: 'つむログ',
-      theme_color: '#ffe79a',
-      background_color: '#feffdf',
+  app: {
+    head: {
+      htmlAttrs: { lang: 'ja' },
+      title: 'つむログ | 閉店していない店を検索',
+      meta: [
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: 'Instagram「つむログ」で訪れた飲食店を、エリア・ジャンル・店名で検索。閉店が判明した店は結果から除外します。' },
+        { name: 'theme-color', content: '#b45309' },
+        { property: 'og:title', content: 'つむログ | 閉店していない店を検索' },
+        { property: 'og:description', content: 'Instagramで訪れた飲食店をエリア・ジャンル・店名で検索できるサイト。' },
+        { property: 'og:type', content: 'website' },
+      ],
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
-    workbox: {
-      dev: false
-    }
   },
-  /*
-  ** Axios module configuration
-  ** See https://axios.nuxtjs.org/options
-  */
-  axios: {
+  nitro: {
+    prerender: { routes: ['/'] },
   },
-  /*
-  ** Build configuration
-  */
-  build: {
-    /*
-    ** You can extend webpack config here
-    */
-    filenames: {
-      app: ({ isDev }) => isDev ? '[name].[hash].js' : '[chunkhash].js',
-      chunk: ({ isDev }) => isDev ? '[name].[hash].js' : '[chunkhash].js'
-    },
-    extend (config, ctx) {
-    }
-  }
-}
-export default config
+})
