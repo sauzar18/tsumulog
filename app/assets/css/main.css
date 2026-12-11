@@ -1,10 +1,72 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+  --font-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+
+  --color-paper: #faf6ee;
+  --color-paper-deep: #f3ead9;
+  --color-ink: #26201a;
+  --color-ink-soft: #5c5348;
+  --color-ink-faint: #8a7f70;
+  --color-shu: #b23a2a;
+  --color-shu-deep: #93301f;
+  --color-kin: #a97c2f;
+  --color-line: #e3d7c3;
+  --color-card: #fffdf8;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: #fffbeb;
-  color: #292524;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #e8c9a0;
+}
+
+/* 紙の質感をほんのり */
+.paper-texture {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(169, 124, 47, 0.14), transparent),
+    radial-gradient(rgba(38, 32, 26, 0.025) 1px, transparent 1px);
+  background-size: auto, 22px 22px;
+}
+
+/* 縦書きの飾り文字 */
+.vertical-rl {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.35em;
+}
+
+/* 記事本文 */
+.article-body p {
+  line-height: 2.05;
+  letter-spacing: 0.02em;
+}
+.article-body p + p {
+  margin-top: 1.4em;
+}
+
+/* カードの写真ホバー */
+.shop-card img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.shop-card:hover img {
+  transform: scale(1.045);
+}
+
+/* チップ列のスクロールバー非表示 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
 }

@@ -9,7 +9,7 @@ const selectedArea = ref('')
 const selectedGenre = ref('')
 const statusFilter = ref<'not-closed' | 'open' | 'all'>('not-closed')
 const sortBy = ref<'lastVisit' | 'visitCount' | 'name'>('lastVisit')
-const visibleCount = ref(60)
+const visibleCount = ref(48)
 
 function countBy(values: string[][]) {
   const map = new Map<string, number>()
@@ -19,6 +19,8 @@ function countBy(values: string[][]) {
 
 const areas = computed(() => countBy(shops.map(s => s.areas)).filter(([, n]) => n >= 2))
 const genres = computed(() => countBy(shops.map(s => s.genres)))
+const topAreas = computed(() => areas.value.slice(0, 10))
+const topGenres = computed(() => genres.value.slice(0, 8))
 
 const stats = computed(() => ({
   total: shops.length,
@@ -26,6 +28,18 @@ const stats = computed(() => ({
   closed: shops.filter(s => s.status === 'closed').length,
   unknown: shops.filter(s => s.status === 'unknown').length,
 }))
+
+/** ヒーローの写真帯：最近訪れた営業確認済みの店から */
+const heroShops = computed(() =>
+  shops
+    .filter(s => s.status === 'open' && s.photo)
+    .sort((a, b) => (b.lastVisit ?? '').localeCompare(a.lastVisit ?? ''))
+    .slice(0, 8),
+)
+
+const isFiltering = computed(() =>
+  Boolean(keyword.value || selectedArea.value || selectedGenre.value || statusFilter.value !== 'not-closed'),
+)
 
 const filtered = computed(() => {
   const kw = keyword.value.trim().toLowerCase()
@@ -35,7 +49,9 @@ const filtered = computed(() => {
     if (selectedArea.value && !s.areas.includes(selectedArea.value)) return false
     if (selectedGenre.value && !s.genres.includes(selectedGenre.value)) return false
     if (kw) {
-      const haystack = [s.name, ...s.areas, ...s.genres, ...s.tags, s.address ?? ''].join(' ').toLowerCase()
+      const haystack = [s.name, s.catch ?? '', ...s.areas, ...s.genres, ...s.tags, s.address ?? '']
+        .join(' ')
+        .toLowerCase()
       if (!kw.split(/\s+/).every(word => haystack.includes(word))) return false
     }
     return true
@@ -48,7 +64,7 @@ const filtered = computed(() => {
 })
 
 watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy], () => {
-  visibleCount.value = 60
+  visibleCount.value = 48
 })
 
 function reset() {
@@ -57,76 +73,173 @@ function reset() {
   selectedGenre.value = ''
   statusFilter.value = 'not-closed'
 }
+
+function toggleArea(area: string) {
+  selectedArea.value = selectedArea.value === area ? '' : area
+}
+
+function toggleGenre(genre: string) {
+  selectedGenre.value = selectedGenre.value === genre ? '' : genre
+}
 </script>
 
 <template>
-  <div class="mx-auto min-h-dvh w-full max-w-5xl px-4 pb-16">
-    <header class="py-8 text-center">
-      <p class="text-4xl">🍶</p>
-      <h1 class="mt-2 text-3xl font-black tracking-wide">つむログ</h1>
-      <p class="mt-2 text-sm text-stone-600">
-        Instagram「
-        <a href="https://www.instagram.com/tsumu_log/" target="_blank" rel="noopener noreferrer" class="font-semibold text-amber-800 underline">@tsumu_log</a>
-        」で訪れた飲食店を検索できます。閉店が判明した店は結果から除外します。
-      </p>
-      <p class="mt-2 text-xs text-stone-500">
-        全{{ stats.total }}店（営業確認済み {{ stats.open }}店・未確認 {{ stats.unknown }}店・閉店 {{ stats.closed }}店）
-      </p>
-    </header>
+  <div class="paper-texture min-h-dvh">
+    <SiteHeader />
 
-    <section class="sticky top-0 z-10 -mx-4 border-b border-amber-900/10 bg-amber-50/95 px-4 py-3 backdrop-blur">
-      <input
-        v-model="keyword"
-        type="search"
-        placeholder="店名・エリア・料理名で検索（例：恵比寿 焼鳥）"
-        class="w-full rounded-full border border-amber-900/20 bg-white px-4 py-3 text-base outline-none focus:border-amber-700"
-      >
-      <div class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <select v-model="selectedArea" class="rounded-xl border border-amber-900/20 bg-white px-2 py-2 text-sm">
-          <option value="">エリアすべて</option>
-          <option v-for="[area, n] in areas" :key="area" :value="area">{{ area }}（{{ n }}）</option>
-        </select>
-        <select v-model="selectedGenre" class="rounded-xl border border-amber-900/20 bg-white px-2 py-2 text-sm">
-          <option value="">ジャンルすべて</option>
-          <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genre }}（{{ n }}）</option>
-        </select>
-        <select v-model="statusFilter" class="rounded-xl border border-amber-900/20 bg-white px-2 py-2 text-sm">
-          <option value="not-closed">閉店を除く</option>
-          <option value="open">営業確認済みのみ</option>
-          <option value="all">閉店も含める</option>
-        </select>
-        <select v-model="sortBy" class="rounded-xl border border-amber-900/20 bg-white px-2 py-2 text-sm">
-          <option value="lastVisit">最近行った順</option>
-          <option value="visitCount">投稿回数が多い順</option>
-          <option value="name">店名順</option>
-        </select>
+    <!-- ヒーロー -->
+    <section class="relative overflow-hidden">
+      <div class="pointer-events-none absolute inset-y-0 right-0 hidden select-none items-center pr-6 lg:flex" aria-hidden="true">
+        <p class="vertical-rl font-serif text-sm font-semibold text-ink-faint/70">
+          うまい店は、歩いて集める。
+        </p>
+      </div>
+      <div class="mx-auto w-full max-w-6xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16">
+        <p class="text-xs font-bold tracking-[0.4em] text-shu">
+          TOKYO GOURMET RECORD
+        </p>
+        <h1 class="mt-4 font-serif text-4xl font-black leading-[1.25] tracking-wide sm:text-5xl sm:leading-[1.2]">
+          東京のうまい店を、<br>
+          歩いて集めた記録。
+        </h1>
+        <p class="mt-5 max-w-2xl leading-[1.95] text-ink-soft">
+          Instagram「つむログ」で実際に訪れた飲食店{{ stats.total }}店を、写真と紹介コラムで綴るグルメ記録です。
+          閉店が判明した店は検索結果から外しているので、今行ける店だけを探せます。
+        </p>
+        <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-3">
+          <div>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">掲載店</dt>
+            <dd class="mt-0.5 font-serif text-2xl font-bold">
+              {{ stats.total }}<span class="ml-1 text-sm font-semibold text-ink-soft">店</span>
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">営業確認済み</dt>
+            <dd class="mt-0.5 font-serif text-2xl font-bold">
+              {{ stats.open }}<span class="ml-1 text-sm font-semibold text-ink-soft">店</span>
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">記録の期間</dt>
+            <dd class="mt-0.5 font-serif text-2xl font-bold">
+              2014<span class="mx-1 text-sm font-semibold text-ink-soft">—</span>2026
+            </dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- 写真帯 -->
+      <div class="grid grid-cols-4 lg:grid-cols-8" aria-hidden="true">
+        <img
+          v-for="shop in heroShops"
+          :key="shop.id"
+          :src="shop.photo ?? ''"
+          alt=""
+          loading="lazy"
+          width="960"
+          height="720"
+          class="aspect-[4/3] w-full object-cover"
+        >
       </div>
     </section>
 
-    <p class="mt-4 text-sm text-stone-600">
-      {{ filtered.length }}店が見つかりました
-      <button v-if="keyword || selectedArea || selectedGenre" class="ml-2 font-semibold text-amber-800 underline" @click="reset">
-        条件をリセット
-      </button>
-    </p>
+    <!-- 検索ツールバー -->
+    <section class="sticky top-0 z-20 border-b border-line bg-paper/92 shadow-[0_10px_30px_-22px_rgba(38,32,26,0.5)] backdrop-blur">
+      <div class="mx-auto w-full max-w-6xl px-4 py-3.5 sm:px-6">
+        <div class="flex flex-col gap-2.5 lg:flex-row lg:items-center">
+          <label class="relative block flex-1">
+            <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-ink-faint">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
+            </span>
+            <input
+              v-model="keyword"
+              type="search"
+              placeholder="店名・エリア・料理名で検索（例：恵比寿 焼鳥）"
+              class="w-full rounded-full border border-line bg-card py-3 pl-11 pr-4 text-base shadow-inner outline-none transition-colors placeholder:text-ink-faint focus:border-kin"
+            >
+          </label>
+          <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:w-auto">
+            <select v-model="selectedArea" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+              <option value="">エリアすべて</option>
+              <option v-for="[area, n] in areas" :key="area" :value="area">{{ area }}（{{ n }}）</option>
+            </select>
+            <select v-model="selectedGenre" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+              <option value="">ジャンルすべて</option>
+              <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genre }}（{{ n }}）</option>
+            </select>
+            <select v-model="statusFilter" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+              <option value="not-closed">閉店を除く</option>
+              <option value="open">営業確認済みのみ</option>
+              <option value="all">閉店も含める</option>
+            </select>
+            <select v-model="sortBy" class="rounded-full border border-line bg-card px-3.5 py-2.5 text-sm outline-none focus:border-kin">
+              <option value="lastVisit">最近行った順</option>
+              <option value="visitCount">訪問回数が多い順</option>
+              <option value="name">店名順</option>
+            </select>
+          </div>
+        </div>
 
-    <main class="mt-3 grid gap-3 sm:grid-cols-2">
-      <ShopCard v-for="shop in filtered.slice(0, visibleCount)" :key="shop.id" :shop="shop" />
+        <div class="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6">
+          <button
+            v-for="[area, n] in topAreas"
+            :key="area"
+            class="shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition-colors"
+            :class="selectedArea === area
+              ? 'border-shu bg-shu text-white'
+              : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"
+            @click="toggleArea(area)"
+          >
+            {{ area }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
+          </button>
+          <span class="mx-1 w-px shrink-0 bg-line" aria-hidden="true" />
+          <button
+            v-for="[genre, n] in topGenres"
+            :key="genre"
+            class="shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition-colors"
+            :class="selectedGenre === genre
+              ? 'border-ink bg-ink text-paper'
+              : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"
+            @click="toggleGenre(genre)"
+          >
+            {{ genre }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <main class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div class="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+        <h2 class="font-serif text-xl font-bold tracking-wide">
+          {{ isFiltering ? '検索結果' : '最近訪れた店' }}
+        </h2>
+        <p class="text-sm text-ink-faint">
+          {{ filtered.length }}店
+          <button v-if="isFiltering" class="ml-2 font-bold text-shu underline underline-offset-4" @click="reset">
+            条件をリセット
+          </button>
+        </p>
+      </div>
+
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ShopCard v-for="shop in filtered.slice(0, visibleCount)" :key="shop.id" :shop="shop" />
+      </div>
+
+      <p v-if="filtered.length === 0" class="mt-16 text-center leading-loose text-ink-soft">
+        条件に合う店がありませんでした。<br>
+        キーワードやエリアを変えてみてください。
+      </p>
+
+      <div v-if="filtered.length > visibleCount" class="mt-12 text-center">
+        <button
+          class="rounded-full bg-ink px-8 py-3.5 font-bold tracking-wider text-paper transition-colors hover:bg-shu"
+          @click="visibleCount += 48"
+        >
+          もっと見る（残り{{ filtered.length - visibleCount }}店）
+        </button>
+      </div>
     </main>
 
-    <p v-if="filtered.length === 0" class="mt-10 text-center text-stone-500">
-      条件に合う店がありませんでした。キーワードを変えてみてください。
-    </p>
-
-    <div v-if="filtered.length > visibleCount" class="mt-6 text-center">
-      <button class="rounded-full bg-amber-700 px-6 py-3 font-semibold text-white" @click="visibleCount += 60">
-        もっと見る（残り{{ filtered.length - visibleCount }}店）
-      </button>
-    </div>
-
-    <footer class="mt-12 border-t border-amber-900/10 pt-4 text-center text-xs leading-relaxed text-stone-500">
-      <p>店舗データはInstagram投稿（2014〜2026年）から抽出しています。店名・エリア・ジャンルは投稿内容からの推定を含むため、正確でない場合があります。</p>
-      <p>営業状況は確認できた店のみ「営業確認済み」と表示しています。来店前に店舗へご確認ください。</p>
-    </footer>
+    <SiteFooter />
   </div>
 </template>
