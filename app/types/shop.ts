@@ -21,4 +21,8 @@ export type Shop = {
   status: ShopStatus
   statusCheckedAt: string | null
   statusNote: string | null
+  /** 投稿写真（public/images/shops/<id>.webp）。無い店は null */
+  photo: string | null
+  /** 投稿キャプションをもとに整えた紹介文（段落は空行区切り） */
+  article: string | null
 }
