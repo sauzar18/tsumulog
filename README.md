@@ -41,7 +41,7 @@ pnpm deploy                # SEOファイル生成 → nuxt generate → firebas
 
 ## データについて
 
-店舗データは `data/shops.json` です（407店）。
+店舗データは `data/shops.json` です（408店）。
 
 - 元データ: Instagram 投稿679件（2014-07-07〜2026-12-03、全件取得）から、
   位置情報タグ・キャプション・ハッシュタグをもとに店名／エリア／ジャンルを抽出・名寄せ。
@@ -88,7 +88,7 @@ GitHubコネクタではバイナリをpushできないため、画像はZIPで�
 `pnpm generate`（と `pnpm deploy`）の前段で `scripts/seo.mjs` が
 `data/shops.json` から以下を `public/` に生成します。
 
-- `sitemap.xml`（トップ＋全407詳細ページ）
+- `sitemap.xml`（トップ＋全408詳細ページ）
 - `robots.txt`（主要AIクローラーを明示的に許可）
 - `llms.txt` / `llms-full.txt`（サイト概要と全店要約）
 - `.well-known/ard.json`

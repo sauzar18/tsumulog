@@ -1,6 +1,6 @@
 {
  "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店407店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
+ "description": "Instagram「@tsumu_log」で実際に訪れた飲食店408店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
  "url": "https://tsumulog-6b4ea.web.app/",
  "language": "ja",
  "resources": [
@@ -26,6 +26,16 @@
    "url": "https://tsumulog-6b4ea.web.app/",
    "title": "つむログ | うまい店を、歩いて集めた記録",
    "type": "index"
+  },
+  {
+   "url": "https://tsumulog-6b4ea.web.app/shops/434",
+   "title": "元祖スタミナ満点らーめん すず鬼（三鷹）| つむログ",
+   "type": "restaurant",
+   "area": "三鷹",
+   "genres": [
+    "ラーメン"
+   ],
+   "status": "open"
   },
   {
    "url": "https://tsumulog-6b4ea.web.app/shops/1",
