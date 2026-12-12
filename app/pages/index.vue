@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
-import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '~/utils/site'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE } from '~/utils/site'
 
 const shops = shopsData as Shop[]
 
@@ -43,6 +43,8 @@ watch(() => route.query, () => {
   if (typeof route.query.q === 'string') keyword.value = route.query.q
 })
 const statusFilter = ref<'not-closed' | 'open' | 'all'>('not-closed')
+/** スマホ幅で検索エリアを折りたたむための開閉状態（PC幅では常に表示） */
+const searchOpen = ref(true)
 const sortBy = ref<'lastVisit' | 'visitCount' | 'name'>('lastVisit')
 const visibleCount = ref(48)
 
@@ -75,6 +77,17 @@ const heroShops = computed(() =>
     .sort((a, b) => (b.lastVisit ?? '').localeCompare(a.lastVisit ?? ''))
     .slice(0, 8),
 )
+
+/** 折りたたみ時に表示する現在の検索条件の要約 */
+const filterSummary = computed(() => {
+  const parts: string[] = []
+  if (keyword.value.trim()) parts.push(`「${keyword.value.trim()}」`)
+  if (selectedArea.value) parts.push(selectedArea.value)
+  if (selectedGenre.value) parts.push(selectedGenre.value)
+  if (statusFilter.value === 'open') parts.push('営業確認済みのみ')
+  if (statusFilter.value === 'all') parts.push('閉店も含める')
+  return parts.length ? parts.join('・') : 'エリア・ジャンル・店名で探す'
+})
 
 const isFiltering = computed(() =>
   Boolean(keyword.value || selectedArea.value || selectedGenre.value || statusFilter.value !== 'not-closed'),
@@ -118,6 +131,7 @@ function saveListState(markReturn = false) {
       status: statusFilter.value,
       sort: sortBy.value,
       visible: visibleCount.value,
+      searchOpen: searchOpen.value,
       scrollY: window.scrollY,
       anchorId,
       anchorOffset,
@@ -141,6 +155,7 @@ function restoreListState() {
     if (['not-closed', 'open', 'all'].includes(state.status)) statusFilter.value = state.status
     if (['lastVisit', 'visitCount', 'name'].includes(state.sort)) sortBy.value = state.sort
     visibleCount.value = Math.max(48, Number(state.visible) || 48)
+    if (typeof state.searchOpen === 'boolean') searchOpen.value = state.searchOpen
     nextTick(() => { restoring = false })
     anchorId = state.anchorId ?? null
     anchorOffset = Number(state.anchorOffset) || 0
@@ -210,7 +225,7 @@ function onScroll() {
 watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy], () => {
   if (!restoring) visibleCount.value = 48
 })
-watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount], () => saveListState())
+watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount, searchOpen], () => saveListState())
 
 function reset() {
   keyword.value = ''
@@ -236,6 +251,14 @@ useHead({
     { property: 'og:description', content: SITE_DESCRIPTION },
     { property: 'og:type', content: 'website' },
     { property: 'og:url', content: `${SITE_URL}/` },
+    { property: 'og:image', content: SITE_OG_IMAGE },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:alt', content: 'つむログ — うまい店を、歩いて集めた記録。' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: SITE_TITLE },
+    { name: 'twitter:description', content: SITE_DESCRIPTION },
+    { name: 'twitter:image', content: SITE_OG_IMAGE },
   ],
   script: [
     {
@@ -339,6 +362,27 @@ useHead({
     <!-- 検索ツールバー -->
     <section class="sticky top-0 z-20 border-b border-line bg-paper/92 shadow-[0_10px_30px_-22px_rgba(38,32,26,0.5)] backdrop-blur">
       <div class="mx-auto w-full max-w-6xl px-4 py-3.5 sm:px-6">
+        <!-- スマホ用：検索エリアの開閉バー（PC幅では非表示で常時展開） -->
+        <button
+          type="button"
+          class="flex w-full items-center gap-2.5 text-left lg:hidden"
+          :aria-expanded="searchOpen"
+          aria-controls="search-panel"
+          @click="searchOpen = !searchOpen"
+        >
+          <span class="shrink-0 text-shu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
+          </span>
+          <span class="shrink-0 text-sm font-bold tracking-wider">検索・絞り込み</span>
+          <span class="min-w-0 flex-1 truncate text-[13px] text-ink-faint">{{ filterSummary }}</span>
+          <span v-if="isFiltering" class="shrink-0 rounded-full bg-shu px-2 py-0.5 text-[11px] font-bold text-white">{{ filtered.length }}店</span>
+          <span class="flex shrink-0 items-center gap-1 text-[13px] font-bold text-ink-soft">
+            {{ searchOpen ? '閉じる' : '開く' }}
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-300" :class="{ 'rotate-180': searchOpen }"><path d="m5 9 7 7 7-7" /></svg>
+          </span>
+        </button>
+
+        <div id="search-panel" :class="searchOpen ? 'mt-3.5 block lg:mt-0' : 'hidden lg:block'">
         <div class="flex flex-col gap-2.5 lg:flex-row lg:items-center">
           <label class="relative block flex-1">
             <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-ink-faint">
@@ -397,6 +441,7 @@ useHead({
           >
             {{ genre }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
           </button>
+        </div>
         </div>
       </div>
     </section>
