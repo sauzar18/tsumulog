@@ -57,6 +57,10 @@ writeFileSync(join(root, 'public/llms.txt'), `# つむログ
 
 > Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（${closed}店）は検索結果から除外している。営業確認済みは${open}店。記録期間は2014年〜2026年。
 
+## English
+
+- The site UI, shop columns, catchphrases and comments are also available in English. Switch with the JA/EN toggle in the header, or append \`?lang=en\` to any URL (e.g. ${SITE_URL}/?lang=en). Shop names remain in Japanese.
+
 ## 主要ページ
 
 - [トップ（お店検索）](${SITE_URL}/): エリア・ジャンル・キーワードで店を探せる
@@ -104,7 +108,7 @@ writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
   name: 'つむログ',
   description: `Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。`,
   url: `${SITE_URL}/`,
-  language: 'ja',
+  language: ['ja', 'en'],
   resources: [
     { type: 'sitemap', url: `${SITE_URL}/sitemap.xml` },
     { type: 'llms', url: `${SITE_URL}/llms.txt` },

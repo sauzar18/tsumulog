@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
-import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '~/utils/site'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE, SITE_NAME_EN, SITE_TITLE_EN, SITE_DESCRIPTION_EN } from '~/utils/site'
+import { areaLabel, genreLabel } from '~/utils/i18n'
+
+const { locale, t } = useLocale()
 
 const shops = shopsData as Shop[]
 
@@ -43,6 +46,8 @@ watch(() => route.query, () => {
   if (typeof route.query.q === 'string') keyword.value = route.query.q
 })
 const statusFilter = ref<'not-closed' | 'open' | 'all'>('not-closed')
+/** スマホ幅で検索エリアを折りたたむための開閉状態（PC幅では常に表示） */
+const searchOpen = ref(true)
 const sortBy = ref<'lastVisit' | 'visitCount' | 'name'>('lastVisit')
 const visibleCount = ref(48)
 
@@ -76,6 +81,17 @@ const heroShops = computed(() =>
     .slice(0, 8),
 )
 
+/** 折りたたみ時に表示する現在の検索条件の要約 */
+const filterSummary = computed(() => {
+  const parts: string[] = []
+  if (keyword.value.trim()) parts.push(locale.value === 'en' ? `"${keyword.value.trim()}"` : `「${keyword.value.trim()}」`)
+  if (selectedArea.value) parts.push(areaLabel(selectedArea.value, locale.value))
+  if (selectedGenre.value) parts.push(genreLabel(selectedGenre.value, locale.value))
+  if (statusFilter.value === 'open') parts.push(t.value.statusOpenOnly)
+  if (statusFilter.value === 'all') parts.push(t.value.statusIncludeClosed)
+  return parts.length ? parts.join(locale.value === 'en' ? ' · ' : '・') : t.value.searchSummaryDefault
+})
+
 const isFiltering = computed(() =>
   Boolean(keyword.value || selectedArea.value || selectedGenre.value || statusFilter.value !== 'not-closed'),
 )
@@ -88,9 +104,12 @@ const filtered = computed(() => {
     if (selectedArea.value && !s.areas.includes(selectedArea.value)) return false
     if (selectedGenre.value && !s.genres.includes(selectedGenre.value)) return false
     if (kw) {
-      const haystack = [s.name, s.catch ?? '', ...s.areas, ...s.genres, ...s.tags, s.address ?? '']
-        .join(' ')
-        .toLowerCase()
+      const haystack = [
+        s.name, s.catch ?? '', s.catchEn ?? '',
+        ...s.areas, ...s.areas.map(a => areaLabel(a, 'en')),
+        ...s.genres, ...s.genres.map(g => genreLabel(g, 'en')),
+        ...s.tags, s.address ?? '',
+      ].join(' ').toLowerCase()
       if (!kw.split(/\s+/).every(word => haystack.includes(word))) return false
     }
     return true
@@ -118,6 +137,7 @@ function saveListState(markReturn = false) {
       status: statusFilter.value,
       sort: sortBy.value,
       visible: visibleCount.value,
+      searchOpen: searchOpen.value,
       scrollY: window.scrollY,
       anchorId,
       anchorOffset,
@@ -141,6 +161,7 @@ function restoreListState() {
     if (['not-closed', 'open', 'all'].includes(state.status)) statusFilter.value = state.status
     if (['lastVisit', 'visitCount', 'name'].includes(state.sort)) sortBy.value = state.sort
     visibleCount.value = Math.max(48, Number(state.visible) || 48)
+    if (typeof state.searchOpen === 'boolean') searchOpen.value = state.searchOpen
     nextTick(() => { restoring = false })
     anchorId = state.anchorId ?? null
     anchorOffset = Number(state.anchorOffset) || 0
@@ -210,7 +231,7 @@ function onScroll() {
 watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy], () => {
   if (!restoring) visibleCount.value = 48
 })
-watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount], () => saveListState())
+watch([keyword, selectedArea, selectedGenre, statusFilter, sortBy, visibleCount, searchOpen], () => saveListState())
 
 function reset() {
   keyword.value = ''
@@ -227,15 +248,30 @@ function toggleGenre(genre: string) {
   selectedGenre.value = selectedGenre.value === genre ? '' : genre
 }
 
-useHead({
-  title: SITE_TITLE,
-  link: [{ rel: 'canonical', href: `${SITE_URL}/` }],
+useHead(() => ({
+  title: locale.value === 'en' ? SITE_TITLE_EN : SITE_TITLE,
+  htmlAttrs: { lang: locale.value },
+  link: [
+    { rel: 'canonical', href: `${SITE_URL}/` },
+    { rel: 'alternate', hreflang: 'ja', href: `${SITE_URL}/` },
+    { rel: 'alternate', hreflang: 'en', href: `${SITE_URL}/?lang=en` },
+    { rel: 'alternate', hreflang: 'x-default', href: `${SITE_URL}/` },
+  ],
   meta: [
-    { name: 'description', content: SITE_DESCRIPTION },
-    { property: 'og:title', content: SITE_TITLE },
-    { property: 'og:description', content: SITE_DESCRIPTION },
+    { name: 'description', content: locale.value === 'en' ? SITE_DESCRIPTION_EN : SITE_DESCRIPTION },
+    { property: 'og:title', content: locale.value === 'en' ? SITE_TITLE_EN : SITE_TITLE },
+    { property: 'og:description', content: locale.value === 'en' ? SITE_DESCRIPTION_EN : SITE_DESCRIPTION },
+    { property: 'og:locale', content: locale.value === 'en' ? 'en_US' : 'ja_JP' },
     { property: 'og:type', content: 'website' },
     { property: 'og:url', content: `${SITE_URL}/` },
+    { property: 'og:image', content: SITE_OG_IMAGE },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:alt', content: locale.value === 'en' ? 'Tsumulog — Great places, gathered on foot.' : 'つむログ — うまい店を、歩いて集めた記録。' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: locale.value === 'en' ? SITE_TITLE_EN : SITE_TITLE },
+    { name: 'twitter:description', content: locale.value === 'en' ? SITE_DESCRIPTION_EN : SITE_DESCRIPTION },
+    { name: 'twitter:image', content: SITE_OG_IMAGE },
   ],
   script: [
     {
@@ -273,7 +309,7 @@ useHead({
       }).replace(/</g, '\\u003c'),
     },
   ],
-})
+}))
 </script>
 
 <template>
@@ -284,36 +320,35 @@ useHead({
     <section class="relative overflow-hidden">
       <div class="pointer-events-none absolute inset-y-0 right-0 hidden select-none items-center pr-6 lg:flex" aria-hidden="true">
         <p class="vertical-rl font-serif text-sm font-semibold text-ink-faint/70">
-          うまい店は、歩いて集める。
+          {{ t.heroVertical }}
         </p>
       </div>
       <div class="mx-auto w-full max-w-6xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16">
         <p class="text-xs font-bold tracking-[0.4em] text-shu">
-          GOURMET RECORD
+          {{ t.heroKicker }}
         </p>
         <h1 class="mt-4 font-serif text-4xl font-black leading-[1.25] tracking-wide sm:text-5xl sm:leading-[1.2]">
-          うまい店を、<br>
-          歩いて集めた記録。
+          {{ t.heroTitle1 }}<br>
+          {{ t.heroTitle2 }}
         </h1>
         <p class="mt-5 max-w-2xl leading-[1.95] text-ink-soft">
-          Instagram「つむログ」で実際に訪れた飲食店{{ stats.total }}店を、写真と紹介コラムで綴るグルメ記録です。
-          閉店が判明した店は検索結果から外しているので、今行ける店だけを探せます。
+          {{ t.heroLead(stats.total) }}
         </p>
         <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-3">
           <div>
-            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">掲載店</dt>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">{{ t.statListed }}</dt>
             <dd class="mt-0.5 font-serif text-2xl font-bold">
-              {{ stats.total }}<span class="ml-1 text-sm font-semibold text-ink-soft">店</span>
+              {{ stats.total }}<span v-if="t.shopUnit" class="ml-1 text-sm font-semibold text-ink-soft">{{ t.shopUnit }}</span>
             </dd>
           </div>
           <div>
-            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">営業確認済み</dt>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">{{ t.statOpen }}</dt>
             <dd class="mt-0.5 font-serif text-2xl font-bold">
-              {{ stats.open }}<span class="ml-1 text-sm font-semibold text-ink-soft">店</span>
+              {{ stats.open }}<span v-if="t.shopUnit" class="ml-1 text-sm font-semibold text-ink-soft">{{ t.shopUnit }}</span>
             </dd>
           </div>
           <div>
-            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">記録の期間</dt>
+            <dt class="text-[11px] font-bold tracking-[0.24em] text-ink-faint">{{ t.statPeriod }}</dt>
             <dd class="mt-0.5 font-serif text-2xl font-bold">
               2014<span class="mx-1 text-sm font-semibold text-ink-soft">—</span>2026
             </dd>
@@ -339,36 +374,57 @@ useHead({
     <!-- 検索ツールバー -->
     <section class="sticky top-0 z-20 border-b border-line bg-paper/92 shadow-[0_10px_30px_-22px_rgba(38,32,26,0.5)] backdrop-blur">
       <div class="mx-auto w-full max-w-6xl px-4 py-3.5 sm:px-6">
+        <!-- スマホ用：検索エリアの開閉バー（PC幅では非表示で常時展開） -->
+        <button
+          type="button"
+          class="flex w-full items-center gap-2.5 text-left lg:hidden"
+          :aria-expanded="searchOpen"
+          aria-controls="search-panel"
+          @click="searchOpen = !searchOpen"
+        >
+          <span class="shrink-0 text-shu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
+          </span>
+          <span class="shrink-0 text-sm font-bold tracking-wider">{{ t.searchToggle }}</span>
+          <span class="min-w-0 flex-1 truncate text-[13px] text-ink-faint">{{ filterSummary }}</span>
+          <span v-if="isFiltering" class="shrink-0 rounded-full bg-shu px-2 py-0.5 text-[11px] font-bold text-white">{{ filtered.length }}{{ t.shopUnit }}</span>
+          <span class="flex shrink-0 items-center gap-1 text-[13px] font-bold text-ink-soft">
+            {{ searchOpen ? t.close : t.open }}
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-300" :class="{ 'rotate-180': searchOpen }"><path d="m5 9 7 7 7-7" /></svg>
+          </span>
+        </button>
+
+        <div id="search-panel" :class="searchOpen ? 'mt-3.5 block lg:mt-0' : 'hidden lg:block'">
         <div class="flex flex-col gap-2.5 lg:flex-row lg:items-center">
-          <label class="relative block flex-1">
+          <label class="relative block flex-1 lg:min-w-60">
             <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-ink-faint">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
             </span>
             <input
               v-model="keyword"
               type="search"
-              placeholder="店名・エリア・料理名で検索（例：恵比寿 焼鳥）"
+              :placeholder="t.searchPlaceholder"
               class="w-full rounded-full border border-line bg-card py-3 pl-11 pr-4 text-base shadow-inner outline-none transition-colors placeholder:text-ink-faint focus:border-kin"
             >
           </label>
-          <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:w-auto">
+          <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:flex lg:w-auto lg:shrink">
             <select v-model="selectedArea" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
-              <option value="">エリアすべて</option>
-              <option v-for="[area, n] in areas" :key="area" :value="area">{{ area }}（{{ n }}）</option>
+              <option value="">{{ t.allAreas }}</option>
+              <option v-for="[area, n] in areas" :key="area" :value="area">{{ areaLabel(area, locale) }} ({{ n }})</option>
             </select>
             <select v-model="selectedGenre" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
-              <option value="">ジャンルすべて</option>
-              <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genre }}（{{ n }}）</option>
+              <option value="">{{ t.allGenres }}</option>
+              <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genreLabel(genre, locale) }} ({{ n }})</option>
             </select>
             <select v-model="statusFilter" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
-              <option value="not-closed">閉店を除く</option>
-              <option value="open">営業確認済みのみ</option>
-              <option value="all">閉店も含める</option>
+              <option value="not-closed">{{ t.statusNotClosed }}</option>
+              <option value="open">{{ t.statusOpenOnly }}</option>
+              <option value="all">{{ t.statusIncludeClosed }}</option>
             </select>
             <select v-model="sortBy" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
-              <option value="lastVisit">最近行った順</option>
-              <option value="visitCount">訪問回数が多い順</option>
-              <option value="name">店名順</option>
+              <option value="lastVisit">{{ t.sortRecent }}</option>
+              <option value="visitCount">{{ t.sortVisits }}</option>
+              <option value="name">{{ t.sortName }}</option>
             </select>
           </div>
         </div>
@@ -383,7 +439,7 @@ useHead({
               : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"
             @click="toggleArea(area)"
           >
-            {{ area }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
+            {{ areaLabel(area, locale) }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
           </button>
           <span class="mx-1 w-px shrink-0 bg-line" aria-hidden="true" />
           <button
@@ -395,8 +451,9 @@ useHead({
               : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"
             @click="toggleGenre(genre)"
           >
-            {{ genre }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
+            {{ genreLabel(genre, locale) }}<span class="ml-1 text-[11px] opacity-70">{{ n }}</span>
           </button>
+        </div>
         </div>
       </div>
     </section>
@@ -404,12 +461,12 @@ useHead({
     <main class="mx-auto w-full max-w-6xl px-4 sm:px-6">
       <div class="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-1">
         <h2 class="font-serif text-xl font-bold tracking-wide">
-          {{ isFiltering ? '検索結果' : '最近訪れた店' }}
+          {{ isFiltering ? t.results : t.recentShops }}
         </h2>
         <p class="text-sm text-ink-faint">
-          {{ filtered.length }}店
+          {{ filtered.length }}{{ t.shopUnit }}{{ locale === 'en' ? ' places' : '' }}
           <button v-if="isFiltering" class="ml-2 font-bold text-shu underline underline-offset-4" @click="reset">
-            条件をリセット
+            {{ t.resetFilters }}
           </button>
         </p>
       </div>
@@ -419,8 +476,8 @@ useHead({
       </div>
 
       <p v-if="filtered.length === 0" class="mt-16 text-center leading-loose text-ink-soft">
-        条件に合う店がありませんでした。<br>
-        キーワードやエリアを変えてみてください。
+        {{ t.noResults1 }}<br>
+        {{ t.noResults2 }}
       </p>
 
       <div v-if="filtered.length > visibleCount" class="mt-12 text-center">
@@ -428,7 +485,7 @@ useHead({
           class="rounded-full bg-ink px-8 py-3.5 font-bold tracking-wider text-paper transition-colors hover:bg-shu"
           @click="visibleCount += 48"
         >
-          もっと見る（残り{{ filtered.length - visibleCount }}店）
+          {{ t.showMore(filtered.length - visibleCount) }}
         </button>
       </div>
     </main>

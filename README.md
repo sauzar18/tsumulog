@@ -8,6 +8,7 @@ Instagram「[@tsumu_log](https://www.instagram.com/tsumu_log/)」で実際に訪
 - 閉店が判明した店は検索結果から除外（「閉店も含める」で表示可）
 - 営業確認済みの店だけに絞ることも可能
 - 店ごとの記事ページ（紹介コラム・本人のコメント・店舗情報・関連店）
+- 日英切替（ヘッダーのJA/EN、localStorage保持、初回はブラウザ言語、`?lang=en` でも可）。UI・紹介コラム・キャッチ・一言・エリア／ジャンル名を英語表示（店名・住所は原文のまま）
 
 ## 技術構成
 
@@ -41,7 +42,7 @@ pnpm deploy                # SEOファイル生成 → nuxt generate → firebas
 
 ## データについて
 
-店舗データは `data/shops.json` です（407店）。
+店舗データは `data/shops.json` です（408店）。
 
 - 元データ: Instagram 投稿679件（2014-07-07〜2026-12-03、全件取得）から、
   位置情報タグ・キャプション・ハッシュタグをもとに店名／エリア／ジャンルを抽出・名寄せ。
@@ -51,6 +52,9 @@ pnpm deploy                # SEOファイル生成 → nuxt generate → firebas
 - 各店に `catch`（一行キャッチコピー）、`column`（紹介コラム）、
   `comment`（本人のコメントを推敲したもの）を持ちます。事実は投稿キャプションと
   閉店調査で確認できた範囲のみで書いています。
+- 英語版は `catchEn` / `columnEn`（段落数は原文と同数）/ `commentEn` に持ちます。
+  新規店を追加するときは英語版も一緒に入れてください（無い場合は日本語にフォールバック）。
+  エリア／ジャンルの英語ラベルは `app/utils/i18n.ts` の `AREA_EN` / `GENRE_EN` です。
 
 ### 閉店チェックの運用
 
@@ -88,7 +92,7 @@ GitHubコネクタではバイナリをpushできないため、画像はZIPで�
 `pnpm generate`（と `pnpm deploy`）の前段で `scripts/seo.mjs` が
 `data/shops.json` から以下を `public/` に生成します。
 
-- `sitemap.xml`（トップ＋全407詳細ページ）
+- `sitemap.xml`（トップ＋全408詳細ページ）
 - `robots.txt`（主要AIクローラーを明示的に許可）
 - `llms.txt` / `llms-full.txt`（サイト概要と全店要約）
 - `.well-known/ard.json`
