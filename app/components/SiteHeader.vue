@@ -1,17 +1,39 @@
 <script setup lang="ts">
 defineProps<{ compact?: boolean }>()
+
+const { locale, t, setLocale } = useLocale()
 </script>
 
 <template>
   <header class="border-b border-line bg-paper/90 backdrop-blur">
     <div class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-      <NuxtLink to="/" class="shrink-0 transition-opacity hover:opacity-85" aria-label="つむログ トップへ">
+      <NuxtLink to="/" class="shrink-0 transition-opacity hover:opacity-85" :aria-label="locale === 'en' ? 'Tsumulog home' : 'つむログ トップへ'">
         <SiteLogo :compact="compact" />
       </NuxtLink>
-      <nav class="flex items-center gap-4 text-sm">
+      <nav class="flex items-center gap-3 text-sm sm:gap-4">
         <NuxtLink to="/" class="hidden font-medium text-ink-soft transition-colors hover:text-shu sm:block">
-          お店を探す
+          {{ t.findShops }}
         </NuxtLink>
+        <div class="flex shrink-0 overflow-hidden rounded-full border border-ink/40 text-xs font-bold" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="px-2.5 py-1.5 transition-colors"
+            :class="locale === 'ja' ? 'bg-ink text-paper' : 'text-ink-soft hover:text-shu'"
+            :aria-pressed="locale === 'ja'"
+            @click="setLocale('ja')"
+          >
+            JA
+          </button>
+          <button
+            type="button"
+            class="px-2.5 py-1.5 transition-colors"
+            :class="locale === 'en' ? 'bg-ink text-paper' : 'text-ink-soft hover:text-shu'"
+            :aria-pressed="locale === 'en'"
+            @click="setLocale('en')"
+          >
+            EN
+          </button>
+        </div>
         <a
           href="https://www.instagram.com/tsumu_log/"
           target="_blank"

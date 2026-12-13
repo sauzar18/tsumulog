@@ -37,4 +37,10 @@ export type Shop = {
   column: string[]
   /** つむけん本人のコメント（推敲済み） */
   comment: string | null
+  /** 英語版キャッチコピー */
+  catchEn?: string | null
+  /** 英語版紹介コラム（段落の配列、原文と同数） */
+  columnEn?: string[]
+  /** 英語版つむけんの一言 */
+  commentEn?: string | null
 }
