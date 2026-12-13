@@ -18,9 +18,13 @@
 
 html {
   scroll-behavior: smooth;
+  /* 横方向のはみ出しでページ全体が左右にずれないようにする。
+     clip は sticky 要素を壊さない（hidden は壊す場合がある） */
+  overflow-x: clip;
 }
 
 body {
+  overflow-x: clip;
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);

@@ -382,7 +382,7 @@ useHead(() => ({
         <!-- スマホ用：検索エリアの開閉バー（PC幅では非表示で常時展開） -->
         <button
           type="button"
-          class="flex min-h-11 w-full items-center gap-2.5 text-left lg:hidden"
+          class="flex min-h-11 w-full min-w-0 items-center gap-2.5 overflow-hidden text-left lg:hidden"
           :aria-expanded="searchOpen"
           aria-controls="search-panel"
           @click="searchOpen = !searchOpen"
@@ -390,7 +390,7 @@ useHead(() => ({
           <span class="shrink-0 text-shu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
           </span>
-          <span class="shrink-0 text-sm font-bold tracking-wider">{{ t.searchToggle }}</span>
+          <span class="min-w-0 truncate text-sm font-bold tracking-wider">{{ t.searchToggle }}</span>
           <span class="min-w-0 flex-1 truncate text-[13px] text-ink-faint">{{ filterSummary }}</span>
           <span v-if="isFiltering" class="shrink-0 rounded-full bg-shu px-2 py-0.5 text-[11px] font-bold text-white">{{ filtered.length }}{{ t.shopUnit }}</span>
           <span class="flex shrink-0 items-center gap-1 text-[13px] font-bold text-ink-soft">
@@ -477,7 +477,7 @@ useHead(() => ({
         </p>
       </div>
 
-      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" @click.capture="onCardClick">
+      <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3" @click.capture="onCardClick">
         <ShopCard v-for="shop in filtered.slice(0, visibleCount)" :key="shop.id" :shop="shop" />
       </div>
 
