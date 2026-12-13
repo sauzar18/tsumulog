@@ -1,7 +1,8 @@
 /**
  * SEO / LLM対策ファイルの生成（pnpm generate / pnpm deploy の前段で実行）。
  * data/shops.json から sitemap.xml / robots.txt / llms.txt / llms-full.txt /
- * .well-known/ard.json を public/ に書き出す。
+ * .well-known/ard.json を public/ に書き出し、トップ一覧用の軽量データ
+ * data/shops-summary.json も生成する（全店コラム入りJSONをトップで読まないため）。
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -22,6 +23,27 @@ const areas = countBy(shops.map(s => s.areas))
 const genres = countBy(shops.map(s => s.genres))
 const open = shops.filter(s => s.status === 'open').length
 const closed = shops.filter(s => s.status === 'closed').length
+
+
+// --- data/shops-summary.json（トップ一覧用） ---
+// カード表示と検索に必要な項目だけに絞り、紹介コラムは冒頭だけ持たせる。
+const summary = shops.map(s => ({
+  id: s.id,
+  name: s.name,
+  areas: s.areas,
+  genres: s.genres,
+  address: s.address,
+  tags: s.tags,
+  lastVisit: s.lastVisit,
+  visitCount: s.visitCount,
+  status: s.status,
+  photo: s.photo,
+  catch: s.catch,
+  catchEn: s.catchEn ?? null,
+  excerpt: (s.column?.[0] ?? '').slice(0, 180),
+  excerptEn: (s.columnEn?.[0] ?? s.column?.[0] ?? '').slice(0, 360),
+}))
+writeFileSync(join(root, 'data/shops-summary.json'), JSON.stringify(summary) + '\n')
 
 // --- sitemap.xml ---
 const urls = [
@@ -103,27 +125,46 @@ ${shops.map(s => [
 `)
 
 // --- .well-known/ard.json ---
+// ARDマニフェスト形式（ドパゲー側と同じく entries 配列が必須）。
+// identifier / displayName / type / url / representativeQueries を持たせる。
 mkdirSync(join(root, 'public/.well-known'), { recursive: true })
 writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
-  name: 'つむログ',
-  description: `Instagram「@tsumu_log」で実際に訪れた飲食店${shops.length}店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。`,
-  url: `${SITE_URL}/`,
-  language: ['ja', 'en'],
-  resources: [
-    { type: 'sitemap', url: `${SITE_URL}/sitemap.xml` },
-    { type: 'llms', url: `${SITE_URL}/llms.txt` },
-    { type: 'llms-full', url: `${SITE_URL}/llms-full.txt` },
-    { type: 'robots', url: `${SITE_URL}/robots.txt` },
-  ],
-  pages: [
-    { url: `${SITE_URL}/`, title: 'つむログ | うまい店を、歩いて集めた記録', type: 'index' },
+  entries: [
+    {
+      identifier: 'urn:air:tsumulog-6b4ea.web.app:site:tsumulog',
+      displayName: 'つむログ',
+      type: 'text/html',
+      url: `${SITE_URL}/`,
+      representativeQueries: [
+        '実際に訪れた飲食店の写真と紹介コラムを探している',
+        '閉店していない店だけをエリアやジャンルで検索したい',
+        '中目黒や恵比寿でおすすめの居酒屋を教えて',
+        'restaurant log with photos and columns, searchable by area and genre',
+      ],
+    },
+    {
+      identifier: 'urn:air:tsumulog-6b4ea.web.app:resource:llms-full',
+      displayName: 'つむログ 全店一覧',
+      type: 'text/plain',
+      url: `${SITE_URL}/llms-full.txt`,
+      representativeQueries: ['つむログに掲載されている全店の一覧がほしい'],
+    },
+    {
+      identifier: 'urn:air:tsumulog-6b4ea.web.app:resource:sitemap',
+      displayName: 'つむログ サイトマップ',
+      type: 'application/xml',
+      url: `${SITE_URL}/sitemap.xml`,
+      representativeQueries: ['つむログの全ページURL一覧がほしい'],
+    },
     ...shops.map(s => ({
+      identifier: `urn:air:tsumulog-6b4ea.web.app:shop:${s.id}`,
+      displayName: s.name,
+      type: 'text/html',
       url: `${SITE_URL}/shops/${s.id}`,
-      title: `${s.name}（${s.areas[0] ?? ''}）| つむログ`,
-      type: 'restaurant',
-      area: s.areas[0] ?? null,
-      genres: s.genres,
-      status: s.status,
+      representativeQueries: [
+        `${s.areas[0] ?? ''}の${s.genres[0] ?? '飲食店'}「${s.name}」の紹介が見たい`,
+        ...(s.catch ? [s.catch] : []),
+      ],
     })),
   ],
 }, null, 1) + '\n')

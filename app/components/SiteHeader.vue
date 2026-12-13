@@ -6,18 +6,18 @@ const { locale, t, setLocale } = useLocale()
 
 <template>
   <header class="border-b border-line bg-paper/90 backdrop-blur">
-    <div class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+    <div class="mx-auto flex w-full max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6">
       <NuxtLink to="/" class="shrink-0 transition-opacity hover:opacity-85" :aria-label="locale === 'en' ? 'Tsumulog home' : 'つむログ トップへ'">
         <SiteLogo :compact="compact" />
       </NuxtLink>
-      <nav class="flex items-center gap-3 text-sm sm:gap-4">
-        <NuxtLink to="/" class="hidden font-medium text-ink-soft transition-colors hover:text-shu sm:block">
+      <nav class="flex items-center gap-2 text-sm sm:gap-4">
+        <NuxtLink to="/" class="hidden min-h-11 items-center font-medium text-ink-soft transition-colors hover:text-shu sm:inline-flex">
           {{ t.findShops }}
         </NuxtLink>
         <div class="flex shrink-0 overflow-hidden rounded-full border border-ink/40 text-xs font-bold" role="group" aria-label="Language">
           <button
             type="button"
-            class="px-2.5 py-1.5 transition-colors"
+            class="min-h-11 px-2.5 py-2 sm:px-3 transition-colors"
             :class="locale === 'ja' ? 'bg-ink text-paper' : 'text-ink-soft hover:text-shu'"
             :aria-pressed="locale === 'ja'"
             @click="setLocale('ja')"
@@ -26,7 +26,7 @@ const { locale, t, setLocale } = useLocale()
           </button>
           <button
             type="button"
-            class="px-2.5 py-1.5 transition-colors"
+            class="min-h-11 px-2.5 py-2 sm:px-3 transition-colors"
             :class="locale === 'en' ? 'bg-ink text-paper' : 'text-ink-soft hover:text-shu'"
             :aria-pressed="locale === 'en'"
             @click="setLocale('en')"
@@ -38,7 +38,7 @@ const { locale, t, setLocale } = useLocale()
           href="https://www.instagram.com/tsumu_log/"
           target="_blank"
           rel="noopener noreferrer"
-          class="whitespace-nowrap rounded-full border border-ink/70 px-3.5 py-1.5 text-xs font-bold tracking-wider transition-colors hover:border-shu hover:bg-shu hover:text-white"
+          class="inline-flex min-h-11 items-center whitespace-nowrap rounded-full border border-ink/70 px-2.5 py-2 text-xs sm:px-3.5 font-bold tracking-wider transition-colors hover:border-shu hover:bg-shu hover:text-white"
         >
           Instagram<span class="hidden min-[420px]:inline"> @tsumu_log</span>
         </a>

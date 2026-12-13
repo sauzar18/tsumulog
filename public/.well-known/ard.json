@@ -1,4418 +1,4114 @@
 {
- "name": "つむログ",
- "description": "Instagram「@tsumu_log」で実際に訪れた飲食店408店の紹介サイト。写真と紹介コラム、エリア・ジャンル検索、閉店店の除外。",
- "url": "https://tsumulog-6b4ea.web.app/",
- "language": [
-  "ja",
-  "en"
- ],
- "resources": [
+ "entries": [
   {
-   "type": "sitemap",
-   "url": "https://tsumulog-6b4ea.web.app/sitemap.xml"
-  },
-  {
-   "type": "llms",
-   "url": "https://tsumulog-6b4ea.web.app/llms.txt"
-  },
-  {
-   "type": "llms-full",
-   "url": "https://tsumulog-6b4ea.web.app/llms-full.txt"
-  },
-  {
-   "type": "robots",
-   "url": "https://tsumulog-6b4ea.web.app/robots.txt"
-  }
- ],
- "pages": [
-  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:site:tsumulog",
+   "displayName": "つむログ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/",
-   "title": "つむログ | うまい店を、歩いて集めた記録",
-   "type": "index"
+   "representativeQueries": [
+    "実際に訪れた飲食店の写真と紹介コラムを探している",
+    "閉店していない店だけをエリアやジャンルで検索したい",
+    "中目黒や恵比寿でおすすめの居酒屋を教えて",
+    "restaurant log with photos and columns, searchable by area and genre"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:resource:llms-full",
+   "displayName": "つむログ 全店一覧",
+   "type": "text/plain",
+   "url": "https://tsumulog-6b4ea.web.app/llms-full.txt",
+   "representativeQueries": [
+    "つむログに掲載されている全店の一覧がほしい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:resource:sitemap",
+   "displayName": "つむログ サイトマップ",
+   "type": "application/xml",
+   "url": "https://tsumulog-6b4ea.web.app/sitemap.xml",
+   "representativeQueries": [
+    "つむログの全ページURL一覧がほしい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:434",
+   "displayName": "元祖スタミナ満点らーめん すず鬼",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/434",
-   "title": "元祖スタミナ満点らーめん すず鬼（三鷹）| つむログ",
-   "type": "restaurant",
-   "area": "三鷹",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三鷹のラーメン「元祖スタミナ満点らーめん すず鬼」の紹介が見たい",
+    "夜だけ営業、ニンニクと生姜が効いたスタミナ満点の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:1",
+   "displayName": "居酒屋 ホドケバ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/1",
-   "title": "居酒屋 ホドケバ（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の居酒屋「居酒屋 ホドケバ」の紹介が見たい",
+    "駅から徒歩40秒、創作料理でほっとほどける夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:2",
+   "displayName": "ゆうゆ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/2",
-   "title": "ゆうゆ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「ゆうゆ」の紹介が見たい",
+    "目の前で焼き上げる藁焼きと海鮮のお洒落居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:3",
+   "displayName": "大衆酒場ひので",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/3",
-   "title": "大衆酒場ひので（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「大衆酒場ひので」の紹介が見たい",
+    "週末は朝5時まで、三茶の夜を締める活気ある大衆酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:4",
+   "displayName": "御料理 みかん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/4",
-   "title": "御料理 みかん（赤坂見附）| つむログ",
-   "type": "restaurant",
-   "area": "赤坂見附",
-   "genres": [
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤坂見附の和食「御料理 みかん」の紹介が見たい",
+    "赤坂見附で、料理とお酒にじっくり浸る和食の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:5",
+   "displayName": "やきとり鶏弘",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/5",
-   "title": "やきとり鶏弘（神楽坂）| つむログ",
-   "type": "restaurant",
-   "area": "神楽坂",
-   "genres": [
-    "焼鳥",
-    "フレンチ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "神楽坂の焼鳥「やきとり鶏弘」の紹介が見たい",
+    "神楽坂で焼鳥とフレンチが交わる夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:6",
+   "displayName": "セルフ飲み放題居酒屋 いっちょやってみっか 大宮店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/6",
-   "title": "セルフ飲み放題居酒屋 いっちょやってみっか 大宮店（大宮）| つむログ",
-   "type": "restaurant",
-   "area": "大宮",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大宮の居酒屋「セルフ飲み放題居酒屋 いっちょやってみっか 大宮店」の紹介が見たい",
+    "自分で注ぐ楽しさが広がるセルフ飲み放題の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:7",
+   "displayName": "花葉根",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/7",
-   "title": "花葉根（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の居酒屋「花葉根」の紹介が見たい",
+    "野毛の夜にほっとする、惣菜と家庭料理の温かさ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:8",
+   "displayName": "ごはん処一石三鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/8",
-   "title": "ごはん処一石三鳥（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋の定食・食堂「ごはん処一石三鳥」の紹介が見たい",
+    "ランチ限定、アジを堪能できる定食屋さん"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:9",
+   "displayName": "大衆酒場 若林",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/9",
-   "title": "大衆酒場 若林（船橋）| つむログ",
-   "type": "restaurant",
-   "area": "船橋",
-   "genres": [
-    "焼肉",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "船橋の焼肉「大衆酒場 若林」の紹介が見たい",
+    "船橋で安くてうまいジンギスカンに乾杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:10",
+   "displayName": "ユースタンド",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/10",
-   "title": "ユースタンド（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「ユースタンド」の紹介が見たい",
+    "一人でもふらりと入れる、祐天寺の心地よい居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:11",
+   "displayName": "ちいかわラーメン 豚 渋谷パルコ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/11",
-   "title": "ちいかわラーメン 豚 渋谷パルコ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のラーメン「ちいかわラーメン 豚 渋谷パルコ」の紹介が見たい",
+    "可愛さとあっさりスープにほっとする一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:12",
+   "displayName": "鳥たか 新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/12",
-   "title": "鳥たか 新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の焼鳥「鳥たか 新宿店」の紹介が見たい",
+    "お通しの野菜から質の良さが伝わる新宿の焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:13",
+   "displayName": "さすけ食堂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/13",
-   "title": "さすけ食堂（金谷）| つむログ",
-   "type": "restaurant",
-   "area": "金谷",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "金谷の定食・食堂「さすけ食堂」の紹介が見たい",
+    "金谷港近くで味わう、ふわふわ黄金アジのフライ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:14",
+   "displayName": "串焼きサンニイ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/14",
-   "title": "串焼きサンニイ（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋の焼鳥「串焼きサンニイ」の紹介が見たい",
+    "お通しはしじみ汁かテキーラ、酒ガチャも楽しい新橋の串焼き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:15",
+   "displayName": "旧ヤム邸 シモキタ荘",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/15",
-   "title": "旧ヤム邸 シモキタ荘（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "カレー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢のカレー「旧ヤム邸 シモキタ荘」の紹介が見たい",
+    "スパイスと出汁が重なる、下北沢の合盛りカレー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:16",
+   "displayName": "らーめん　カッパハウス",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/16",
-   "title": "らーめん　カッパハウス（所沢）| つむログ",
-   "type": "restaurant",
-   "area": "所沢",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "所沢のラーメン「らーめん　カッパハウス」の紹介が見たい",
+    "トマトが主役、所沢の人気ラーメン店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:17",
+   "displayName": "YAKITORI燃",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/17",
-   "title": "YAKITORI燃（六本木）| つむログ",
-   "type": "restaurant",
-   "area": "六本木",
-   "genres": [
-    "焼鳥",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "六本木の焼鳥「YAKITORI燃」の紹介が見たい",
+    "塩加減の冴える焼鳥と銘酒そろう六本木の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:18",
+   "displayName": "梅乃葉",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/18",
-   "title": "梅乃葉（山口）| つむログ",
-   "type": "restaurant",
-   "area": "山口",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "山口の海鮮「梅乃葉」の紹介が見たい",
+    "一本釣りの活けイカに会いに、萩・須佐まで足を運ぶ価値あり"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:19",
+   "displayName": "萩観光ホテル",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/19",
-   "title": "萩観光ホテル（山口）| つむログ",
-   "type": "restaurant",
-   "area": "山口",
-   "genres": [
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "山口の和食「萩観光ホテル」の紹介が見たい",
+    "会席と温泉、朝食まで楽しめる萩の宿"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:20",
+   "displayName": "唐戸市場",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/20",
-   "title": "唐戸市場（唐戸）| つむログ",
-   "type": "restaurant",
-   "area": "唐戸",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "唐戸の寿司「唐戸市場」の紹介が見たい",
+    "お寿司だらけの市場にテンション最高潮"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:21",
+   "displayName": "三枡",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/21",
-   "title": "三枡（下関）| つむログ",
-   "type": "restaurant",
-   "area": "下関",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下関の居酒屋「三枡」の紹介が見たい",
+    "ふぐ刺しと日本酒に酔う、下関の名酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:22",
+   "displayName": "手打 親鶏中華そば　綾川",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/22",
-   "title": "手打 親鶏中華そば　綾川（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のラーメン「手打 親鶏中華そば　綾川」の紹介が見たい",
+    "恵比寿で人気を集める手打の中華そば"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:23",
+   "displayName": "とり澤",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/23",
-   "title": "とり澤（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「とり澤」の紹介が見たい",
+    "塩加減と身のつき方に唸る中目黒の焼き鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:24",
+   "displayName": "エスコンフィールド北海道",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/24",
-   "title": "エスコンフィールド北海道（北海道）| つむログ",
-   "type": "restaurant",
-   "area": "北海道",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "北海道の海鮮「エスコンフィールド北海道」の紹介が見たい",
+    "球場で味わう、名店はちきょうの本気の料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:25",
+   "displayName": "第三モッキリセンター",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/25",
-   "title": "第三モッキリセンター（札幌）| つむログ",
-   "type": "restaurant",
-   "area": "札幌",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "札幌の居酒屋「第三モッキリセンター」の紹介が見たい",
+    "安くて渋い、サバの味噌煮が光る札幌の激渋居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:26",
+   "displayName": "炭火焼きリリー 新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/26",
-   "title": "炭火焼きリリー 新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の居酒屋「炭火焼きリリー 新宿店」の紹介が見たい",
+    "原始焼きと自家製ポテチで始まる新宿の酒場時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:27",
+   "displayName": "inai",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/27",
-   "title": "inai（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の和食「inai」の紹介が見たい",
+    "恵比寿の会員制和食、静かに杯が進む"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:28",
+   "displayName": "MOMO Stand Tokyo 2nd",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/28",
-   "title": "MOMO Stand Tokyo 2nd（西新宿）| つむログ",
-   "type": "restaurant",
-   "area": "西新宿",
-   "genres": [
-    "ネパール料理",
-    "ワイン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "西新宿のネパール料理「MOMO Stand Tokyo 2nd」の紹介が見たい",
+    "モモとワインのペアリングを味わった思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:29",
+   "displayName": "ラーメンニキ 新橋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/29",
-   "title": "ラーメンニキ 新橋（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋のラーメン「ラーメンニキ 新橋」の紹介が見たい",
+    "パンチとキレの両立、卓上胡椒でさらに跳ねる一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:30",
+   "displayName": "のみしろ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/30",
-   "title": "のみしろ（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「のみしろ」の紹介が見たい",
+    "イチボとカツオが光る中目黒の立ち飲み"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:31",
+   "displayName": "ステーキライスとカレーの店 センタービーフ 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/31",
-   "title": "ステーキライスとカレーの店 センタービーフ 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "ステーキ",
-    "カレー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のステーキ「ステーキライスとカレーの店 センタービーフ 中目黒店」の紹介が見たい",
+    "30分一本勝負、ステーキと150円ドリンク"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:32",
+   "displayName": "鮨匠 一石三鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/32",
-   "title": "鮨匠 一石三鳥（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の寿司「鮨匠 一石三鳥」の紹介が見たい",
+    "出汁のこだわりが光る、神泉の丁寧な鮨"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:33",
+   "displayName": "ホルモンのマンモス",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/33",
-   "title": "ホルモンのマンモス（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "新橋の焼肉「ホルモンのマンモス」の紹介が見たい",
+    "もりもりのお肉で満足度の高かった新橋の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:34",
+   "displayName": "400℃ PIZZA SHINAGAWA",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/34",
-   "title": "400℃ PIZZA SHINAGAWA（品川）| つむログ",
-   "type": "restaurant",
-   "area": "品川",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "品川のイタリアン「400℃ PIZZA SHINAGAWA」の紹介が見たい",
+    "念願の400℃、FNTとDOCを食べ比べる幸せ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:35",
+   "displayName": "ジンギスカンの国際秘羊館",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/35",
-   "title": "ジンギスカンの国際秘羊館（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "ジンギスカン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のジンギスカン「ジンギスカンの国際秘羊館」の紹介が見たい",
+    "新鮮な羊肉とスパイス、変わり種ドリンクの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:36",
+   "displayName": "鮨 浜はち",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/36",
-   "title": "鮨 浜はち（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "寿司",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の寿司「鮨 浜はち」の紹介が見たい",
+    "28品ついて大満足、横浜で楽しむコスパの良い寿司"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:37",
+   "displayName": "焼鳥佐田十郎恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/37",
-   "title": "焼鳥佐田十郎恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の焼鳥「焼鳥佐田十郎恵比寿店」の紹介が見たい",
+    "恵比寿で焼鳥とプレミアムなお酒を楽しむ一夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:38",
+   "displayName": "大吉田",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/38",
-   "title": "大吉田（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋のそば・うどん「大吉田」の紹介が見たい",
+    "新橋と虎ノ門の間、蕎麦前で一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:39",
+   "displayName": "焼鳥サントラ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/39",
-   "title": "焼鳥サントラ（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の焼鳥「焼鳥サントラ」の紹介が見たい",
+    "気さくな店長とコスパのよい焼鳥が迎える店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:40",
+   "displayName": "銀座 際際",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/40",
-   "title": "銀座 際際（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "和食",
-    "鍋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "銀座の和食「銀座 際際」の紹介が見たい",
+    "銀座で姉と囲む、すき焼きと日本酒の贅沢な夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:41",
+   "displayName": "渋谷鉄火場",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/41",
-   "title": "渋谷鉄火場（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「渋谷鉄火場」の紹介が見たい",
+    "コスパの良さと美味しさが両立する渋谷の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:42",
+   "displayName": "にくといろ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/42",
-   "title": "にくといろ（表参道）| つむログ",
-   "type": "restaurant",
-   "area": "表参道",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "表参道の焼肉「にくといろ」の紹介が見たい",
+    "表参道で味わうシャトーブリアンの贅沢"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:43",
+   "displayName": "umedaya",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/43",
-   "title": "umedaya（東新宿）| つむログ",
-   "type": "restaurant",
-   "area": "東新宿",
-   "genres": [
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "東新宿のビストロ「umedaya」の紹介が見たい",
+    "飲み放題とジビエで満たされる東新宿ビストロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:44",
+   "displayName": "les aromes",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/44",
-   "title": "les aromes（飯田橋）| つむログ",
-   "type": "restaurant",
-   "area": "飯田橋",
-   "genres": [
-    "フレンチ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "飯田橋のフレンチ「les aromes」の紹介が見たい",
+    "香りを楽しむ料理とワインのペアリング"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:45",
+   "displayName": "SAKE and",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/45",
-   "title": "SAKE and（新宿御苑前）| つむログ",
-   "type": "restaurant",
-   "area": "新宿御苑前",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿御苑前の居酒屋「SAKE and」の紹介が見たい",
+    "日本酒と酒肴、香箱蟹に酔う新宿御苑前の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:46",
+   "displayName": "颯爽",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/46",
-   "title": "颯爽（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒の居酒屋「颯爽」の紹介が見たい",
+    "立ち飲みジビエと蝦夷鹿の味わい、今は思い出に"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:47",
+   "displayName": "ダイタリア",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/47",
-   "title": "ダイタリア（新代田）| つむログ",
-   "type": "restaurant",
-   "area": "新代田",
-   "genres": [
-    "イタリアン",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新代田のイタリアン「ダイタリア」の紹介が見たい",
+    "念願のシラウオのクロスティーニとワインを新代田で"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:48",
+   "displayName": "T’astous",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/48",
-   "title": "T’astous（麻布十番）| つむログ",
-   "type": "restaurant",
-   "area": "麻布十番",
-   "genres": [
-    "フレンチ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "麻布十番のフレンチ「T’astous」の紹介が見たい",
+    "麻布十番で蝦夷鹿に心を奪われたビブグルマンの味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:49",
+   "displayName": "DRIFTWOOD BAR & GRILL（フェアモント東京）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/49",
-   "title": "DRIFTWOOD BAR & GRILL（フェアモント東京）（浜松町）| つむログ",
-   "type": "restaurant",
-   "area": "浜松町",
-   "genres": [
-    "バー",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浜松町のバー「DRIFTWOOD BAR & GRILL（フェアモント東京）」の紹介が見たい",
+    "松阪牛のテンダーロインに酔う浜松町"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:50",
+   "displayName": "にしんば",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/50",
-   "title": "にしんば（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢の居酒屋「にしんば」の紹介が見たい",
+    "ボラの白子に唸る、下北沢の海鮮居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:51",
+   "displayName": "Blue Entrance Kitchen 東京中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/51",
-   "title": "Blue Entrance Kitchen 東京中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "メキシカン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のメキシカン「Blue Entrance Kitchen 東京中目黒店」の紹介が見たい",
+    "予約でいっぱいの人気店、食べ応え満点のタコス"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:52",
+   "displayName": "小昼堂 松本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/52",
-   "title": "小昼堂 松本店（松本）| つむログ",
-   "type": "restaurant",
-   "area": "松本",
-   "genres": [
-    "カフェ",
-    "そば・うどん",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "松本のカフェ「小昼堂 松本店」の紹介が見たい",
+    "そばとおやき、サブレまで楽しめる松本の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:53",
+   "displayName": "もんじゃ 竹の子",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/53",
-   "title": "もんじゃ 竹の子（月島）| つむログ",
-   "type": "restaurant",
-   "area": "月島",
-   "genres": [
-    "もんじゃ・お好み焼き"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "月島のもんじゃ・お好み焼き「もんじゃ 竹の子」の紹介が見たい",
+    "月島もんじゃの聖地で明太子と麻婆を堪能"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:54",
+   "displayName": "すし処 漁美 上野店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/54",
-   "title": "すし処 漁美 上野店（上野）| つむログ",
-   "type": "restaurant",
-   "area": "上野",
-   "genres": [
-    "寿司",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上野の寿司「すし処 漁美 上野店」の紹介が見たい",
+    "マグロも雲丹も満足度高し、東上野の寿司処"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:55",
+   "displayName": "ALLEY CATS YUTENJI",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/55",
-   "title": "ALLEY CATS YUTENJI（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "カフェ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺のカフェ「ALLEY CATS YUTENJI」の紹介が見たい",
+    "祐天寺の人気カフェで彩り豊かなオープンサンド"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:56",
+   "displayName": "鮪 専門 銀座はなたれ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/56",
-   "title": "鮪 専門 銀座はなたれ（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "銀座の居酒屋「鮪 専門 銀座はなたれ」の紹介が見たい",
+    "少量多品目で鮪から雲丹まで巡った銀座の記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:57",
+   "displayName": "五燠堂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/57",
-   "title": "五燠堂（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "ダイニングバー",
-    "薪火料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都のダイニングバー「五燠堂」の紹介が見たい",
+    "京都駅近くの薪火料理、炭火焼きの絶妙さが光る夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:58",
+   "displayName": "小料理 奈良",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/58",
-   "title": "小料理 奈良（奈良）| つむログ",
-   "type": "restaurant",
-   "area": "奈良",
-   "genres": [
-    "居酒屋",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "奈良の居酒屋「小料理 奈良」の紹介が見たい",
+    "おまかせコースで秋を味わう、奈良の季節の小料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:59",
+   "displayName": "和食 ごしき",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/59",
-   "title": "和食 ごしき（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「和食 ごしき」の紹介が見たい",
+    "本マグロとおばんざい、日本酒が進む三茶の和食酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:60",
+   "displayName": "Latina Parrilla",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/60",
-   "title": "Latina Parrilla（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "ステーキ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "銀座のステーキ「Latina Parrilla」の紹介が見たい",
+    "銀座でイチボステーキと南米の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:61",
+   "displayName": "野毛 かど平",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/61",
-   "title": "野毛 かど平（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "寿司",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の寿司「野毛 かど平」の紹介が見たい",
+    "立食いで寿司もアテも楽しめる野毛の名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:62",
+   "displayName": "だいごろう",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/62",
-   "title": "だいごろう（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の焼肉「だいごろう」の紹介が見たい",
+    "タンからジンギスカンまで、肉好き歓喜のラインナップ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:63",
+   "displayName": "酒パンダ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/63",
-   "title": "酒パンダ（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都の居酒屋「酒パンダ」の紹介が見たい",
+    "元漁師の刺身が味わえる京都の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:64",
+   "displayName": "乍旨司",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/64",
-   "title": "乍旨司（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都の居酒屋「乍旨司」の紹介が見たい",
+    "二条城前でおばんざいとハモの京都時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:65",
+   "displayName": "鮨おにかい＋1（たすいち）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/65",
-   "title": "鮨おにかい＋1（たすいち）（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "寿司",
-    "日本酒",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の寿司「鮨おにかい＋1（たすいち）」の紹介が見たい",
+    "寿司とワインのペアリングに飲み放題、中目黒の贅沢"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:66",
+   "displayName": "イヨサンソウル",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/66",
-   "title": "イヨサンソウル（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "韓国料理",
-    "居酒屋",
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の韓国料理「イヨサンソウル」の紹介が見たい",
+    "中目黒に開店した韓国屋台風ポチャで、サムギョプサルとチヂミ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:67",
+   "displayName": "鮨よしかわ勝",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/67",
-   "title": "鮨よしかわ勝（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "銀座の寿司「鮨よしかわ勝」の紹介が見たい",
+    "銀座の寿司と、飲み放題の飲み物まで大満足"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:68",
+   "displayName": "オクユカシハナレ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/68",
-   "title": "オクユカシハナレ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「オクユカシハナレ」の紹介が見たい",
+    "国境を越える創作料理が並ぶ渋谷の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:69",
+   "displayName": "酒解本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/69",
-   "title": "酒解本店（難波）| つむログ",
-   "type": "restaurant",
-   "area": "難波",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "難波の居酒屋「酒解本店」の紹介が見たい",
+    "パンドラの箱から麻婆豆腐まで、難波の立ち飲みはコスパ抜群"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:70",
+   "displayName": "日本酒 青い林檎",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/70",
-   "title": "日本酒 青い林檎（肥後橋）| つむログ",
-   "type": "restaurant",
-   "area": "肥後橋",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "肥後橋の居酒屋「日本酒 青い林檎」の紹介が見たい",
+    "周年記念の利き酒で日本酒三昧、大阪・肥後橋の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:71",
+   "displayName": "ああああ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/71",
-   "title": "ああああ（難波）| つむログ",
-   "type": "restaurant",
-   "area": "難波",
-   "genres": [
-    "居酒屋",
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "難波の居酒屋「ああああ」の紹介が見たい",
+    "裏なんばの立ち飲み、創作の一皿に驚く"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:72",
+   "displayName": "タコタコキング",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/72",
-   "title": "タコタコキング（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "居酒屋",
-    "もんじゃ・お好み焼き"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大阪の居酒屋「タコタコキング」の紹介が見たい",
+    "たこ焼きから焼きそばまで粉もん三昧の大阪"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:73",
+   "displayName": "ダテダチ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/73",
-   "title": "ダテダチ（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大阪の焼鳥「ダテダチ」の紹介が見たい",
+    "難波の立ち飲みで味わう、生つくねと鳥刺しの鮮度"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:74",
+   "displayName": "中華そば 辻",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/74",
-   "title": "中華そば 辻（天満橋）| つむログ",
-   "type": "restaurant",
-   "area": "天満橋",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "天満橋のラーメン「中華そば 辻」の紹介が見たい",
+    "バッチバチに美味い酸辣ジャン麺の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:75",
+   "displayName": "田田（DENDA）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/75",
-   "title": "田田（DENDA）（本町）| つむログ",
-   "type": "restaurant",
-   "area": "本町",
-   "genres": [
-    "バー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "本町のバー「田田（DENDA）」の紹介が見たい",
+    "大阪・本町でバスクのピンチョスとチャコリ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:76",
+   "displayName": "春木屋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/76",
-   "title": "春木屋（荻窪）| つむログ",
-   "type": "restaurant",
-   "area": "荻窪",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "荻窪のラーメン「春木屋」の紹介が見たい",
+    "荻窪の味を恵比寿でも、煮干し香る老舗の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:77",
+   "displayName": "月。",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/77",
-   "title": "月。（五反田）| つむログ",
-   "type": "restaurant",
-   "area": "五反田",
-   "genres": [
-    "和食",
-    "海鮮",
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "五反田の和食「月。」の紹介が見たい",
+    "日本酒飲み放題と季節の和食で酔いしれる五反田の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:79",
+   "displayName": "Bihotza",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/79",
-   "title": "Bihotza（伊勢佐木町）| つむログ",
-   "type": "restaurant",
-   "area": "伊勢佐木町",
-   "genres": [
-    "スペイン料理",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "伊勢佐木町のスペイン料理「Bihotza」の紹介が見たい",
+    "チャコリとピンチョスで巡る本格バスクの味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:80",
+   "displayName": "neo",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/80",
-   "title": "neo（神泉）| つむログ",
-   "type": "restaurant",
-   "area": "神泉",
-   "genres": [
-    "イタリアン",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "神泉のイタリアン「neo」の紹介が見たい",
+    "料理に合わせてワインを選んでくれる神泉の立ち飲みビストロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:81",
+   "displayName": "立呑み　なぎ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/81",
-   "title": "立呑み　なぎ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「立呑み　なぎ」の紹介が見たい",
+    "渋谷の立ち飲みで味わうホタルイカのしゃぶしゃぶ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:82",
+   "displayName": "えどもんど 新橋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/82",
-   "title": "えどもんど 新橋（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋のラーメン「えどもんど 新橋」の紹介が見たい",
+    "新橋で二郎系デビューにもおすすめ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:83",
+   "displayName": "寿司玄（鮨裕葉）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/83",
-   "title": "寿司玄（鮨裕葉）（西麻布）| つむログ",
-   "type": "restaurant",
-   "area": "西麻布",
-   "genres": [
-    "寿司",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西麻布の寿司「寿司玄（鮨裕葉）」の紹介が見たい",
+    "トロタク発祥の系譜を継ぐ西麻布の洗練鮨"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:84",
+   "displayName": "大衆フレンチ酒場 BOUILLON ESPRIT",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/84",
-   "title": "大衆フレンチ酒場 BOUILLON ESPRIT（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "フレンチ",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「大衆フレンチ酒場 BOUILLON ESPRIT」の紹介が見たい",
+    "スパークリング込み飲み放題、渋谷の大衆フレンチ酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:85",
+   "displayName": "かに地獄 新橋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/85",
-   "title": "かに地獄 新橋（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋の居酒屋「かに地獄 新橋」の紹介が見たい",
+    "ズワイもタラバも、カニ味噌まで堪能"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:86",
+   "displayName": "KUSHI TO BUDOU 新宿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/86",
-   "title": "KUSHI TO BUDOU 新宿（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "ダイニングバー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿のダイニングバー「KUSHI TO BUDOU 新宿」の紹介が見たい",
+    "新宿でワイン飲み放題と串焼きの幸福"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:87",
+   "displayName": "お酒とビストロデリシュ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/87",
-   "title": "お酒とビストロデリシュ（大塚）| つむログ",
-   "type": "restaurant",
-   "area": "大塚",
-   "genres": [
-    "フレンチ",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大塚のフレンチ「お酒とビストロデリシュ」の紹介が見たい",
+    "白子のクリームスパが光る、大塚のビストロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:88",
+   "displayName": "鮨飛鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/88",
-   "title": "鮨飛鳥（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の寿司「鮨飛鳥」の紹介が見たい",
+    "サクラステージで味わう雲丹といくらの中トロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:89",
+   "displayName": "ホルモン青木 大宮駅すずらん通り店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/89",
-   "title": "ホルモン青木 大宮駅すずらん通り店（大宮）| つむログ",
-   "type": "restaurant",
-   "area": "大宮",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大宮の焼肉「ホルモン青木 大宮駅すずらん通り店」の紹介が見たい",
+    "大宮で初訪問、マルチョウと冷麺で締める夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:90",
+   "displayName": "翔び翔",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/90",
-   "title": "翔び翔（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋",
-    "中華",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「翔び翔」の紹介が見たい",
+    "手作り感あふれる料理と酒場放浪の空気"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:91",
+   "displayName": "地酒や もっと",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/91",
-   "title": "地酒や もっと（新大塚）| つむログ",
-   "type": "restaurant",
-   "area": "新大塚",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新大塚の居酒屋「地酒や もっと」の紹介が見たい",
+    "蝦夷鹿のカツレツに自家製からすみ、感動レベルの和食居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:92",
+   "displayName": "肉バル SHOUTAIAN 渋谷店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/92",
-   "title": "肉バル SHOUTAIAN 渋谷店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "バー",
-    "肉料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のバー「肉バル SHOUTAIAN 渋谷店」の紹介が見たい",
+    "黒毛和牛から肉寿司まで、渋谷で肉三昧のバル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:93",
+   "displayName": "たきした",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/93",
-   "title": "たきした（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "和食",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の和食「たきした」の紹介が見たい",
+    "祐天寺で冬の海の幸と日本酒を満喫"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:94",
+   "displayName": "大衆酒場 カラカゼ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/94",
-   "title": "大衆酒場 カラカゼ（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋",
-    "ダイニングバー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「大衆酒場 カラカゼ」の紹介が見たい",
+    "何を食べても安定の美味しさ、祐天寺の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:95",
+   "displayName": "EUREKA！（ユリーカ）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/95",
-   "title": "EUREKA！（ユリーカ）（西麻布）| つむログ",
-   "type": "restaurant",
-   "area": "西麻布",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西麻布の居酒屋「EUREKA！（ユリーカ）」の紹介が見たい",
+    "日本酒好きは必訪、おばんざいと銘酒が並ぶ西麻布の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:96",
+   "displayName": "かかと",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/96",
-   "title": "かかと（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「かかと」の紹介が見たい",
+    "刺身と日本酒が楽しめる祐天寺の和食屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:97",
+   "displayName": "元気厨房力こぶ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/97",
-   "title": "元気厨房力こぶ（武蔵小杉）| つむログ",
-   "type": "restaurant",
-   "area": "武蔵小杉",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "武蔵小杉の居酒屋「元気厨房力こぶ」の紹介が見たい",
+    "武蔵小杉のパワフル居酒屋で元気を補給"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:98",
+   "displayName": "横浜みかん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/98",
-   "title": "横浜みかん（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の居酒屋「横浜みかん」の紹介が見たい",
+    "予約困難店の横浜店で、ちょこちょこつまむ幸せ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:99",
+   "displayName": "オモウツボ 武蔵小杉店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/99",
-   "title": "オモウツボ 武蔵小杉店（武蔵小杉）| つむログ",
-   "type": "restaurant",
-   "area": "武蔵小杉",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "武蔵小杉の居酒屋「オモウツボ 武蔵小杉店」の紹介が見たい",
+    "タコさんウインナーが主役の武蔵小杉の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:100",
+   "displayName": "FISH MARKET 恵比寿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/100",
-   "title": "FISH MARKET 恵比寿（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "イタリアン",
-    "ビストロ",
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のイタリアン「FISH MARKET 恵比寿」の紹介が見たい",
+    "初体験の痛風鍋と、たらこクリームうどんの衝撃"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:101",
+   "displayName": "祭",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/101",
-   "title": "祭（御茶ノ水）| つむログ",
-   "type": "restaurant",
-   "area": "御茶ノ水",
-   "genres": [
-    "もんじゃ・お好み焼き",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "御茶ノ水のもんじゃ・お好み焼き「祭」の紹介が見たい",
+    "御茶ノ水で熱々もんじゃを囲む鉄板の時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:102",
+   "displayName": "焼肉ホルモンぼんず〜絆〜 新宿本館",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/102",
-   "title": "焼肉ホルモンぼんず〜絆〜 新宿本館（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼肉",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の焼肉「焼肉ホルモンぼんず〜絆〜 新宿本館」の紹介が見たい",
+    "焼いてくれる焼肉を新宿で、肉寿司と冷麺まで楽しめる"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:103",
+   "displayName": "大衆酒場こいさご 大井町本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/103",
-   "title": "大衆酒場こいさご 大井町本店（大井町）| つむログ",
-   "type": "restaurant",
-   "area": "大井町",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大井町の居酒屋「大衆酒場こいさご 大井町本店」の紹介が見たい",
+    "もつ煮込みからとり天まで、大井町の大衆酒場の底力"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:104",
+   "displayName": "立食い寿司 根室花まる エキュートエディション新橋店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/104",
-   "title": "立食い寿司 根室花まる エキュートエディション新橋店（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "寿司"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "新橋の寿司「立食い寿司 根室花まる エキュートエディション新橋店」の紹介が見たい",
+    "新橋駅で北海道の寿司をつまんだ思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:105",
+   "displayName": "バー＆ラウンジZATTA（ヒルトン東京）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/105",
-   "title": "バー＆ラウンジZATTA（ヒルトン東京）（西新宿）| つむログ",
-   "type": "restaurant",
-   "area": "西新宿",
-   "genres": [
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西新宿のバー「バー＆ラウンジZATTA（ヒルトン東京）」の紹介が見たい",
+    "ホテルのカクテルアワーで得する優雅な一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:106",
+   "displayName": "中目黒 焼肉はなび",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/106",
-   "title": "中目黒 焼肉はなび（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒の焼肉「中目黒 焼肉はなび」の紹介が見たい",
+    "飲み放題込みコースの思い出、中目黒の焼肉の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:107",
+   "displayName": "赤坂 鮨 大谷",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/107",
-   "title": "赤坂 鮨 大谷（赤坂）| つむログ",
-   "type": "restaurant",
-   "area": "赤坂",
-   "genres": [
-    "寿司",
-    "日本酒"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "赤坂の寿司「赤坂 鮨 大谷」の紹介が見たい",
+    "赤坂見附で味わった最高のお寿司の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:108",
+   "displayName": "大浜丸 魚力",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/108",
-   "title": "大浜丸 魚力（北茨城）| つむログ",
-   "type": "restaurant",
-   "area": "北茨城",
-   "genres": [
-    "海鮮",
-    "定食・食堂",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "北茨城の海鮮「大浜丸 魚力」の紹介が見たい",
+    "北茨城の船盛りは圧巻の海鮮パラダイス"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:109",
+   "displayName": "チャンパー 伊勢丹会館店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/109",
-   "title": "チャンパー 伊勢丹会館店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "タイ料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿のタイ料理「チャンパー 伊勢丹会館店」の紹介が見たい",
+    "ガパオもトムヤムクンも、新宿で味わうタイの味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:110",
+   "displayName": "恵比寿　鮨はつめ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/110",
-   "title": "恵比寿　鮨はつめ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の寿司「恵比寿　鮨はつめ」の紹介が見たい",
+    "22品コースで堪能する恵比寿の人気鮨"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:111",
+   "displayName": "きしもと食堂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/111",
-   "title": "きしもと食堂（沖縄）| つむログ",
-   "type": "restaurant",
-   "area": "沖縄",
-   "genres": [
-    "そば・うどん",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "沖縄のそば・うどん「きしもと食堂」の紹介が見たい",
+    "旨味が凝縮された出汁に感動する沖縄そば"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:112",
+   "displayName": "キングタコス 金武本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/112",
-   "title": "キングタコス 金武本店（金武）| つむログ",
-   "type": "restaurant",
-   "area": "金武",
-   "genres": [
-    "メキシカン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "金武のメキシカン「キングタコス 金武本店」の紹介が見たい",
+    "地元の人が口を揃えて薦める沖縄タコスの本店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:113",
+   "displayName": "きんぱぎんぱ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/113",
-   "title": "きんぱぎんぱ（北谷）| つむログ",
-   "type": "restaurant",
-   "area": "北谷",
-   "genres": [
-    "居酒屋",
-    "沖縄料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "北谷の居酒屋「きんぱぎんぱ」の紹介が見たい",
+    "ラフテーに島らっきょう、北谷で味わう人気の沖縄料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:114",
+   "displayName": "旬菜処びいどろ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/114",
-   "title": "旬菜処びいどろ（那覇）| つむログ",
-   "type": "restaurant",
-   "area": "那覇",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "那覇の居酒屋「旬菜処びいどろ」の紹介が見たい",
+    "ミーバイにアカマチ、那覇で味わう沖縄の魚たち"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:115",
+   "displayName": "厚切り牛タン 焼肉 一心たん助 目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/115",
-   "title": "厚切り牛タン 焼肉 一心たん助 目黒店（目黒）| つむログ",
-   "type": "restaurant",
-   "area": "目黒",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "目黒の焼肉「厚切り牛タン 焼肉 一心たん助 目黒店」の紹介が見たい",
+    "目黒で厚切り牛タンを思う存分に味わう"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:116",
+   "displayName": "磯丸",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/116",
-   "title": "磯丸（熱海）| つむログ",
-   "type": "restaurant",
-   "area": "熱海",
-   "genres": [
-    "寿司",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "熱海の寿司「磯丸」の紹介が見たい",
+    "生シラスと生桜えびが付く熱海の寿司ランチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:117",
+   "displayName": "おでん菊一",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/117",
-   "title": "おでん菊一（金沢）| つむログ",
-   "type": "restaurant",
-   "area": "金沢",
-   "genres": [
-    "居酒屋",
-    "おでん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "金沢の居酒屋「おでん菊一」の紹介が見たい",
+    "金沢に行くたび必ず寄る、かに面と車麩のおでん"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:118",
+   "displayName": "水口食堂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/118",
-   "title": "水口食堂（浅草）| つむログ",
-   "type": "restaurant",
-   "area": "浅草",
-   "genres": [
-    "居酒屋",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浅草の居酒屋「水口食堂」の紹介が見たい",
+    "定食も酒肴も楽しめる浅草の人気食堂"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:119",
+   "displayName": "焼肉 冷麺 てっちゃん 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/119",
-   "title": "焼肉 冷麺 てっちゃん 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼肉「焼肉 冷麺 てっちゃん 中目黒店」の紹介が見たい",
+    "中目黒でコスパ抜群のタレ焼肉と飲み放題"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:120",
+   "displayName": "やまに水産",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/120",
-   "title": "やまに水産（福井）| つむログ",
-   "type": "restaurant",
-   "area": "福井",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "福井の海鮮「やまに水産」の紹介が見たい",
+    "東尋坊の絶景と一緒に味わう、三国港の海鮮"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:121",
+   "displayName": "味の王様",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/121",
-   "title": "味の王様（福井）| つむログ",
-   "type": "restaurant",
-   "area": "福井",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "福井の居酒屋「味の王様」の紹介が見たい",
+    "福井駅近くでどれも美味しい居酒屋の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:122",
+   "displayName": "アンカラ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/122",
-   "title": "アンカラ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "トルコ料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のトルコ料理「アンカラ」の紹介が見たい",
+    "めったに食べないからこそ新鮮なトルコ料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:123",
+   "displayName": "焼鳥酒場 本田商店 中目黒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/123",
-   "title": "焼鳥酒場 本田商店 中目黒（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥",
-    "居酒屋",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「焼鳥酒場 本田商店 中目黒」の紹介が見たい",
+    "焼鳥とおばんざい、今どきの和食居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:124",
+   "displayName": "炭火焼 生ラム ジンギスカン だるまや 新宿三丁目店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/124",
-   "title": "炭火焼 生ラム ジンギスカン だるまや 新宿三丁目店（新宿三丁目）| つむログ",
-   "type": "restaurant",
-   "area": "新宿三丁目",
-   "genres": [
-    "ジンギスカン",
-    "肉料理",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿三丁目のジンギスカン「炭火焼 生ラム ジンギスカン だるまや 新宿三丁目店」の紹介が見たい",
+    "ラム刺しにラムたたき、新宿でラム尽くしの夜の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:125",
+   "displayName": "天寿し 横浜店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/125",
-   "title": "天寿し 横浜店（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "寿司",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の寿司「天寿し 横浜店」の紹介が見たい",
+    "横浜でいくら輝くお寿司ランチを楽しんだ記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:126",
+   "displayName": "酒処 いたや",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/126",
-   "title": "酒処 いたや（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の居酒屋「酒処 いたや」の紹介が見たい",
+    "横浜でおばんざいといくらの釜飯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:127",
+   "displayName": "魚貞",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/127",
-   "title": "魚貞（幡ヶ谷）| つむログ",
-   "type": "restaurant",
-   "area": "幡ヶ谷",
-   "genres": [
-    "居酒屋",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "幡ヶ谷の居酒屋「魚貞」の紹介が見たい",
+    "マグロの希少部位まで味わえる幡ヶ谷の名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:128",
+   "displayName": "北海道&沖縄酒場【シブネコ】",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/128",
-   "title": "北海道&沖縄酒場【シブネコ】（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「北海道&沖縄酒場【シブネコ】」の紹介が見たい",
+    "北と南の味が一卓に、北海道と沖縄を同時に満喫"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:129",
+   "displayName": "鮨処 一石三鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/129",
-   "title": "鮨処 一石三鳥（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "寿司",
-    "日本酒",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋の寿司「鮨処 一石三鳥」の紹介が見たい",
+    "赤酢のシャリと日本酒ペアリングの人気鮨"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:130",
+   "displayName": "焼肉 ミツクニ 六本木",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/130",
-   "title": "焼肉 ミツクニ 六本木（西麻布）| つむログ",
-   "type": "restaurant",
-   "area": "西麻布",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "西麻布の焼肉「焼肉 ミツクニ 六本木」の紹介が見たい",
+    "西麻布で網交換の気配りが光る焼肉の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:131",
+   "displayName": "InterContinental Yokohama Pier 8",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/131",
-   "title": "InterContinental Yokohama Pier 8（みなとみらい）| つむログ",
-   "type": "restaurant",
-   "area": "みなとみらい",
-   "genres": [
-    "フレンチ",
-    "イタリアン",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "みなとみらいのフレンチ「InterContinental Yokohama Pier 8」の紹介が見たい",
+    "みなとみらいの夜景とキャビアに酔うホテルディナー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:132",
+   "displayName": "恵比寿 今市",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/132",
-   "title": "恵比寿 今市（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「恵比寿 今市」の紹介が見たい",
+    "赤城牛のカルパッチョと日本酒に舌鼓"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:133",
+   "displayName": "TEXMEX FACTORY 渋谷公園通り店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/133",
-   "title": "TEXMEX FACTORY 渋谷公園通り店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "メキシカン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のメキシカン「TEXMEX FACTORY 渋谷公園通り店」の紹介が見たい",
+    "ピンクタコスにフローズンマルガリータ、渋谷の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:134",
+   "displayName": "鳥よし 中目黒分店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/134",
-   "title": "鳥よし 中目黒分店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「鳥よし 中目黒分店」の紹介が見たい",
+    "ちょうちんから合鴨まで揃う焼鳥の名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:135",
+   "displayName": "鶏舎",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/135",
-   "title": "鶏舎（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "中華",
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の中華「鶏舎」の紹介が見たい",
+    "肉細切りソバが絶品の池尻大橋の町中華、冷やし葱そばも気になる"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:136",
+   "displayName": "三茶 貝介",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/136",
-   "title": "三茶 貝介（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「三茶 貝介」の紹介が見たい",
+    "生牡蠣から貝のなめろうまで、三茶の貝専門店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:137",
+   "displayName": "赤鬼",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/137",
-   "title": "赤鬼（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「赤鬼」の紹介が見たい",
+    "三軒茶屋の名店、日本酒とあての饗宴"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:138",
+   "displayName": "ネオ和食居酒屋 君に会いたくなるから。横浜店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/138",
-   "title": "ネオ和食居酒屋 君に会いたくなるから。横浜店（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の居酒屋「ネオ和食居酒屋 君に会いたくなるから。横浜店」の紹介が見たい",
+    "白い卵焼きと釜飯が人気の横浜ネオ和食"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:139",
+   "displayName": "正ちゃん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/139",
-   "title": "正ちゃん（浅草）| つむログ",
-   "type": "restaurant",
-   "area": "浅草",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浅草の居酒屋「正ちゃん」の紹介が見たい",
+    "濃い酒と肉豆腐、浅草の昼飲みが捗る老舗の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:140",
+   "displayName": "浅草 ASA虎",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/140",
-   "title": "浅草 ASA虎（浅草）| つむログ",
-   "type": "restaurant",
-   "area": "浅草",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浅草の居酒屋「浅草 ASA虎」の紹介が見たい",
+    "なめろうとうに刺し、酒肴が揃う浅草の一軒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:141",
+   "displayName": "日本のお酒と馬肉料理　うまえびす",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/141",
-   "title": "日本のお酒と馬肉料理　うまえびす（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "日本酒",
-    "肉料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「日本のお酒と馬肉料理　うまえびす」の紹介が見たい",
+    "恵比寿で馬肉と日本酒の相性の良さに感動"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:142",
+   "displayName": "バル デ オピンチョ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/142",
-   "title": "バル デ オピンチョ（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "スペイン料理",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学のスペイン料理「バル デ オピンチョ」の紹介が見たい",
+    "ピンチョスとアヒージョで楽しむ学芸大学バル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:143",
+   "displayName": "恵比寿焼肉 酒と焼肉ニュートミー",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/143",
-   "title": "恵比寿焼肉 酒と焼肉ニュートミー（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の焼肉「恵比寿焼肉 酒と焼肉ニュートミー」の紹介が見たい",
+    "ビーカーでお酒が届く恵比寿の焼肉店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:144",
+   "displayName": "calore",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/144",
-   "title": "calore（門前仲町）| つむログ",
-   "type": "restaurant",
-   "area": "門前仲町",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "門前仲町のイタリアン「calore」の紹介が見たい",
+    "鴨とボロネーゼ、門仲で味わうイタリアンの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:145",
+   "displayName": "sqall",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/145",
-   "title": "sqall（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「sqall」の紹介が見たい",
+    "いくらの釜飯が締めを飾る恵比寿の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:146",
+   "displayName": "ますらお",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/146",
-   "title": "ますらお（門前仲町）| つむログ",
-   "type": "restaurant",
-   "area": "門前仲町",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "門前仲町の居酒屋「ますらお」の紹介が見たい",
+    "ホタルイカ天にうざく、門前仲町の立ち飲みは酒好きの聖地"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:147",
+   "displayName": "魚寅本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/147",
-   "title": "魚寅本店（横浜）| つむログ",
-   "type": "restaurant",
-   "area": "横浜",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜の居酒屋「魚寅本店」の紹介が見たい",
+    "二度訪れた横浜の海鮮酒場、旬の筍にも出会えた"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:148",
+   "displayName": "焼きとん まるや",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/148",
-   "title": "焼きとん まるや（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「焼きとん まるや」の紹介が見たい",
+    "中目黒、やきとんとシャリキンの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:149",
+   "displayName": "魚屋豪椀",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/149",
-   "title": "魚屋豪椀（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「魚屋豪椀」の紹介が見たい",
+    "車海老の踊り食いと竹の日本酒に酔う渋谷"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:150",
+   "displayName": "萬太郎 Jr.",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/150",
-   "title": "萬太郎 Jr.（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の居酒屋「萬太郎 Jr.」の紹介が見たい",
+    "生ホッピーが飲める新宿のもつ焼き、串の顔ぶれも豊富"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:151",
+   "displayName": "もつ焼 でん アメ横店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/151",
-   "title": "もつ焼 でん アメ横店（上野）| つむログ",
-   "type": "restaurant",
-   "area": "上野",
-   "genres": [
-    "居酒屋",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上野の居酒屋「もつ焼 でん アメ横店」の紹介が見たい",
+    "安定の美味さ、上野アメ横のもつ焼き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:152",
+   "displayName": "your dining",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/152",
-   "title": "your dining（千歳船橋）| つむログ",
-   "type": "restaurant",
-   "area": "千歳船橋",
-   "genres": [
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "千歳船橋のビストロ「your dining」の紹介が見たい",
+    "千歳船橋で発想力光る料理とワインペアリング"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:153",
+   "displayName": "焼肉バズーカF",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/153",
-   "title": "焼肉バズーカF（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の焼肉「焼肉バズーカF」の紹介が見たい",
+    "赤身もタンもホルモンも、西新宿の満足焼肉"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:154",
+   "displayName": "Aburi TORA 熟成鮨と炙り鮨 二子玉川店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/154",
-   "title": "Aburi TORA 熟成鮨と炙り鮨 二子玉川店（二子玉川）| つむログ",
-   "type": "restaurant",
-   "area": "二子玉川",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "二子玉川の寿司「Aburi TORA 熟成鮨と炙り鮨 二子玉川店」の紹介が見たい",
+    "カナダ逆輸入の炙り鮨と熟成鮨が楽しめる回転寿司"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:155",
+   "displayName": "PARLOR GREEN APPLE",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/155",
-   "title": "PARLOR GREEN APPLE（六本木一丁目）| つむログ",
-   "type": "restaurant",
-   "area": "六本木一丁目",
-   "genres": [
-    "ビストロ",
-    "バー"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "六本木一丁目のビストロ「PARLOR GREEN APPLE」の紹介が見たい",
+    "シドニー風レストランで食べ飲み放題を満喫"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:156",
+   "displayName": "#ヒロキヤ六本木",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/156",
-   "title": "#ヒロキヤ六本木（六本木）| つむログ",
-   "type": "restaurant",
-   "area": "六本木",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "六本木の焼肉「#ヒロキヤ六本木」の紹介が見たい",
+    "映える焼肉とユッケで盛り上がる六本木の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:157",
+   "displayName": "Okinawa Soba Eibun",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/157",
-   "title": "Okinawa Soba Eibun（沖縄）| つむログ",
-   "type": "restaurant",
-   "area": "沖縄",
-   "genres": [
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "沖縄のそば・うどん「Okinawa Soba Eibun」の紹介が見たい",
+    "行列の先に待つソーキソバ、イカスミ麺とアーサーが絶妙"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:158",
+   "displayName": "那覇市第一牧志公設市場",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/158",
-   "title": "那覇市第一牧志公設市場（牧志）| つむログ",
-   "type": "restaurant",
-   "area": "牧志",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "牧志の海鮮「那覇市第一牧志公設市場」の紹介が見たい",
+    "初めての夜光貝にタコス、牧志公設市場の食べ歩き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:159",
+   "displayName": "大安丸",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/159",
-   "title": "大安丸（沖縄）| つむログ",
-   "type": "restaurant",
-   "area": "沖縄",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "沖縄料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "沖縄の居酒屋「大安丸」の紹介が見たい",
+    "那覇で沖縄の魚と泡盛に元気をもらう"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:160",
+   "displayName": "ゆうなんぎい",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/160",
-   "title": "ゆうなんぎい（沖縄）| つむログ",
-   "type": "restaurant",
-   "area": "沖縄",
-   "genres": [
-    "居酒屋",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "沖縄の居酒屋「ゆうなんぎい」の紹介が見たい",
+    "フーチャンプルに惚れた那覇のリピート確定店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:161",
+   "displayName": "じまんや 那覇店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/161",
-   "title": "じまんや 那覇店（那覇）| つむログ",
-   "type": "restaurant",
-   "area": "那覇",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "那覇の居酒屋「じまんや 那覇店」の紹介が見たい",
+    "泡盛マイスターのいる那覇の店で、うちなー料理を満喫"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:162",
+   "displayName": "Clandestino 41",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/162",
-   "title": "Clandestino 41（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "イタリアン",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のイタリアン「Clandestino 41」の紹介が見たい",
+    "外国にいるような雰囲気の中目黒イタリアバー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:163",
+   "displayName": "JAM17 DINING",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/163",
-   "title": "JAM17 DINING（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿のイタリアン「JAM17 DINING」の紹介が見たい",
+    "歌舞伎町タワーで可愛くて美味しいイタリアン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:164",
+   "displayName": "AMPM",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/164",
-   "title": "AMPM（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "居酒屋",
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の居酒屋「AMPM」の紹介が見たい",
+    "モツ鍋串にトロレバ、野毛のネオ町中華"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:165",
+   "displayName": "中目黒 大衆焼肉 暴飲暴食",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/165",
-   "title": "中目黒 大衆焼肉 暴飲暴食（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼肉「中目黒 大衆焼肉 暴飲暴食」の紹介が見たい",
+    "店名どおり暴飲暴食したくなる中目黒の焼肉"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:166",
+   "displayName": "木の花",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/166",
-   "title": "木の花（大宮）| つむログ",
-   "type": "restaurant",
-   "area": "大宮",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大宮の居酒屋「木の花」の紹介が見たい",
+    "カニ玉と刺盛り、ふぐヒレ酒で温まる大宮の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:167",
+   "displayName": "まんまじぃま",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/167",
-   "title": "まんまじぃま（高円寺）| つむログ",
-   "type": "restaurant",
-   "area": "高円寺",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "高円寺の居酒屋「まんまじぃま」の紹介が見たい",
+    "高円寺で出会う高知の味と癖になるトンゴロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:168",
+   "displayName": "三政",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/168",
-   "title": "三政（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋の焼鳥「三政」の紹介が見たい",
+    "食べごたえのある串が並ぶ新橋の人気店、推しはピーマン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:169",
+   "displayName": "MOMO Stand Tokyo",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/169",
-   "title": "MOMO Stand Tokyo（広尾）| つむログ",
-   "type": "restaurant",
-   "area": "広尾",
-   "genres": [
-    "ネパール料理",
-    "バー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "広尾のネパール料理「MOMO Stand Tokyo」の紹介が見たい",
+    "モモとワインの意外な相性に驚く広尾のバー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:170",
+   "displayName": "HATCOFFEE",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/170",
-   "title": "HATCOFFEE（浅草）| つむログ",
-   "type": "restaurant",
-   "area": "浅草",
-   "genres": [
-    "カフェ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浅草のカフェ「HATCOFFEE」の紹介が見たい",
+    "浅草・蔵前で3Dラテアートにときめく"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:171",
+   "displayName": "志婦や",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/171",
-   "title": "志婦や（浅草）| つむログ",
-   "type": "restaurant",
-   "area": "浅草",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浅草の居酒屋「志婦や」の紹介が見たい",
+    "元魚屋の目利きが光る浅草の老舗居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:172",
+   "displayName": "武ちゃん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/172",
-   "title": "武ちゃん（東銀座）| つむログ",
-   "type": "restaurant",
-   "area": "東銀座",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "東銀座の焼鳥「武ちゃん」の紹介が見たい",
+    "東銀座の人気焼鳥、鴨焼と合鴨味噌焼きが光る"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:173",
+   "displayName": "A9",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/173",
-   "title": "A9（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のバー「A9」の紹介が見たい",
+    "おしゃれな空間でカクテルを楽しむ恵比寿の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:174",
+   "displayName": "naturam kazuya sugiura",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/174",
-   "title": "naturam kazuya sugiura（二子玉川）| つむログ",
-   "type": "restaurant",
-   "area": "二子玉川",
-   "genres": [
-    "フレンチ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "二子玉川のフレンチ「naturam kazuya sugiura」の紹介が見たい",
+    "二子玉川のノエルディナー、ジビエとペアリング"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:175",
+   "displayName": "すこぶる",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/175",
-   "title": "すこぶる（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「すこぶる」の紹介が見たい",
+    "おばんざいと刺身で大満足、三軒茶屋の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:176",
+   "displayName": "角打ち割烹 三才",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/176",
-   "title": "角打ち割烹 三才（中野）| つむログ",
-   "type": "restaurant",
-   "area": "中野",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中野の居酒屋「角打ち割烹 三才」の紹介が見たい",
+    "角打ちと割烹が交わる中野の酒好き天国"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:177",
+   "displayName": "焼き鳥とワイン 源",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/177",
-   "title": "焼き鳥とワイン 源（六本木）| つむログ",
-   "type": "restaurant",
-   "area": "六本木",
-   "genres": [
-    "焼鳥",
-    "居酒屋",
-    "ワイン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "六本木の焼鳥「焼き鳥とワイン 源」の紹介が見たい",
+    "焼き鳥とワイン、つくねとしいたけの思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:178",
+   "displayName": "鮨 〓凪",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/178",
-   "title": "鮨 〓凪（六本木）| つむログ",
-   "type": "restaurant",
-   "area": "六本木",
-   "genres": [
-    "寿司",
-    "和食"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "六本木の寿司「鮨 〓凪」の紹介が見たい",
+    "食べやすい大きさの寿司とアテに大満足の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:179",
+   "displayName": "寿司とワイン　サンフランスシコ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/179",
-   "title": "寿司とワイン　サンフランスシコ（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "寿司",
-    "居酒屋",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の寿司「寿司とワイン　サンフランスシコ」の紹介が見たい",
+    "個室で寿司とワイン、冷蔵庫の飲み物飲み放題の学芸大学の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:180",
+   "displayName": "新仙",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/180",
-   "title": "新仙（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の中華「新仙」の紹介が見たい",
+    "麻婆豆腐から清湯まで、香港ミシュラン掲載店の新宿中華"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:181",
+   "displayName": "PiNCHO! 鉄板スペイン串",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/181",
-   "title": "PiNCHO! 鉄板スペイン串（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「PiNCHO! 鉄板スペイン串」の紹介が見たい",
+    "鉄板スペイン串とチャコリで乾杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:182",
+   "displayName": "まくら とよかつ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/182",
-   "title": "まくら とよかつ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の焼鳥「まくら とよかつ」の紹介が見たい",
+    "何個でも食べられる「まくら」が名物の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:183",
+   "displayName": "西麻布けんしろう",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/183",
-   "title": "西麻布けんしろう（西麻布）| つむログ",
-   "type": "restaurant",
-   "area": "西麻布",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西麻布の焼肉「西麻布けんしろう」の紹介が見たい",
+    "ウニユッケドッグとヒレサンド、西麻布焼肉の贅沢"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:184",
+   "displayName": "千石寿司",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/184",
-   "title": "千石寿司（東十条）| つむログ",
-   "type": "restaurant",
-   "area": "東十条",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "東十条の寿司「千石寿司」の紹介が見たい",
+    "きたなシュランで味わう楽しいお寿司の時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:185",
+   "displayName": "はがくれ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/185",
-   "title": "はがくれ（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「はがくれ」の紹介が見たい",
+    "祐天寺でレバーと本格麻婆豆腐に唸る夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:186",
+   "displayName": "すし独楽",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/186",
-   "title": "すし独楽（都立大学）| つむログ",
-   "type": "restaurant",
-   "area": "都立大学",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "都立大学の寿司「すし独楽」の紹介が見たい",
+    "分とく山の系列で味わう、都立大学の鮨"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:187",
+   "displayName": "炭焼居酒場 IGOR COSY 渋谷本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/187",
-   "title": "炭焼居酒場 IGOR COSY 渋谷本店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「炭焼居酒場 IGOR COSY 渋谷本店」の紹介が見たい",
+    "原始焼きから土鍋ご飯まで何を食べても美味しい渋谷の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:188",
+   "displayName": "小料理美好",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/188",
-   "title": "小料理美好（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "学芸大学の居酒屋「小料理美好」の紹介が見たい",
+    "秋刀魚の刺身に感動した、学大の小料理の記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:189",
+   "displayName": "焼鳥 伊志井",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/189",
-   "title": "焼鳥 伊志井（小樽）| つむログ",
-   "type": "restaurant",
-   "area": "小樽",
-   "genres": [
-    "焼鳥",
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "小樽の焼鳥「焼鳥 伊志井」の紹介が見たい",
+    "特徴的なタレが記憶に残る小樽の焼き鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:190",
+   "displayName": "海味はちきょう 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/190",
-   "title": "海味はちきょう 本店（すすきの）| つむログ",
-   "type": "restaurant",
-   "area": "すすきの",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "すすきのの居酒屋「海味はちきょう 本店」の紹介が見たい",
+    "名物つっこ飯のパワフルさに圧倒されるすすきのの海鮮居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:191",
+   "displayName": "ピカンティ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/191",
-   "title": "ピカンティ（札幌）| つむログ",
-   "type": "restaurant",
-   "area": "札幌",
-   "genres": [
-    "カレー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "札幌のカレー「ピカンティ」の紹介が見たい",
+    "テレビでも紹介された札幌のスープカレーを味わう"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:192",
+   "displayName": "話食屋 ひろ志",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/192",
-   "title": "話食屋 ひろ志（すすきの）| つむログ",
-   "type": "restaurant",
-   "area": "すすきの",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "すすきのの居酒屋「話食屋 ひろ志」の紹介が見たい",
+    "すすきので念願の一軒、至福の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:193",
+   "displayName": "もつやき大膳 学芸大学",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/193",
-   "title": "もつやき大膳 学芸大学（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋",
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の居酒屋「もつやき大膳 学芸大学」の紹介が見たい",
+    "肉厚レバーステーキが自慢の学芸大学もつ焼き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:195",
+   "displayName": "呑める魚屋 魚草",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/195",
-   "title": "呑める魚屋 魚草（上野）| つむログ",
-   "type": "restaurant",
-   "area": "上野",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上野の居酒屋「呑める魚屋 魚草」の紹介が見たい",
+    "呑める魚屋で味わう海鮮とお酒の時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:196",
+   "displayName": "Ironbark Grill & Bar",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/196",
-   "title": "Ironbark Grill & Bar（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "フレンチ",
-    "バー"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "銀座のフレンチ「Ironbark Grill & Bar」の紹介が見たい",
+    "銀座で出会ったオーストラリア料理の記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:197",
+   "displayName": "THE PIG & THE LADY",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/197",
-   "title": "THE PIG & THE LADY（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "ベトナム料理",
-    "フレンチ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のベトナム料理「THE PIG & THE LADY」の紹介が見たい",
+    "バインミーからマラサダまで、恵比寿のベトナム料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:198",
+   "displayName": "伸喜",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/198",
-   "title": "伸喜（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の焼鳥「伸喜」の紹介が見たい",
+    "かわとタンが必須の野毛の名焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:199",
+   "displayName": "自由軒 難波本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/199",
-   "title": "自由軒 難波本店（難波）| つむログ",
-   "type": "restaurant",
-   "area": "難波",
-   "genres": [
-    "カレー",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "難波のカレー「自由軒 難波本店」の紹介が見たい",
+    "まぜて食べるピリ辛カレー、難波の名物の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:200",
+   "displayName": "大安",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/200",
-   "title": "大安（天満）| つむログ",
-   "type": "restaurant",
-   "area": "天満",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "天満の居酒屋「大安」の紹介が見たい",
+    "天満ちょうちん通りで味わうウニとうちわエビ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:201",
+   "displayName": "味乃家 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/201",
-   "title": "味乃家 本店（難波）| つむログ",
-   "type": "restaurant",
-   "area": "難波",
-   "genres": [
-    "もんじゃ・お好み焼き"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "難波のもんじゃ・お好み焼き「味乃家 本店」の紹介が見たい",
+    "お好み焼きも焼きそばも最高、難波でくいだおれの味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:202",
+   "displayName": "神戸牛ステーキ 彩ダイニング",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/202",
-   "title": "神戸牛ステーキ 彩ダイニング（神戸）| つむログ",
-   "type": "restaurant",
-   "area": "神戸",
-   "genres": [
-    "ステーキ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "神戸のステーキ「神戸牛ステーキ 彩ダイニング」の紹介が見たい",
+    "神戸で味わう神戸牛、サーロインと焼きしゃぶ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:203",
+   "displayName": "田無漁港直売所",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/203",
-   "title": "田無漁港直売所（田無）| つむログ",
-   "type": "restaurant",
-   "area": "田無",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "田無の居酒屋「田無漁港直売所」の紹介が見たい",
+    "田無で漁港気分、刺身の盛り合わせ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:204",
+   "displayName": "煮炊屋 金菜",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/204",
-   "title": "煮炊屋 金菜（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "和食"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒の居酒屋「煮炊屋 金菜」の紹介が見たい",
+    "うにの炊き込みご飯を味わった中目黒の記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:205",
+   "displayName": "La maison d'ami 　ラ メゾン ダミ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/205",
-   "title": "La maison d'ami 　ラ メゾン ダミ（目黒）| つむログ",
-   "type": "restaurant",
-   "area": "目黒",
-   "genres": [
-    "フレンチ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "目黒のフレンチ「La maison d'ami 　ラ メゾン ダミ」の紹介が見たい",
+    "目黒のビストロで味わう、パテとエスカルゴの王道"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:206",
+   "displayName": "京華樓 本館",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/206",
-   "title": "京華樓 本館（横浜中華街）| つむログ",
-   "type": "restaurant",
-   "area": "横浜中華街",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜中華街の中華「京華樓 本館」の紹介が見たい",
+    "麻婆豆腐とチャーハンの相性が抜群の四川料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:207",
+   "displayName": "RISTORANTE E'VOLTA Unico Polo",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/207",
-   "title": "RISTORANTE E'VOLTA Unico Polo（みなとみらい）| つむログ",
-   "type": "restaurant",
-   "area": "みなとみらい",
-   "genres": [
-    "イタリアン",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "みなとみらいのイタリアン「RISTORANTE E'VOLTA Unico Polo」の紹介が見たい",
+    "みなとみらいで5大陸を旅する創作イタリアン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:208",
+   "displayName": "北前そば高田屋川崎駅前店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/208",
-   "title": "北前そば高田屋川崎駅前店（川崎）| つむログ",
-   "type": "restaurant",
-   "area": "川崎",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "川崎の居酒屋「北前そば高田屋川崎駅前店」の紹介が見たい",
+    "釣った魚をその場で調理、川崎駅前の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:209",
+   "displayName": "焼鳥 鳥美庵 新宿本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/209",
-   "title": "焼鳥 鳥美庵 新宿本店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の焼鳥「焼鳥 鳥美庵 新宿本店」の紹介が見たい",
+    "新宿で極串コースを堪能する焼鳥の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:210",
+   "displayName": "居酒屋いずみ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/210",
-   "title": "居酒屋いずみ（江戸川橋）| つむログ",
-   "type": "restaurant",
-   "area": "江戸川橋",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "江戸川橋の居酒屋「居酒屋いずみ」の紹介が見たい",
+    "骨酒はいくらでも飲める、江戸川橋の豊富な品書き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:211",
+   "displayName": "激辛グルメ春祭り2023",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/211",
-   "title": "激辛グルメ春祭り2023（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "ラーメン",
-    "中華"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "新宿のラーメン「激辛グルメ春祭り2023」の紹介が見たい",
+    "新宿で汗をかいた、激辛グルメ春祭りの記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:212",
+   "displayName": "第二力酒蔵",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/212",
-   "title": "第二力酒蔵（中野）| つむログ",
-   "type": "restaurant",
-   "area": "中野",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中野の居酒屋「第二力酒蔵」の紹介が見たい",
+    "藤子不二雄Aが通った中野の老舗で、アジのたたきとぬる燗"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:213",
+   "displayName": "CHOMPOO 渋谷パルコ店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/213",
-   "title": "CHOMPOO 渋谷パルコ店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "タイ料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のタイ料理「CHOMPOO 渋谷パルコ店」の紹介が見たい",
+    "カオヤムからガパオまで、渋谷パルコの新しいタイ料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:214",
+   "displayName": "スタンドイン鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/214",
-   "title": "スタンドイン鳥（二子玉川）| つむログ",
-   "type": "restaurant",
-   "area": "二子玉川",
-   "genres": [
-    "居酒屋",
-    "焼鳥"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "二子玉川の居酒屋「スタンドイン鳥」の紹介が見たい",
+    "二子玉川で地鶏を楽しんだ思い出の店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:215",
+   "displayName": "とさかーな 武蔵小杉創業本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/215",
-   "title": "とさかーな 武蔵小杉創業本店（武蔵小杉）| つむログ",
-   "type": "restaurant",
-   "area": "武蔵小杉",
-   "genres": [
-    "焼鳥",
-    "居酒屋",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "武蔵小杉の焼鳥「とさかーな 武蔵小杉創業本店」の紹介が見たい",
+    "雰囲気のよい空間でつくねを味わう武蔵小杉"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:216",
+   "displayName": "ろばた焼 北海",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/216",
-   "title": "ろばた焼 北海（大宮）| つむログ",
-   "type": "restaurant",
-   "area": "大宮",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大宮の居酒屋「ろばた焼 北海」の紹介が見たい",
+    "ふらっと入って大当たり、大宮のろばた焼の実力"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:217",
+   "displayName": "渋谷 #アテと音 酒場",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/217",
-   "title": "渋谷 #アテと音 酒場（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "焼鳥",
-    "バー"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "渋谷の焼鳥「渋谷 #アテと音 酒場」の紹介が見たい",
+    "音響の良さと焼き鳥が印象に残る渋谷の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:218",
+   "displayName": "ビーフキッチン 渋谷店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/218",
-   "title": "ビーフキッチン 渋谷店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の焼肉「ビーフキッチン 渋谷店」の紹介が見たい",
+    "渋谷で安定の美味しさ、牛タンが光る焼肉"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:219",
+   "displayName": "貝 刺身専門店 しらはら",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/219",
-   "title": "貝 刺身専門店 しらはら（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の居酒屋「貝 刺身専門店 しらはら」の紹介が見たい",
+    "牡蠣にサザエ刺し、野毛の貝刺身専門店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:220",
+   "displayName": "野毛末広",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/220",
-   "title": "野毛末広（野毛）| つむログ",
-   "type": "restaurant",
-   "area": "野毛",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "野毛の焼鳥「野毛末広」の紹介が見たい",
+    "もつ焼きが最高だった野毛の思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:221",
+   "displayName": "貝せん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/221",
-   "title": "貝せん（高円寺）| つむログ",
-   "type": "restaurant",
-   "area": "高円寺",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "高円寺の居酒屋「貝せん」の紹介が見たい",
+    "貝刺しに貝焼き、高円寺で貝尽くしの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:222",
+   "displayName": "恵比寿食堂 美星",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/222",
-   "title": "恵比寿食堂 美星（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「恵比寿食堂 美星」の紹介が見たい",
+    "入口はコーラ、恵比寿の隠れ家居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:223",
+   "displayName": "nyuly（NYU）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/223",
-   "title": "nyuly（NYU）（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のビストロ「nyuly（NYU）」の紹介が見たい",
+    "ローストビーフとシャルキュトリー、中目黒のワインバル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:224",
+   "displayName": "焼肉おおにし 祐天寺店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/224",
-   "title": "焼肉おおにし 祐天寺店（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "焼肉",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の焼肉「焼肉おおにし 祐天寺店」の紹介が見たい",
+    "肉の日にホルモンで乾杯、祐天寺のカウンター焼肉"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:225",
+   "displayName": "串焼きと煮野菜 下北沢の零や",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/225",
-   "title": "串焼きと煮野菜 下北沢の零や（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢の焼鳥「串焼きと煮野菜 下北沢の零や」の紹介が見たい",
+    "下北沢、串焼きと煮野菜のほっとする味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:226",
+   "displayName": "レグリエ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/226",
-   "title": "レグリエ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "フレンチ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のフレンチ「レグリエ」の紹介が見たい",
+    "ワインペアリングで楽しむ恵比寿のフレンチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:227",
+   "displayName": "祐天寺Bob",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/227",
-   "title": "祐天寺Bob（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の居酒屋「祐天寺Bob」の紹介が見たい",
+    "やっと行けた祐天寺の人気店、土鍋ごはんまで美味しい"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:228",
+   "displayName": "酒場浮雲",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/228",
-   "title": "酒場浮雲（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "ワイン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "学芸大学の居酒屋「酒場浮雲」の紹介が見たい",
+    "おばんざいとう巻かないが美味しかった学芸大学の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:229",
+   "displayName": "本牧漁亭",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/229",
-   "title": "本牧漁亭（山下公園）| つむログ",
-   "type": "restaurant",
-   "area": "山下公園",
-   "genres": [
-    "海鮮",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "山下公園の海鮮「本牧漁亭」の紹介が見たい",
+    "釣った魚を調理してくれる横浜の料亭体験"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:230",
+   "displayName": "スパイラル",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/230",
-   "title": "スパイラル（円山町）| つむログ",
-   "type": "restaurant",
-   "area": "円山町",
-   "genres": [
-    "イタリアン",
-    "海鮮",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "円山町のイタリアン「スパイラル」の紹介が見たい",
+    "旬の真牡蠣と牛フィレ、渋谷・円山町の贅沢"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:231",
+   "displayName": "中国名菜景徳鎮",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/231",
-   "title": "中国名菜景徳鎮（横浜中華街）| つむログ",
-   "type": "restaurant",
-   "area": "横浜中華街",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "横浜中華街の中華「中国名菜景徳鎮」の紹介が見たい",
+    "横浜中華街で本格四川の痺れと辛さ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:232",
+   "displayName": "L'AS MINAMIAOYAMA",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/232",
-   "title": "L'AS MINAMIAOYAMA（表参道）| つむログ",
-   "type": "restaurant",
-   "area": "表参道",
-   "genres": [
-    "フレンチ",
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "表参道のフレンチ「L'AS MINAMIAOYAMA」の紹介が見たい",
+    "ビブグルマンの店でワインペアリングに酔う、クリスマス時期の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:234",
+   "displayName": "和牛の神様",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/234",
-   "title": "和牛の神様（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の焼肉「和牛の神様」の紹介が見たい",
+    "森田シェフの焼肉を渋谷で、牛タンからハンバーグまで"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:235",
+   "displayName": "肉の森",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/235",
-   "title": "肉の森（原宿）| つむログ",
-   "type": "restaurant",
-   "area": "原宿",
-   "genres": [
-    "定食・食堂",
-    "洋食"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "原宿の定食・食堂「肉の森」の紹介が見たい",
+    "原宿で味わった国産和牛ハンバーグの思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:236",
+   "displayName": "魚三四味家 すみよし",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/236",
-   "title": "魚三四味家 すみよし（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の居酒屋「魚三四味家 すみよし」の紹介が見たい",
+    "新宿で魚介三昧、刺し盛りの迫力"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:237",
+   "displayName": "博多うどん酒場イチカバチカ 恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/237",
-   "title": "博多うどん酒場イチカバチカ 恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「博多うどん酒場イチカバチカ 恵比寿店」の紹介が見たい",
+    "博多の味がそろう恵比寿のうどん酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:238",
+   "displayName": "陽ノ鳥",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/238",
-   "title": "陽ノ鳥（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の焼鳥「陽ノ鳥」の紹介が見たい",
+    "極トロレバーと月見つくね、新宿で焼鳥と酒を堪能"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:239",
+   "displayName": "三茶呑場 マルコ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/239",
-   "title": "三茶呑場 マルコ（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の居酒屋「三茶呑場 マルコ」の紹介が見たい",
+    "一品一品が丁寧、三軒茶屋で通いたくなる呑場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:240",
+   "displayName": "小野田商店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/240",
-   "title": "小野田商店（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の焼肉「小野田商店」の紹介が見たい",
+    "学芸大学で牛タンと卵かけご飯の焼肉時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:241",
+   "displayName": "立呑みソルト",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/241",
-   "title": "立呑みソルト（赤羽）| つむログ",
-   "type": "restaurant",
-   "area": "赤羽",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤羽の居酒屋「立呑みソルト」の紹介が見たい",
+    "刺盛りと銀杏で一杯、赤羽の立ち飲み"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:242",
+   "displayName": "佐藤商店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/242",
-   "title": "佐藤商店（赤羽）| つむログ",
-   "type": "restaurant",
-   "area": "赤羽",
-   "genres": [
-    "居酒屋",
-    "焼鳥",
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤羽の居酒屋「佐藤商店」の紹介が見たい",
+    "お酒が進む味付けの赤羽もつ焼き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:243",
+   "displayName": "スナック和",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/243",
-   "title": "スナック和（石垣島）| つむログ",
-   "type": "restaurant",
-   "area": "石垣島",
-   "genres": [
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "石垣島のバー「スナック和」の紹介が見たい",
+    "山羊刺しに山羊汁、石垣島のスナックで島の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:244",
+   "displayName": "ひとし 石敢當店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/244",
-   "title": "ひとし 石敢當店（石垣島）| つむログ",
-   "type": "restaurant",
-   "area": "石垣島",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "石垣島の居酒屋「ひとし 石敢當店」の紹介が見たい",
+    "島魚と石垣牛、石垣島の恵みを一度に味わう"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:245",
+   "displayName": "立ち飲み いこい 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/245",
-   "title": "立ち飲み いこい 本店（赤羽）| つむログ",
-   "type": "restaurant",
-   "area": "赤羽",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤羽の居酒屋「立ち飲み いこい 本店」の紹介が見たい",
+    "赤羽で王道せんべろ、つぶ貝とうな串で立ち飲みを満喫"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:246",
+   "displayName": "丸健水産",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/246",
-   "title": "丸健水産（赤羽）| つむログ",
-   "type": "restaurant",
-   "area": "赤羽",
-   "genres": [
-    "居酒屋",
-    "おでん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤羽の居酒屋「丸健水産」の紹介が見たい",
+    "赤羽でおでんとさつま揚げ、はしご酒の一軒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:247",
+   "displayName": "日本酒と私",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/247",
-   "title": "日本酒と私（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大阪の居酒屋「日本酒と私」の紹介が見たい",
+    "大阪はしご酒、日本酒と肴の寄り道"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:249",
+   "displayName": "ROKU KYOTO, LXR Hotels & Resorts",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/249",
-   "title": "ROKU KYOTO, LXR Hotels & Resorts（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都のバー「ROKU KYOTO, LXR Hotels & Resorts」の紹介が見たい",
+    "紅葉の京都で過ごす、洗練されたホテルバーの時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:250",
+   "displayName": "博多長浜ラーメン みよし",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/250",
-   "title": "博多長浜ラーメン みよし（木屋町）| つむログ",
-   "type": "restaurant",
-   "area": "木屋町",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "木屋町のラーメン「博多長浜ラーメン みよし」の紹介が見たい",
+    "GACKTも美味しいという京都の長浜ラーメン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:251",
+   "displayName": "おにかい",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/251",
-   "title": "おにかい（先斗町）| つむログ",
-   "type": "restaurant",
-   "area": "先斗町",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "先斗町の居酒屋「おにかい」の紹介が見たい",
+    "先斗町でおばんざいとハモカツの京都の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:252",
+   "displayName": "菊乃井無碍山房",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/252",
-   "title": "菊乃井無碍山房（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "カフェ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都のカフェ「菊乃井無碍山房」の紹介が見たい",
+    "濃い抹茶パフェで京都の秋を味わう記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:253",
+   "displayName": "鶴清",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/253",
-   "title": "鶴清（京都）| つむログ",
-   "type": "restaurant",
-   "area": "京都",
-   "genres": [
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "京都の和食「鶴清」の紹介が見たい",
+    "鴨川の川床でのんびり味わう京のランチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:254",
+   "displayName": "ブーミン",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/254",
-   "title": "ブーミン（池袋）| つむログ",
-   "type": "restaurant",
-   "area": "池袋",
-   "genres": [
-    "ビストロ",
-    "バー",
-    "肉料理"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "池袋のビストロ「ブーミン」の紹介が見たい",
+    "豚肉料理のパレードと志賀高原ビール、池袋の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:255",
+   "displayName": "肉ダイニング 暴れ牛 新宿三丁目店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/255",
-   "title": "肉ダイニング 暴れ牛 新宿三丁目店（新宿三丁目）| つむログ",
-   "type": "restaurant",
-   "area": "新宿三丁目",
-   "genres": [
-    "居酒屋",
-    "ステーキ",
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿三丁目の居酒屋「肉ダイニング 暴れ牛 新宿三丁目店」の紹介が見たい",
+    "肉寿司とソーセージを心ゆくまで食べ放題"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:256",
+   "displayName": "大衆酒場 牡蠣る。 赤坂店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/256",
-   "title": "大衆酒場 牡蠣る。 赤坂店（赤坂）| つむログ",
-   "type": "restaurant",
-   "area": "赤坂",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "赤坂の居酒屋「大衆酒場 牡蠣る。 赤坂店」の紹介が見たい",
+    "産地いろいろ牡蠣の食べ比べと、蛇口焼酎が楽しめる赤坂"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:257",
+   "displayName": "丸万焼鳥本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/257",
-   "title": "丸万焼鳥本店（宮崎）| つむログ",
-   "type": "restaurant",
-   "area": "宮崎",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "宮崎の焼鳥「丸万焼鳥本店」の紹介が見たい",
+    "口の中が旨味でいっぱいになる宮崎地鶏の焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:258",
+   "displayName": "継ぎ足しとんこつ 二刀流",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/258",
-   "title": "継ぎ足しとんこつ 二刀流（熊本）| つむログ",
-   "type": "restaurant",
-   "area": "熊本",
-   "genres": [
-    "ラーメン",
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "熊本のラーメン「継ぎ足しとんこつ 二刀流」の紹介が見たい",
+    "熊本で博多と久留米、二つのとんこつ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:259",
+   "displayName": "熊本ホルモン",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/259",
-   "title": "熊本ホルモン（熊本）| つむログ",
-   "type": "restaurant",
-   "area": "熊本",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "熊本の焼肉「熊本ホルモン」の紹介が見たい",
+    "馬刺しと焼肉を一度に楽しむ熊本の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:260",
+   "displayName": "炭火・焼き鳥 鶫 熊本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/260",
-   "title": "炭火・焼き鳥 鶫 熊本店（熊本）| つむログ",
-   "type": "restaurant",
-   "area": "熊本",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "熊本の焼鳥「炭火・焼き鳥 鶫 熊本店」の紹介が見たい",
+    "天草大王と赤鶏、熊本の地鶏と地酒を堪能する夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:261",
+   "displayName": "佐世保バーガー BigMan 佐世保ダイニング店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/261",
-   "title": "佐世保バーガー BigMan 佐世保ダイニング店（佐世保）| つむログ",
-   "type": "restaurant",
-   "area": "佐世保",
-   "genres": [
-    "ハンバーガー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "佐世保のハンバーガー「佐世保バーガー BigMan 佐世保ダイニング店」の紹介が見たい",
+    "ベーコンエッグバーガーを味わう佐世保の名物"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:262",
+   "displayName": "庶民の料亭 ささいずみ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/262",
-   "title": "庶民の料亭 ささいずみ（佐世保）| つむログ",
-   "type": "restaurant",
-   "area": "佐世保",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "佐世保の居酒屋「庶民の料亭 ささいずみ」の紹介が見たい",
+    "佐世保で魚介を食べるならここ、活魚の名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:263",
+   "displayName": "鳥きん 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/263",
-   "title": "鳥きん 本店（佐世保）| つむログ",
-   "type": "restaurant",
-   "area": "佐世保",
-   "genres": [
-    "居酒屋",
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "佐世保の居酒屋「鳥きん 本店」の紹介が見たい",
+    "鳥刺しがうますぎる、佐世保の焼き鳥酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:264",
+   "displayName": "蘇州林ちゃんぽん店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/264",
-   "title": "蘇州林ちゃんぽん店（長崎中華街）| つむログ",
-   "type": "restaurant",
-   "area": "長崎中華街",
-   "genres": [
-    "中華",
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "長崎中華街の中華「蘇州林ちゃんぽん店」の紹介が見たい",
+    "長崎中華街でちゃんぽんと皿うどんの二大名物"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:265",
+   "displayName": "みますや",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/265",
-   "title": "みますや（小川町）| つむログ",
-   "type": "restaurant",
-   "area": "小川町",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "小川町の居酒屋「みますや」の紹介が見たい",
+    "吉田類の酒場放浪記で紹介された大衆酒場、やっと行けた喜び"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:266",
+   "displayName": "激辛グルメ祭り",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/266",
-   "title": "激辛グルメ祭り（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "中華"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "その他の中華「激辛グルメ祭り」の紹介が見たい",
+    "3年ぶりの開催に沸いた激辛グルメ祭り"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:267",
+   "displayName": "産直かきと炉端焼 恵比寿 牡蠣ツ端",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/267",
-   "title": "産直かきと炉端焼 恵比寿 牡蠣ツ端（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「産直かきと炉端焼 恵比寿 牡蠣ツ端」の紹介が見たい",
+    "岩牡蠣になめろう、恵比寿で牡蠣を堪能する炉端焼き"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:268",
+   "displayName": "俺の魚を食ってみろ 西新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/268",
-   "title": "俺の魚を食ってみろ 西新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の居酒屋「俺の魚を食ってみろ 西新宿店」の紹介が見たい",
+    "海鮮玉手箱にうにいくらグラタン、新宿の海鮮酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:269",
+   "displayName": "海底撈火鍋 新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/269",
-   "title": "海底撈火鍋 新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "鍋",
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の鍋「海底撈火鍋 新宿店」の紹介が見たい",
+    "新宿で久々の火鍋、熱くて辛い夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:270",
+   "displayName": "湯葉と豆腐の店 梅の花",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/270",
-   "title": "湯葉と豆腐の店 梅の花（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "和食"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "その他の和食「湯葉と豆腐の店 梅の花」の紹介が見たい",
+    "湯葉と豆腐の懐石ランチに心ほどける時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:271",
+   "displayName": "串カツぼっちゃんと恵比寿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/271",
-   "title": "串カツぼっちゃんと恵比寿（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「串カツぼっちゃんと恵比寿」の紹介が見たい",
+    "グルテンフリーの串カツ、恵比寿で軽やかに揚げ物を"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:272",
+   "displayName": "なかめのてっぺん 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/272",
-   "title": "なかめのてっぺん 本店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「なかめのてっぺん 本店」の紹介が見たい",
+    "浜焼き鯖と刺身、日本酒が揃う中目黒の炉端酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:273",
+   "displayName": "お茶々",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/273",
-   "title": "お茶々（静岡）| つむログ",
-   "type": "restaurant",
-   "area": "静岡",
-   "genres": [
-    "居酒屋",
-    "おでん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "静岡の居酒屋「お茶々」の紹介が見たい",
+    "静岡おでんの聖地で黒はんぺんと静岡茶割り"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:274",
+   "displayName": "Äta 虎ノ門",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/274",
-   "title": "Äta 虎ノ門（虎ノ門）| つむログ",
-   "type": "restaurant",
-   "area": "虎ノ門",
-   "genres": [
-    "フレンチ",
-    "海鮮",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "虎ノ門のフレンチ「Äta 虎ノ門」の紹介が見たい",
+    "渚のアフタヌーンティー、虎ノ門で海鮮とワイン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:275",
+   "displayName": "立喰い処 ちょこっと寿し",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/275",
-   "title": "立喰い処 ちょこっと寿し（札幌）| つむログ",
-   "type": "restaurant",
-   "area": "札幌",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "札幌の寿司「立喰い処 ちょこっと寿し」の紹介が見たい",
+    "旨味爆発のニシンの握りに出会うすすきのの立喰い"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:277",
+   "displayName": "麺屋 雪風",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/277",
-   "title": "麺屋 雪風（札幌）| つむログ",
-   "type": "restaurant",
-   "area": "札幌",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "札幌のラーメン「麺屋 雪風」の紹介が見たい",
+    "23時でも行列、札幌の締め味噌ラーメン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:278",
+   "displayName": "さかなとお酒 うぉんたな",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/278",
-   "title": "さかなとお酒 うぉんたな（狸小路）| つむログ",
-   "type": "restaurant",
-   "area": "狸小路",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "狸小路の居酒屋「さかなとお酒 うぉんたな」の紹介が見たい",
+    "塩水うにと貝づくし、狸小路で日本酒と海の幸に浸る"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:279",
+   "displayName": "酒場 ソレデモヤッパリ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/279",
-   "title": "酒場 ソレデモヤッパリ（すすきの）| つむログ",
-   "type": "restaurant",
-   "area": "すすきの",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "すすきのの居酒屋「酒場 ソレデモヤッパリ」の紹介が見たい",
+    "極みアジフライと日本酒、すすきのの居心地よい酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:280",
+   "displayName": "せいすスタンド",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/280",
-   "title": "せいすスタンド（すすきの）| つむログ",
-   "type": "restaurant",
-   "area": "すすきの",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "すすきのの居酒屋「せいすスタンド」の紹介が見たい",
+    "すすきのの立ち飲み、トリュフマグロ衝撃"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:281",
+   "displayName": "札幌二条市場大磯",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/281",
-   "title": "札幌二条市場大磯（札幌）| つむログ",
-   "type": "restaurant",
-   "area": "札幌",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "札幌の海鮮「札幌二条市場大磯」の紹介が見たい",
+    "二条市場でホタテと生牡蠣にまみれる札幌"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:282",
+   "displayName": "下町バル ながおか屋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/282",
-   "title": "下町バル ながおか屋（上野）| つむログ",
-   "type": "restaurant",
-   "area": "上野",
-   "genres": [
-    "バー",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上野のバー「下町バル ながおか屋」の紹介が見たい",
+    "ラムチョップがうますぎる、上野のスペインバル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:283",
+   "displayName": "ツキ　シュール　ラメール",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/283",
-   "title": "ツキ　シュール　ラメール（竹芝）| つむログ",
-   "type": "restaurant",
-   "area": "竹芝",
-   "genres": [
-    "フレンチ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "竹芝のフレンチ「ツキ　シュール　ラメール」の紹介が見たい",
+    "雰囲気の良さが印象に残る竹芝のフレンチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:284",
+   "displayName": "焼鳥つかだ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/284",
-   "title": "焼鳥つかだ（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「焼鳥つかだ」の紹介が見たい",
+    "中目黒で安定のつかだブランド焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:285",
+   "displayName": "大衆酒場レインカラー",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/285",
-   "title": "大衆酒場レインカラー（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の居酒屋「大衆酒場レインカラー」の紹介が見たい",
+    "圧巻のガーリックトースト、学芸大学の大衆酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:286",
+   "displayName": "とり金 the2nd",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/286",
-   "title": "とり金 the2nd（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢の焼鳥「とり金 the2nd」の紹介が見たい",
+    "下北沢で焼鳥を楽しむ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:287",
+   "displayName": "下北グレイヴィ餃子",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/287",
-   "title": "下北グレイヴィ餃子（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "居酒屋",
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢の居酒屋「下北グレイヴィ餃子」の紹介が見たい",
+    "エビ餃子に水餃子、下北沢で餃子と酒の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:288",
+   "displayName": "はじけました",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/288",
-   "title": "はじけました（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "バー"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "恵比寿のバー「はじけました」の紹介が見たい",
+    "濃厚モクテル専門店の甘い一杯、今は思い出に"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:289",
+   "displayName": "五本木食LABO",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/289",
-   "title": "五本木食LABO（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺の海鮮「五本木食LABO」の紹介が見たい",
+    "アンテナショップでイートイン、気仙沼の牡蠣とホタテを祐天寺で"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:290",
+   "displayName": "北海道めんこい鍋 くまちゃん温泉 渋谷宮益坂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/290",
-   "title": "北海道めんこい鍋 くまちゃん温泉 渋谷宮益坂（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の鍋「北海道めんこい鍋 くまちゃん温泉 渋谷宮益坂」の紹介が見たい",
+    "くまちゃんが温泉に浸かる、渋谷のかわいい鍋時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:291",
+   "displayName": "ハタハタ屋敷",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/291",
-   "title": "ハタハタ屋敷（有楽町）| つむログ",
-   "type": "restaurant",
-   "area": "有楽町",
-   "genres": [
-    "居酒屋",
-    "鍋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "有楽町の居酒屋「ハタハタ屋敷」の紹介が見たい",
+    "有楽町で秋田の味、ハタハタ初体験"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:292",
+   "displayName": "まぐろとさば。 中目黒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/292",
-   "title": "まぐろとさば。 中目黒（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「まぐろとさば。 中目黒」の紹介が見たい",
+    "まぐろとさば尽くし、安定の美味しさ中目黒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:293",
+   "displayName": "渋谷 鳥ぶらん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/293",
-   "title": "渋谷 鳥ぶらん（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「渋谷 鳥ぶらん」の紹介が見たい",
+    "もんじゃがめちゃうまい、渋谷の居酒屋の幅広い品揃え"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:294",
+   "displayName": "熊の焼鳥中目黒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/294",
-   "title": "熊の焼鳥中目黒（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「熊の焼鳥中目黒」の紹介が見たい",
+    "くーま君とTKGまで楽しめる中目黒の焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:295",
+   "displayName": "サンセットクルーズ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/295",
-   "title": "サンセットクルーズ（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "寿司",
-    "和食"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "その他の寿司「サンセットクルーズ」の紹介が見たい",
+    "夕景と寿司割烹、船の上で味わう贅沢時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:296",
+   "displayName": "下北沢で酒とチーズと激辛料理",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/296",
-   "title": "下北沢で酒とチーズと激辛料理（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "焼鳥",
-    "居酒屋",
-    "中華"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "下北沢の焼鳥「下北沢で酒とチーズと激辛料理」の紹介が見たい",
+    "酒とチーズと激辛を巡る、下北沢はしご酒の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:297",
+   "displayName": "タルタルNUMA",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/297",
-   "title": "タルタルNUMA（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "渋谷の定食・食堂「タルタルNUMA」の紹介が見たい",
+    "タルタルと衣を楽しむ渋谷の揚げ物定食"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:298",
+   "displayName": "スペイン料理 パブロ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/298",
-   "title": "スペイン料理 パブロ（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "スペイン料理",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のスペイン料理「スペイン料理 パブロ」の紹介が見たい",
+    "イカスミとダブル、二種のパエリアを楽しむ中目黒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:299",
+   "displayName": "BOUCHERIE AmiaBras",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/299",
-   "title": "BOUCHERIE AmiaBras（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "フレンチ",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のフレンチ「BOUCHERIE AmiaBras」の紹介が見たい",
+    "ザブトンのステーキと栗蟹グラタンのビストロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:300",
+   "displayName": "龍鳳酒家",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/300",
-   "title": "龍鳳酒家（横浜中華街）| つむログ",
-   "type": "restaurant",
-   "area": "横浜中華街",
-   "genres": [
-    "中華",
-    "海鮮"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "横浜中華街の中華「龍鳳酒家」の紹介が見たい",
+    "ワタリ蟹のあんかけチャーハンが忘れられない横浜中華街の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:301",
+   "displayName": "カクニマル",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/301",
-   "title": "カクニマル（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「カクニマル」の紹介が見たい",
+    "名物角煮から角煮まんまで、神泉の念願の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:302",
+   "displayName": "鳥とサワー 鳥どシ 渋谷店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/302",
-   "title": "鳥とサワー 鳥どシ 渋谷店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「鳥とサワー 鳥どシ 渋谷店」の紹介が見たい",
+    "渋谷で鶏料理と可愛いサワーの宴"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:303",
+   "displayName": "KOBE YAKITORI STAND 野乃鳥 新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/303",
-   "title": "KOBE YAKITORI STAND 野乃鳥 新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "焼鳥",
-    "定食・食堂"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "新宿の焼鳥「KOBE YAKITORI STAND 野乃鳥 新宿店」の紹介が見たい",
+    "卵がかわいい映えTKGランチの思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:304",
+   "displayName": "LA BUONA VITA（現TreVite）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/304",
-   "title": "LA BUONA VITA（現TreVite）（代々木）| つむログ",
-   "type": "restaurant",
-   "area": "代々木",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "代々木のイタリアン「LA BUONA VITA（現TreVite）」の紹介が見たい",
+    "前菜盛り合わせの満足感、代々木イタリアンの海の幸"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:305",
+   "displayName": "焼鳥スエヒロガリ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/305",
-   "title": "焼鳥スエヒロガリ（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「焼鳥スエヒロガリ」の紹介が見たい",
+    "テリーヌからみたらし団子まで、中目黒の焼鳥"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:306",
+   "displayName": "bistro FUJI",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/306",
-   "title": "bistro FUJI（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のビストロ「bistro FUJI」の紹介が見たい",
+    "恵比寿の念願ビストロでココット飯とワイン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:307",
+   "displayName": "WINE & Belgian Beer Hemel ミヤマス",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/307",
-   "title": "WINE & Belgian Beer Hemel ミヤマス（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "フレンチ",
-    "バー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のフレンチ「WINE & Belgian Beer Hemel ミヤマス」の紹介が見たい",
+    "ワインが進む渋谷ビストロ、ステーキとカルパッチョ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:308",
+   "displayName": "bin",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/308",
-   "title": "bin（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "バー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のバー「bin」の紹介が見たい",
+    "隠れ家バーで蝦夷鹿とワインに酔う恵比寿の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:309",
+   "displayName": "Restaurant Re:",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/309",
-   "title": "Restaurant Re:（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "フレンチ",
-    "ワイン",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のフレンチ「Restaurant Re:」の紹介が見たい",
+    "一品にワイン二種、16種類を飲み比べる贅沢"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:310",
+   "displayName": "立ち呑み 三ぶん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/310",
-   "title": "立ち呑み 三ぶん（日比谷）| つむログ",
-   "type": "restaurant",
-   "area": "日比谷",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "日比谷の居酒屋「立ち呑み 三ぶん」の紹介が見たい",
+    "クエの刺身と日本酒、立ち呑みの粋な時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:311",
+   "displayName": "CINA New Modern Chinese",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/311",
-   "title": "CINA New Modern Chinese（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "中華"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "恵比寿の中華「CINA New Modern Chinese」の紹介が見たい",
+    "ちょっと贅沢な中華ランチ、恵比寿で味わったモダンチャイニーズ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:313",
+   "displayName": "餃子歩兵 恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/313",
-   "title": "餃子歩兵 恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "中華"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "恵比寿の中華「餃子歩兵 恵比寿店」の紹介が見たい",
+    "恵比寿で小ぶりな餃子を食べ比べた思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:314",
+   "displayName": "寿司トおでん にのや 有楽町店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/314",
-   "title": "寿司トおでん にのや 有楽町店（有楽町）| つむログ",
-   "type": "restaurant",
-   "area": "有楽町",
-   "genres": [
-    "寿司",
-    "おでん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "有楽町の寿司「寿司トおでん にのや 有楽町店」の紹介が見たい",
+    "寿司とおでんと日本酒、最強の組み合わせ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:315",
+   "displayName": "CarneSio east 恵比寿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/315",
-   "title": "CarneSio east 恵比寿（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "イタリアン",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のイタリアン「CarneSio east 恵比寿」の紹介が見たい",
+    "クリスマスに味わう黒毛和牛、恵比寿の贅沢コース"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:317",
+   "displayName": "WINE&Craft Beer Bistro ミヤマス",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/317",
-   "title": "WINE&Craft Beer Bistro ミヤマス（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "フレンチ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋のフレンチ「WINE&Craft Beer Bistro ミヤマス」の紹介が見たい",
+    "新橋ビストロでワインとクラフトビールを堪能"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:318",
+   "displayName": "amme",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/318",
-   "title": "amme（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「amme」の紹介が見たい",
+    "うにといくらの土鍋ご飯、恵比寿で北海道料理"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:319",
+   "displayName": "味楽ゆめり",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/319",
-   "title": "味楽ゆめり（金沢）| つむログ",
-   "type": "restaurant",
-   "area": "金沢",
-   "genres": [
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "金沢の海鮮「味楽ゆめり」の紹介が見たい",
+    "香箱蟹と能登牛に出会う金沢の海鮮"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:320",
+   "displayName": "魚屋スタンドふじ子",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/320",
-   "title": "魚屋スタンドふじ子（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "海鮮",
-    "居酒屋",
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大阪の海鮮「魚屋スタンドふじ子」の紹介が見たい",
+    "魚のコスパに驚く、大阪駅ではしご酒の一軒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:321",
+   "displayName": "廻転鮨 銀座おのでら本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/321",
-   "title": "廻転鮨 銀座おのでら本店（表参道）| つむログ",
-   "type": "restaurant",
-   "area": "表参道",
-   "genres": [
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "表参道の寿司「廻転鮨 銀座おのでら本店」の紹介が見たい",
+    "名店の廻転鮨で本マグロを味わう表参道"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:322",
+   "displayName": "チーズバー かるいごちそう",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/322",
-   "title": "チーズバー かるいごちそう（新宿三丁目）| つむログ",
-   "type": "restaurant",
-   "area": "新宿三丁目",
-   "genres": [
-    "バー",
-    "ワイン"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "新宿三丁目のバー「チーズバー かるいごちそう」の紹介が見たい",
+    "お通しがチーズ盛り合わせ、ワイン好きに嬉しい新宿三丁目のバー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:323",
+   "displayName": "純米酒専門YATA 新宿三丁目店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/323",
-   "title": "純米酒専門YATA 新宿三丁目店（新宿三丁目）| つむログ",
-   "type": "restaurant",
-   "area": "新宿三丁目",
-   "genres": [
-    "バー",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿三丁目のバー「純米酒専門YATA 新宿三丁目店」の紹介が見たい",
+    "夜景を眺めながら純米酒、新宿三丁目の穴場バー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:324",
+   "displayName": "天寅 自由が丘店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/324",
-   "title": "天寅 自由が丘店（自由が丘）| つむログ",
-   "type": "restaurant",
-   "area": "自由が丘",
-   "genres": [
-    "天ぷら"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "自由が丘の天ぷら「天寅 自由が丘店」の紹介が見たい",
+    "自由が丘で天ぷらとお酒、2000べろの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:325",
+   "displayName": "酒食堂 虎ノ門蒸留所",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/325",
-   "title": "酒食堂 虎ノ門蒸留所（虎ノ門）| つむログ",
-   "type": "restaurant",
-   "area": "虎ノ門",
-   "genres": [
-    "居酒屋",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "虎ノ門の居酒屋「酒食堂 虎ノ門蒸留所」の紹介が見たい",
+    "虎ノ門横丁の酒食堂で、而今とカレーメンチカツの夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:326",
+   "displayName": "ESPRESSO D WORKS 恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/326",
-   "title": "ESPRESSO D WORKS 恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "カフェ",
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のカフェ「ESPRESSO D WORKS 恵比寿店」の紹介が見たい",
+    "トリュフオムレツが美味しい、恵比寿のカフェ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:327",
+   "displayName": "寿司とワイン サンチャモニカ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/327",
-   "title": "寿司とワイン サンチャモニカ（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "寿司",
-    "海鮮",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の寿司「寿司とワイン サンチャモニカ」の紹介が見たい",
+    "手頃に寿司とワインを楽しめる三軒茶屋ランチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:328",
+   "displayName": "鉄板焼 団",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/328",
-   "title": "鉄板焼 団（新橋）| つむログ",
-   "type": "restaurant",
-   "area": "新橋",
-   "genres": [
-    "もんじゃ・お好み焼き"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新橋のもんじゃ・お好み焼き「鉄板焼 団」の紹介が見たい",
+    "新橋で明太チーズと紅スタのもんじゃ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:329",
+   "displayName": "ホンカトリー カレーアンドスパイス",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/329",
-   "title": "ホンカトリー カレーアンドスパイス（御茶ノ水）| つむログ",
-   "type": "restaurant",
-   "area": "御茶ノ水",
-   "genres": [
-    "カレー",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "御茶ノ水のカレー「ホンカトリー カレーアンドスパイス」の紹介が見たい",
+    "スパイスカレーが美味しい、御茶ノ水のカレー店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:330",
+   "displayName": "七福餃子楼",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/330",
-   "title": "七福餃子楼（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の中華「七福餃子楼」の紹介が見たい",
+    "味噌で食べる餃子が安くてうまい恵比寿の中華"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:331",
+   "displayName": "キッチン 大宮 MARK IS みなとみらい店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/331",
-   "title": "キッチン 大宮 MARK IS みなとみらい店（みなとみらい）| つむログ",
-   "type": "restaurant",
-   "area": "みなとみらい",
-   "genres": [
-    "洋食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "みなとみらいの洋食「キッチン 大宮 MARK IS みなとみらい店」の紹介が見たい",
+    "白いオムライスが名物、みなとみらいの洋食時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:332",
+   "displayName": "プロースト東京 ソーセージ＆燻製バル 上野店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/332",
-   "title": "プロースト東京 ソーセージ＆燻製バル 上野店（上野）| つむログ",
-   "type": "restaurant",
-   "area": "上野",
-   "genres": [
-    "ダイニングバー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上野のダイニングバー「プロースト東京 ソーセージ＆燻製バル 上野店」の紹介が見たい",
+    "自家製ソーセージと桜チップの燻製バル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:333",
+   "displayName": "魚魚郎（ととろう）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/333",
-   "title": "魚魚郎（ととろう）（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "おでん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「魚魚郎（ととろう）」の紹介が見たい",
+    "刺盛りにうにぎり、おでんまで揃う中目黒の魚の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:334",
+   "displayName": "タイ屋台 ラオラオ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/334",
-   "title": "タイ屋台 ラオラオ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "もんじゃ・お好み焼き",
-    "タイ料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のもんじゃ・お好み焼き「タイ屋台 ラオラオ」の紹介が見たい",
+    "タイ風もんじゃが癖になる、恵比寿のタイ屋台"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:335",
+   "displayName": "雅叙園東京 LXR ホテルズ＆リゾーツ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/335",
-   "title": "雅叙園東京 LXR ホテルズ＆リゾーツ（目黒）| つむログ",
-   "type": "restaurant",
-   "area": "目黒",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "目黒の定食・食堂「雅叙園東京 LXR ホテルズ＆リゾーツ」の紹介が見たい",
+    "雅叙園のランチビュッフェ、贅沢な昼下がり"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:336",
+   "displayName": "囲炉裏バル カルボ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/336",
-   "title": "囲炉裏バル カルボ（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "バー",
-    "居酒屋",
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学のバー「囲炉裏バル カルボ」の紹介が見たい",
+    "何を食べても飲んでも美味しい学芸大学バル"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:337",
+   "displayName": "酒羅場",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/337",
-   "title": "酒羅場（三軒茶屋）| つむログ",
-   "type": "restaurant",
-   "area": "三軒茶屋",
-   "genres": [
-    "焼鳥",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三軒茶屋の焼鳥「酒羅場」の紹介が見たい",
+    "見た目も綺麗で美味しい、三軒茶屋飲みの記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:338",
+   "displayName": "hadaka kitchen",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/338",
-   "title": "hadaka kitchen（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "バー",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺のバー「hadaka kitchen」の紹介が見たい",
+    "燻製と白ワイン、初見でも会話が弾む祐天寺バー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:339",
+   "displayName": "Drunkard　恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/339",
-   "title": "Drunkard　恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "バー",
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のバー「Drunkard　恵比寿店」の紹介が見たい",
+    "恵比寿で何を食べても美味しいバルに再訪"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:340",
+   "displayName": "酒場 シナトラ 恵比寿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/340",
-   "title": "酒場 シナトラ 恵比寿（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「酒場 シナトラ 恵比寿」の紹介が見たい",
+    "肉と魚と日本酒と、恵比寿の秋の味覚"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:342",
+   "displayName": "板前バル LIVE FISH MARKET 日比谷グルメゾン店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/342",
-   "title": "板前バル LIVE FISH MARKET 日比谷グルメゾン店（日比谷）| つむログ",
-   "type": "restaurant",
-   "area": "日比谷",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "寿司"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "日比谷の居酒屋「板前バル LIVE FISH MARKET 日比谷グルメゾン店」の紹介が見たい",
+    "日比谷の板前バルで松茸の土瓶蒸し、秋の味覚を堪能"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:343",
+   "displayName": "サダキ デリ（SADAKI deli）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/343",
-   "title": "サダキ デリ（SADAKI deli）（不動前）| つむログ",
-   "type": "restaurant",
-   "area": "不動前",
-   "genres": [
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "不動前のビストロ「サダキ デリ（SADAKI deli）」の紹介が見たい",
+    "自家製ソーセージとスペアリブのデリランチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:344",
+   "displayName": "ひょうたん寿司",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/344",
-   "title": "ひょうたん寿司（博多）| つむログ",
-   "type": "restaurant",
-   "area": "博多",
-   "genres": [
-    "寿司",
-    "海鮮",
-    "日本酒"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "博多の寿司「ひょうたん寿司」の紹介が見たい",
+    "貝の盛り合わせにゴマサバ、博多・天神で味わった寿司の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:345",
+   "displayName": "酒場 鳩乃湯 学芸大学店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/345",
-   "title": "酒場 鳩乃湯 学芸大学店（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の居酒屋「酒場 鳩乃湯 学芸大学店」の紹介が見たい",
+    "もろこし揚げに牛タタキ、学芸大学の酒場の味"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:346",
+   "displayName": "我舎我舎",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/346",
-   "title": "我舎我舎（千歳烏山）| つむログ",
-   "type": "restaurant",
-   "area": "千歳烏山",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "千歳烏山の居酒屋「我舎我舎」の紹介が見たい",
+    "千歳烏山の創作料理に舌鼓を打つ夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:347",
+   "displayName": "烏山みくりや",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/347",
-   "title": "烏山みくりや（千歳烏山）| つむログ",
-   "type": "restaurant",
-   "area": "千歳烏山",
-   "genres": [
-    "居酒屋",
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "千歳烏山の居酒屋「烏山みくりや」の紹介が見たい",
+    "過去一のオムレツに出会った千歳烏山の居酒屋"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:348",
+   "displayName": "NAKAMEGURO GALERIA（中目黒ガレリア）",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/348",
-   "title": "NAKAMEGURO GALERIA（中目黒ガレリア）（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "イタリアン",
-    "和食"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "中目黒の居酒屋「NAKAMEGURO GALERIA（中目黒ガレリア）」の紹介が見たい",
+    "おばんざいプレートが最高、中目黒イタリアンの思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:350",
+   "displayName": "ベリーギャレット",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/350",
-   "title": "ベリーギャレット（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "カフェ"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "祐天寺のカフェ「ベリーギャレット」の紹介が見たい",
+    "祐天寺で夢のあるわんぱくサンドに出会う"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:351",
+   "displayName": "クッキアイオ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/351",
-   "title": "クッキアイオ（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺のイタリアン「クッキアイオ」の紹介が見たい",
+    "カルボナーラとグラタンスープ、祐天寺ランチの記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:352",
+   "displayName": "CheeseTable 渋谷店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/352",
-   "title": "CheeseTable 渋谷店（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "渋谷のイタリアン「CheeseTable 渋谷店」の紹介が見たい",
+    "映え料理が多かった渋谷のチーズ専門店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:353",
+   "displayName": "博多ラーメン 琉",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/353",
-   "title": "博多ラーメン 琉（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "ラーメン",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "祐天寺のラーメン「博多ラーメン 琉」の紹介が見たい",
+    "トンテキ定食がめちゃうまい、祐天寺のランチ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:354",
+   "displayName": "呑ん処二〇九",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/354",
-   "title": "呑ん処二〇九（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "天ぷら"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「呑ん処二〇九」の紹介が見たい",
+    "うにと大葉の天ぷらが光る渋谷の酒場"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:355",
+   "displayName": "ひとひら",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/355",
-   "title": "ひとひら（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "和食",
-    "天ぷら",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "学芸大学の和食「ひとひら」の紹介が見たい",
+    "おばんざい盛り合わせと日本酒、学芸大学のほっとする和食"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:356",
+   "displayName": "Bistro Horitetsu",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/356",
-   "title": "Bistro Horitetsu（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "フレンチ",
-    "ビストロ",
-    "ワイン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のフレンチ「Bistro Horitetsu」の紹介が見たい",
+    "コンフィのランチが美味しかった渋谷のビストロ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:358",
+   "displayName": "クラフトビアマーケット 三越前店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/358",
-   "title": "クラフトビアマーケット 三越前店（三越前）| つむログ",
-   "type": "restaurant",
-   "area": "三越前",
-   "genres": [
-    "バー",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "三越前のバー「クラフトビアマーケット 三越前店」の紹介が見たい",
+    "本マグロと牡蠣をつまむ三越前のビアバー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:359",
+   "displayName": "中目黒 Bistro Bolero",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/359",
-   "title": "中目黒 Bistro Bolero（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "ビストロ",
-    "フレンチ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のビストロ「中目黒 Bistro Bolero」の紹介が見たい",
+    "ビブグルマン受賞シェフのビストロ、中目黒ランチの記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:360",
+   "displayName": "陳家私菜",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/360",
-   "title": "陳家私菜（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "中華"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "渋谷の中華「陳家私菜」の紹介が見たい",
+    "激辛四川料理を囲んだ新年会の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:361",
+   "displayName": "ろまん亭",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/361",
-   "title": "ろまん亭（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "カフェ",
-    "バー"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "新宿のカフェ「ろまん亭」の紹介が見たい",
+    "新宿御苑近くのカフェバーでオードブル時間"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:362",
+   "displayName": "ふくべ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/362",
-   "title": "ふくべ（宇都宮）| つむログ",
-   "type": "restaurant",
-   "area": "宇都宮",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "宇都宮の焼鳥「ふくべ」の紹介が見たい",
+    "イワシのなめろうと馬刺し、宇都宮の夜の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:363",
+   "displayName": "まん福亭",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/363",
-   "title": "まん福亭（神泉）| つむログ",
-   "type": "restaurant",
-   "area": "神泉",
-   "genres": [
-    "居酒屋",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "神泉の居酒屋「まん福亭」の紹介が見たい",
+    "魚づくしの刺盛りと煮付けに舌鼓"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:364",
+   "displayName": "シュマッツ 中目黒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/364",
-   "title": "シュマッツ 中目黒（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "バー",
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒のバー「シュマッツ 中目黒」の紹介が見たい",
+    "中目黒駅前のビアホールでジャーマンポテトとソーセージ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:365",
+   "displayName": "恵比寿 夜ノ森",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/365",
-   "title": "恵比寿 夜ノ森（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "海鮮",
-    "おでん",
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「恵比寿 夜ノ森」の紹介が見たい",
+    "おでんと田舎そば、安定の美味しさに通う店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:366",
+   "displayName": "LOVAT",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/366",
-   "title": "LOVAT（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "イタリアン",
-    "ビストロ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のイタリアン「LOVAT」の紹介が見たい",
+    "黒毛和牛タルタルにボロネーゼ、恵比寿ランチの記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:367",
+   "displayName": "清来軒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/367",
-   "title": "清来軒（新白河）| つむログ",
-   "type": "restaurant",
-   "area": "新白河",
-   "genres": [
-    "ラーメン",
-    "中華",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新白河のラーメン「清来軒」の紹介が見たい",
+    "エビチリと担々麺が融合した新白河の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:368",
+   "displayName": "茶ばな",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/368",
-   "title": "茶ばな（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "もんじゃ・お好み焼き"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒のもんじゃ・お好み焼き「茶ばな」の紹介が見たい",
+    "京風お好み焼きの夜、エンジニア会の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:369",
+   "displayName": "伊勢五本店 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/369",
-   "title": "伊勢五本店 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼鳥",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼鳥「伊勢五本店 中目黒店」の紹介が見たい",
+    "日本酒と焼鳥、中目黒と恵比寿を巡る夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:370",
+   "displayName": "めっちゃらんまん食堂 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/370",
-   "title": "めっちゃらんまん食堂 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "定食・食堂"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒の定食・食堂「めっちゃらんまん食堂 中目黒店」の紹介が見たい",
+    "から揚げ食べ放題に挑んだ、中目黒食堂の思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:371",
+   "displayName": "いろは寿司",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/371",
-   "title": "いろは寿司（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "寿司",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の寿司「いろは寿司」の紹介が見たい",
+    "うにといくらがのる海鮮丼を味わう中目黒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:374",
+   "displayName": "成隆行蟹王府",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/374",
-   "title": "成隆行蟹王府（上海）| つむログ",
-   "type": "restaurant",
-   "area": "上海",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "上海の中華「成隆行蟹王府」の紹介が見たい",
+    "上海で味わった上海蟹の最高の思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:375",
+   "displayName": "旅亭 山の井",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/375",
-   "title": "旅亭 山の井（玉造温泉）| つむログ",
-   "type": "restaurant",
-   "area": "玉造温泉",
-   "genres": [
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "玉造温泉の和食「旅亭 山の井」の紹介が見たい",
+    "岡山から島根へ、松葉蟹と温泉の旅の食卓"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:377",
+   "displayName": "DRAセブン",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/377",
-   "title": "DRAセブン（西新宿）| つむログ",
-   "type": "restaurant",
-   "area": "西新宿",
-   "genres": [
-    "イタリアン",
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西新宿のイタリアン「DRAセブン」の紹介が見たい",
+    "フォアグラとフィレで新年会、西新宿の贅沢な夜の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:380",
+   "displayName": "恵比寿 それがし",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/380",
-   "title": "恵比寿 それがし（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "居酒屋",
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿の居酒屋「恵比寿 それがし」の紹介が見たい",
+    "あなご白焼きと日本酒が進む恵比寿の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:381",
+   "displayName": "山下本気うどん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/381",
-   "title": "山下本気うどん（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "そば・うどん"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のそば・うどん「山下本気うどん」の紹介が見たい",
+    "秋鮭とイクラのおろしぶっかけ、季節を味わううどん"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:382",
+   "displayName": "Deli Fu Cious",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/382",
-   "title": "Deli Fu Cious（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "ハンバーガー",
-    "バー"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒のハンバーガー「Deli Fu Cious」の紹介が見たい",
+    "昆布〆フィッシュバーガーの美味しい記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:384",
+   "displayName": "つなぎ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/384",
-   "title": "つなぎ（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のラーメン「つなぎ」の紹介が見たい",
+    "秋刀魚ラーメンにすだち、恵比寿の秋限定の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:386",
+   "displayName": "居酒屋すいか",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/386",
-   "title": "居酒屋すいか（沖縄）| つむログ",
-   "type": "restaurant",
-   "area": "沖縄",
-   "genres": [
-    "居酒屋",
-    "天ぷら"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "沖縄の居酒屋「居酒屋すいか」の紹介が見たい",
+    "もずくに島らっきょう、那覇の居酒屋で泡盛を"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:387",
+   "displayName": "鰻う おか冨士",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/387",
-   "title": "鰻う おか冨士（名古屋）| つむログ",
-   "type": "restaurant",
-   "area": "名古屋",
-   "genres": [
-    "うなぎ",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "名古屋のうなぎ「鰻う おか冨士」の紹介が見たい",
+    "名古屋・伏見で味わう絶妙なひつまぶし"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:388",
+   "displayName": "大甚本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/388",
-   "title": "大甚本店（名古屋）| つむログ",
-   "type": "restaurant",
-   "area": "名古屋",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "名古屋の居酒屋「大甚本店」の紹介が見たい",
+    "名古屋・伏見の大衆居酒屋で味わう夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:391",
+   "displayName": "らーめん恵本将裕中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/391",
-   "title": "らーめん恵本将裕中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "中目黒のラーメン「らーめん恵本将裕中目黒店」の紹介が見たい",
+    "細麺がおすすめ、煮干しとタンタンメンの店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:392",
+   "displayName": "Zepp Tokyo",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/392",
-   "title": "Zepp Tokyo（その他）| つむログ",
-   "type": "restaurant",
-   "area": "その他",
-   "genres": [
-    "その他"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "その他のその他「Zepp Tokyo」の紹介が見たい",
+    "FLOWER FLOWERのライブ、閉館した会場の思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:393",
+   "displayName": "海南鶏飯食堂2 恵比寿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/393",
-   "title": "海南鶏飯食堂2 恵比寿店（恵比寿）| つむログ",
-   "type": "restaurant",
-   "area": "恵比寿",
-   "genres": [
-    "シンガポール料理"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "恵比寿のシンガポール料理「海南鶏飯食堂2 恵比寿店」の紹介が見たい",
+    "シンガポール料理を堪能できる恵比寿の一軒"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:395",
+   "displayName": "ビアバー うしとら 壱号店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/395",
-   "title": "ビアバー うしとら 壱号店（下北沢）| つむログ",
-   "type": "restaurant",
-   "area": "下北沢",
-   "genres": [
-    "バー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "下北沢のバー「ビアバー うしとら 壱号店」の紹介が見たい",
+    "ジューシーなカキフライとビール、下北沢の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:396",
+   "displayName": "石窯ナポリピッツァとパスタの店 マンママリー郷ヶ丘店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/396",
-   "title": "石窯ナポリピッツァとパスタの店 マンママリー郷ヶ丘店（郷ヶ丘）| つむログ",
-   "type": "restaurant",
-   "area": "郷ヶ丘",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "郷ヶ丘のイタリアン「石窯ナポリピッツァとパスタの店 マンママリー郷ヶ丘店」の紹介が見たい",
+    "いわきで石窯ピッツァとパスタを頬張る"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:397",
+   "displayName": "いちょう祭り",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/397",
-   "title": "いちょう祭り（神宮外苑）| つむログ",
-   "type": "restaurant",
-   "area": "神宮外苑",
-   "genres": [],
-   "status": "closed"
+   "representativeQueries": [
+    "神宮外苑の飲食店「いちょう祭り」の紹介が見たい",
+    "銀杏並木とグルメフェス、秋のいちょう祭りの記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:398",
+   "displayName": "川勢",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/398",
-   "title": "川勢（西荻窪）| つむログ",
-   "type": "restaurant",
-   "area": "西荻窪",
-   "genres": [
-    "うなぎ",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西荻窪のうなぎ「川勢」の紹介が見たい",
+    "荻窪のうな丼ランチ、西荻窪へ移って再開"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:400",
+   "displayName": "SAKE MARKET 新宿店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/400",
-   "title": "SAKE MARKET 新宿店（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "日本酒"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿の日本酒「SAKE MARKET 新宿店」の紹介が見たい",
+    "お酒の飲み比べが楽しい新宿三丁目の昼飲み"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:401",
+   "displayName": "麺屋音",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/401",
-   "title": "麺屋音（北千住）| つむログ",
-   "type": "restaurant",
-   "area": "北千住",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "北千住のラーメン「麺屋音」の紹介が見たい",
+    "北千住で煮干しそばの一杯にほっとする"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:402",
+   "displayName": "Taverna Uokin 西新宿",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/402",
-   "title": "Taverna Uokin 西新宿（西新宿）| つむログ",
-   "type": "restaurant",
-   "area": "西新宿",
-   "genres": [
-    "イタリアン",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "西新宿のイタリアン「Taverna Uokin 西新宿」の紹介が見たい",
+    "貝尽くしのペスカトーレに唸る西新宿イタリアン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:403",
+   "displayName": "もつ焼 でん 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/403",
-   "title": "もつ焼 でん 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「もつ焼 でん 中目黒店」の紹介が見たい",
+    "独り飲みが天国になる、中目黒のもつ焼きの名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:404",
+   "displayName": "焼きあご塩らー麺 たかはし",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/404",
-   "title": "焼きあご塩らー麺 たかはし（新宿）| つむログ",
-   "type": "restaurant",
-   "area": "新宿",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿のラーメン「焼きあご塩らー麺 たかはし」の紹介が見たい",
+    "あごだしの塩らー麺が味わえる新宿の一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:405",
+   "displayName": "有楽町ぶんか横丁",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/405",
-   "title": "有楽町ぶんか横丁（有楽町）| つむログ",
-   "type": "restaurant",
-   "area": "有楽町",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "unknown"
+   "representativeQueries": [
+    "有楽町の居酒屋「有楽町ぶんか横丁」の紹介が見たい",
+    "銀座コリドーで先輩後輩と囲んだご飯の記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:407",
+   "displayName": "大衆酒場 晩杯屋 祐天寺店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/407",
-   "title": "大衆酒場 晩杯屋 祐天寺店（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "居酒屋"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "祐天寺の居酒屋「大衆酒場 晩杯屋 祐天寺店」の紹介が見たい",
+    "栃尾の油揚げに初めて出会った一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:408",
+   "displayName": "潮品集潮州餐廳",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/408",
-   "title": "潮品集潮州餐廳（台北）| つむログ",
-   "type": "restaurant",
-   "area": "台北",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "台北の中華「潮品集潮州餐廳」の紹介が見たい",
+    "火鍋から魯肉飯まで、台湾三日間の食い倒れ記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:409",
+   "displayName": "石松餃子",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/409",
-   "title": "石松餃子（浜松）| つむログ",
-   "type": "restaurant",
-   "area": "浜松",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浜松の中華「石松餃子」の紹介が見たい",
+    "浜松で味わう本場の浜松ぎょうざ"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:410",
+   "displayName": "うなぎ料理 あつみ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/410",
-   "title": "うなぎ料理 あつみ（浜松）| つむログ",
-   "type": "restaurant",
-   "area": "浜松",
-   "genres": [
-    "うなぎ",
-    "和食"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "浜松のうなぎ「うなぎ料理 あつみ」の紹介が見たい",
+    "浜松でうな重、激ウマと唸った老舗うなぎの思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:411",
+   "displayName": "マンマ・マリィ 郡山コスモス通り店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/411",
-   "title": "マンマ・マリィ 郡山コスモス通り店（郡山）| つむログ",
-   "type": "restaurant",
-   "area": "郡山",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "郡山のイタリアン「マンマ・マリィ 郡山コスモス通り店」の紹介が見たい",
+    "家族でチーズパスタとピザ、郡山のイタリアン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:412",
+   "displayName": "鰓呼吸 中目黒店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/412",
-   "title": "鰓呼吸 中目黒店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の居酒屋「鰓呼吸 中目黒店」の紹介が見たい",
+    "中目黒でうにといくら、高プリン体の宴"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:413",
+   "displayName": "炭焼ステーキハウス 葡萄屋",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/413",
-   "title": "炭焼ステーキハウス 葡萄屋（吉祥寺）| つむログ",
-   "type": "restaurant",
-   "area": "吉祥寺",
-   "genres": [
-    "ステーキ"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "吉祥寺のステーキ「炭焼ステーキハウス 葡萄屋」の紹介が見たい",
+    "吉祥寺の老舗で焼き肉ランチを楽しんだ記憶"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:415",
+   "displayName": "回し寿司 活 活美登利 西武池袋店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/415",
-   "title": "回し寿司 活 活美登利 西武池袋店（池袋）| つむログ",
-   "type": "restaurant",
-   "area": "池袋",
-   "genres": [
-    "寿司"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "池袋の寿司「回し寿司 活 活美登利 西武池袋店」の紹介が見たい",
+    "あわびや赤貝、ボタンエビを味わった回し寿司"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:416",
+   "displayName": "麺や すする まる弐",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/416",
-   "title": "麺や すする まる弐（学芸大学）| つむログ",
-   "type": "restaurant",
-   "area": "学芸大学",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "学芸大学のラーメン「麺や すする まる弐」の紹介が見たい",
+    "学芸大で激辛の肉辛つけ麺に挑んだ記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:417",
+   "displayName": "開楽 本店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/417",
-   "title": "開楽 本店（池袋）| つむログ",
-   "type": "restaurant",
-   "area": "池袋",
-   "genres": [
-    "中華"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "池袋の中華「開楽 本店」の紹介が見たい",
+    "でかい餃子がうまい、池袋の中華の名店"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:418",
+   "displayName": "俺の割烹 やきとり 銀座9丁目",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/418",
-   "title": "俺の割烹 やきとり 銀座9丁目（銀座）| つむログ",
-   "type": "restaurant",
-   "area": "銀座",
-   "genres": [
-    "焼鳥"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "銀座の焼鳥「俺の割烹 やきとり 銀座9丁目」の紹介が見たい",
+    "ジャズと焼き鳥を楽しむ銀座の夜"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:420",
+   "displayName": "人類みな麺類",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/420",
-   "title": "人類みな麺類（大阪）| つむログ",
-   "type": "restaurant",
-   "area": "大阪",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "大阪のラーメン「人類みな麺類」の紹介が見たい",
+    "西中島南方で味わうmacroラーメンの一杯"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:422",
+   "displayName": "醤丸",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/422",
-   "title": "醤丸（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "祐天寺のラーメン「醤丸」の紹介が見たい",
+    "がっつりこってり麺でお腹パンパン、祐天寺の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:423",
+   "displayName": "中華おぐにちゃん",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/423",
-   "title": "中華おぐにちゃん（祐天寺）| つむログ",
-   "type": "restaurant",
-   "area": "祐天寺",
-   "genres": [
-    "中華",
-    "定食・食堂"
-   ],
-   "status": "closed"
+   "representativeQueries": [
+    "祐天寺の中華「中華おぐにちゃん」の紹介が見たい",
+    "祐天寺で麻婆豆腐定食にびっくりした思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:424",
+   "displayName": "答志島温泉 海心の宿 寿々波",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/424",
-   "title": "答志島温泉 海心の宿 寿々波（答志島）| つむログ",
-   "type": "restaurant",
-   "area": "答志島",
-   "genres": [
-    "和食",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "答志島の和食「答志島温泉 海心の宿 寿々波」の紹介が見たい",
+    "答志島の宿であわびに驚いた旅の食卓"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:425",
+   "displayName": "コメダ珈琲店 栄四丁目店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/425",
-   "title": "コメダ珈琲店 栄四丁目店（名古屋）| つむログ",
-   "type": "restaurant",
-   "area": "名古屋",
-   "genres": [
-    "カフェ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "名古屋のカフェ「コメダ珈琲店 栄四丁目店」の紹介が見たい",
+    "名古屋名物を食べ尽くした、栄での満腹の思い出"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:426",
+   "displayName": "あつた蓬莱軒",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/426",
-   "title": "あつた蓬莱軒（名古屋）| つむログ",
-   "type": "restaurant",
-   "area": "名古屋",
-   "genres": [
-    "うなぎ"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "名古屋のうなぎ「あつた蓬莱軒」の紹介が見たい",
+    "名古屋で味わう、めっちゃうまいひつまぶし"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:428",
+   "displayName": "中目黒ひつじ 目黒川店",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/428",
-   "title": "中目黒ひつじ 目黒川店（中目黒）| つむログ",
-   "type": "restaurant",
-   "area": "中目黒",
-   "genres": [
-    "焼肉"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "中目黒の焼肉「中目黒ひつじ 目黒川店」の紹介が見たい",
+    "目黒川の桜を眺める、中目黒の春の記録"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:429",
+   "displayName": "とら食堂",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/429",
-   "title": "とら食堂（福島）| つむログ",
-   "type": "restaurant",
-   "area": "福島",
-   "genres": [
-    "ラーメン",
-    "定食・食堂"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "福島のラーメン「とら食堂」の紹介が見たい",
+    "白河らーめんのチャーシュー麺を求めて"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:430",
+   "displayName": "ヴィレッジヴァンガード ダイナー吉祥寺",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/430",
-   "title": "ヴィレッジヴァンガード ダイナー吉祥寺（吉祥寺）| つむログ",
-   "type": "restaurant",
-   "area": "吉祥寺",
-   "genres": [
-    "バー",
-    "ハンバーガー"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "吉祥寺のバー「ヴィレッジヴァンガード ダイナー吉祥寺」の紹介が見たい",
+    "吉祥寺で味わう、ダイナーのハンバーガー"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:431",
+   "displayName": "つけ麺 五ノ神製作所",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/431",
-   "title": "つけ麺 五ノ神製作所（新宿三丁目）| つむログ",
-   "type": "restaurant",
-   "area": "新宿三丁目",
-   "genres": [
-    "ラーメン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "新宿三丁目のラーメン「つけ麺 五ノ神製作所」の紹介が見たい",
+    "つけめんを求めて訪れた五ノ神製作所"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:432",
+   "displayName": "渋DRA",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/432",
-   "title": "渋DRA（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "イタリアン"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷のイタリアン「渋DRA」の紹介が見たい",
+    "渋谷の地下でピザとサングリアを楽しむイタリアン"
+   ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:433",
+   "displayName": "酒呑気まるこ",
+   "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/433",
-   "title": "酒呑気まるこ（渋谷）| つむログ",
-   "type": "restaurant",
-   "area": "渋谷",
-   "genres": [
-    "居酒屋",
-    "海鮮"
-   ],
-   "status": "open"
+   "representativeQueries": [
+    "渋谷の居酒屋「酒呑気まるこ」の紹介が見たい",
+    "高知料理と刺身を楽しむ、鶯谷町へ移転した酒場"
+   ]
   }
  ]
 }

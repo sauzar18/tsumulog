@@ -87,6 +87,11 @@ unknown 64店は、店名が料理名・地名のみで特定できない店や�
 GitHubコネクタではバイナリをpushできないため、画像はZIPで別途納品します。
 解凍して `public/images/shops/` に配置してからデプロイしてください。
 
+カード・写真帯・ギャラリーでは原寸800×600ではなく、
+`public/images/shops/thumb-320/` と `thumb-560/` の縮小版を `srcset` で使います。
+新規店の写真を追加したら `python3 scripts/thumbnails.py`（要 Pillow）で
+サムネイルを生成し、原寸とあわせて配置してください。
+
 ## SEO / LLM対策
 
 `pnpm generate`（と `pnpm deploy`）の前段で `scripts/seo.mjs` が
@@ -95,7 +100,8 @@ GitHubコネクタではバイナリをpushできないため、画像はZIPで�
 - `sitemap.xml`（トップ＋全店の詳細ページ）
 - `robots.txt`（主要AIクローラーを明示的に許可）
 - `llms.txt` / `llms-full.txt`（サイト概要と全店要約）
-- `.well-known/ard.json`
+- `.well-known/ard.json`（`entries` にトップ・サイトマップ・llms等のリソース一覧）
+- `data/shops-summary.json`（トップ一覧用の軽量データ。`shops.json` から生成）
 
 各ページには canonical / OGP / Twitter Card、JSON-LD
 （トップ: WebSite・ItemList、詳細: Restaurant・BreadcrumbList）が入ります。

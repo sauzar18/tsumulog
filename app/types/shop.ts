@@ -44,3 +44,13 @@ export type Shop = {
   /** 英語版つむけんの一言 */
   commentEn?: string | null
 }
+
+/** トップ一覧用に絞った店舗データ（scripts/seo.mjs が shops.json から生成） */
+export type ShopSummary = Pick<Shop,
+  | 'id' | 'name' | 'areas' | 'genres' | 'address' | 'tags'
+  | 'lastVisit' | 'visitCount' | 'status' | 'photo' | 'catch' | 'catchEn'
+> & {
+  /** カード表示用の紹介コラム冒頭（日英） */
+  excerpt: string
+  excerptEn: string
+}

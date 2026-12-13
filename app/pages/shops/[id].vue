@@ -3,6 +3,7 @@ import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
 import { SITE_URL, SITE_NAME, SITE_OG_IMAGE, SITE_NAME_EN } from '~/utils/site'
 import { areaLabel, genreLabel, shopCatch, shopColumn, shopComment, hoursLabel, accessLabel } from '~/utils/i18n'
+import { shopPhotoSrcset, shopPhotoThumb } from '~/utils/images'
 
 const { locale, t } = useLocale()
 
@@ -234,9 +235,14 @@ useHead(() => ({
           <img
             v-if="shop.photo"
             :src="shop.photo"
+            :srcset="shopPhotoSrcset(shop.photo)"
+            sizes="(min-width: 768px) 720px, calc(100vw - 2rem)"
             :alt="t.photoAlt(shop.name)"
-            width="960"
-            height="720"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            width="800"
+            height="600"
             class="aspect-[4/3] w-full rounded-xl object-cover shadow-[0_24px_50px_-24px_rgba(38,32,26,0.55)] ring-1 ring-line"
             :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
           >
@@ -276,11 +282,14 @@ useHead(() => ({
                 class="group block"
               >
                 <img
-                  :src="photo.src"
+                  :src="shopPhotoThumb(photo.src, 560)"
+                  :srcset="shopPhotoSrcset(photo.src)"
+                  sizes="(min-width: 640px) 232px, calc(50vw - 1.5rem)"
                   :alt="photo.date ? `${t.photoAlt(shop.name)} (${formatDate(photo.date)})` : t.photoAlt(shop.name)"
                   width="800"
                   height="600"
                   loading="lazy"
+                  decoding="async"
                   class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line transition-transform duration-500 group-hover:scale-[1.02]"
                   :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
                 >
@@ -288,11 +297,14 @@ useHead(() => ({
               </a>
               <img
                 v-else
-                :src="photo.src"
+                :src="shopPhotoThumb(photo.src, 560)"
+                :srcset="shopPhotoSrcset(photo.src)"
+                sizes="(min-width: 640px) 232px, calc(50vw - 1.5rem)"
                 :alt="photo.date ? `${t.photoAlt(shop.name)} (${formatDate(photo.date)})` : t.photoAlt(shop.name)"
                 width="800"
                 height="600"
                 loading="lazy"
+                decoding="async"
                 class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line"
               >
             </li>
