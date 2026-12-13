@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
-import { SITE_URL, SITE_NAME, SITE_OG_IMAGE } from '~/utils/site'
+import { SITE_URL, SITE_NAME, SITE_OG_IMAGE, SITE_NAME_EN } from '~/utils/site'
+import { areaLabel, genreLabel, shopCatch, shopColumn, shopComment, hoursLabel, accessLabel } from '~/utils/i18n'
+
+const { locale, t } = useLocale()
 
 const route = useRoute()
 const shops = shopsData as Shop[]
@@ -9,14 +12,22 @@ const shop = computed(() => shops.find(s => s.id === Number(route.params.id)))
 
 const statusLabel = computed(() => {
   if (!shop.value) return ''
-  if (shop.value.status === 'open') return '営業確認済み'
-  if (shop.value.status === 'closed') return '閉店'
-  return '営業未確認'
+  if (shop.value.status === 'open') return t.value.openConfirmed
+  if (shop.value.status === 'closed') return t.value.closed
+  return t.value.unknown
 })
+
+const catchText = computed(() => shop.value ? shopCatch(shop.value, locale.value) : null)
+const columnText = computed(() => shop.value ? shopColumn(shop.value, locale.value) : [])
+const commentText = computed(() => shop.value ? shopComment(shop.value, locale.value) : null)
 
 const kicker = computed(() => {
   if (!shop.value) return ''
-  return [...shop.value.areas.slice(0, 2), ...shop.value.genres.slice(0, 3)].join('　/　')
+  const parts = [
+    ...shop.value.areas.slice(0, 2).map(a => areaLabel(a, locale.value)),
+    ...shop.value.genres.slice(0, 3).map(g => genreLabel(g, locale.value)),
+  ]
+  return parts.join(locale.value === 'en' ? ' / ' : '　/　')
 })
 
 const mapsUrl = computed(() => {
@@ -43,7 +54,7 @@ const rettyUrl = 'https://px.a8.net/svt/ejp?a8mat=4BIOXJ+GFSW36+4EI4+BX3J6'
 function formatDate(date: string | null) {
   if (!date) return ''
   const [y, m, d] = date.split('-')
-  return `${y}年${Number(m)}月${Number(d)}日`
+  return t.value.formatDate(y!, Number(m), Number(d))
 }
 
 /** 同じエリア・ジャンルの店（閉店を除く） */
@@ -68,36 +79,45 @@ const infoRows = computed(() => {
   if (!shop.value) return []
   const s = shop.value
   const rows: { label: string, value: string }[] = []
-  if (s.areas.length) rows.push({ label: 'エリア', value: s.areas.join('・') })
-  if (s.genres.length) rows.push({ label: 'ジャンル', value: s.genres.join('・') })
-  if (s.address) rows.push({ label: '住所', value: s.address })
-  if (s.access) rows.push({ label: 'アクセス', value: s.access })
-  if (s.hours) rows.push({ label: '営業時間', value: s.hours })
-  if (s.phone) rows.push({ label: '電話', value: s.phone })
+  const sep = locale.value === 'en' ? ', ' : '・'
+  if (s.areas.length) rows.push({ label: t.value.infoArea, value: s.areas.map(a => areaLabel(a, locale.value)).join(sep) })
+  if (s.genres.length) rows.push({ label: t.value.infoGenre, value: s.genres.map(g => genreLabel(g, locale.value)).join(sep) })
+  if (s.address) rows.push({ label: t.value.infoAddress, value: s.address })
+  if (s.access) rows.push({ label: t.value.infoAccess, value: accessLabel(s.access, locale.value) })
+  if (s.hours) rows.push({ label: t.value.infoHours, value: hoursLabel(s.hours, locale.value) })
+  if (s.phone) rows.push({ label: t.value.infoPhone, value: s.phone })
   rows.push({
-    label: '営業状況',
+    label: t.value.infoStatus,
     value: s.status === 'open'
-      ? `営業確認済み${s.statusCheckedAt ? `（${formatDate(s.statusCheckedAt)}確認）` : ''}`
+      ? t.value.statusOpenChecked(s.statusCheckedAt ? formatDate(s.statusCheckedAt) : null)
       : s.status === 'closed'
-        ? '閉店が判明しています'
-        : '未確認（来店前にご確認ください）',
+        ? t.value.statusClosedNote
+        : t.value.statusUnknownNote,
   })
   if (s.visitCount > 0) {
     rows.push({
-      label: '訪問記録',
-      value: `全${s.visitCount}回${s.lastVisit ? `・最終訪問 ${formatDate(s.lastVisit)}` : ''}`,
+      label: t.value.infoVisits,
+      value: t.value.visitsRecord(s.visitCount, s.lastVisit ? formatDate(s.lastVisit) : null),
     })
   }
   return rows
 })
 
 const pageUrl = computed(() => shop.value ? `${SITE_URL}/shops/${shop.value.id}` : `${SITE_URL}/`)
-const pageTitle = computed(() => shop.value
-  ? `${shop.value.name}（${[...shop.value.areas.slice(0, 1), ...shop.value.genres.slice(0, 1)].join('・')}）| ${SITE_NAME}`
-  : SITE_NAME)
+const pageTitle = computed(() => {
+  if (!shop.value) return locale.value === 'en' ? SITE_NAME_EN : SITE_NAME
+  const suffix = t.value.pageTitleSuffix(
+    shop.value.areas[0] ? areaLabel(shop.value.areas[0], locale.value) : '',
+    shop.value.genres[0] ? genreLabel(shop.value.genres[0], locale.value) : '',
+  )
+  const site = locale.value === 'en' ? SITE_NAME_EN : SITE_NAME
+  return locale.value === 'en'
+    ? `${shop.value.name} (${suffix}) | ${site}`
+    : `${shop.value.name}（${suffix}）| ${site}`
+})
 const pageDescription = computed(() => shop.value
-  ? `${shop.value.catch ?? ''} ${shop.value.column[0]?.slice(0, 110) ?? ''}`.trim()
-  : 'つむログの店舗紹介')
+  ? `${catchText.value ?? ''} ${columnText.value[0]?.slice(0, locale.value === 'en' ? 160 : 110) ?? ''}`.trim()
+  : (locale.value === 'en' ? 'A place on Tsumulog' : 'つむログの店舗紹介'))
 
 /** OGP画像：店のメイン写真（4:3）を優先し、写真がない店は共通OGP画像にフォールバック */
 const ogImage = computed(() => shop.value?.photo ? `${SITE_URL}${shop.value.photo}` : SITE_OG_IMAGE)
@@ -105,17 +125,24 @@ const ogImageSize = computed(() => shop.value?.photo ? { width: '800', height: '
 
 useHead(() => ({
   title: pageTitle.value,
-  link: [{ rel: 'canonical', href: pageUrl.value }],
+  htmlAttrs: { lang: locale.value },
+  link: [
+    { rel: 'canonical', href: pageUrl.value },
+    { rel: 'alternate', hreflang: 'ja', href: pageUrl.value },
+    { rel: 'alternate', hreflang: 'en', href: `${pageUrl.value}?lang=en` },
+    { rel: 'alternate', hreflang: 'x-default', href: pageUrl.value },
+  ],
   meta: [
     { name: 'description', content: pageDescription.value },
     { property: 'og:title', content: pageTitle.value },
     { property: 'og:description', content: pageDescription.value },
     { property: 'og:type', content: 'article' },
+    { property: 'og:locale', content: locale.value === 'en' ? 'en_US' : 'ja_JP' },
     { property: 'og:url', content: pageUrl.value },
     { property: 'og:image', content: ogImage.value },
     { property: 'og:image:width', content: ogImageSize.value.width },
     { property: 'og:image:height', content: ogImageSize.value.height },
-    { property: 'og:image:alt', content: shop.value?.photo ? `${shop.value.name}の料理写真` : 'つむログ — うまい店を、歩いて集めた記録。' },
+    { property: 'og:image:alt', content: shop.value?.photo ? t.value.photoAlt(shop.value.name) : (locale.value === 'en' ? 'Tsumulog — Great places, gathered on foot.' : 'つむログ — うまい店を、歩いて集めた記録。') },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: pageTitle.value },
     { name: 'twitter:description', content: pageDescription.value },
@@ -168,11 +195,11 @@ useHead(() => ({
     <main v-if="shop" class="mx-auto w-full max-w-3xl px-4 sm:px-6">
       <nav class="flex items-center gap-2 py-5 text-[13px] text-ink-faint">
         <NuxtLink to="/" class="font-medium transition-colors hover:text-shu">
-          つむログ
+          {{ t.siteName }}
         </NuxtLink>
         <span aria-hidden="true">/</span>
         <NuxtLink v-if="shop.areas[0]" :to="`/?area=${encodeURIComponent(shop.areas[0])}`" class="font-medium transition-colors hover:text-shu">
-          {{ shop.areas[0] }}
+          {{ areaLabel(shop.areas[0], locale) }}
         </NuxtLink>
         <span v-if="shop.areas[0]" aria-hidden="true">/</span>
         <span class="truncate text-ink-soft">{{ shop.name }}</span>
@@ -186,8 +213,8 @@ useHead(() => ({
           <h1 class="mt-3 font-serif text-3xl font-black leading-[1.35] tracking-wide sm:text-4xl sm:leading-[1.3]">
             {{ shop.name }}
           </h1>
-          <p v-if="shop.catch" class="mt-3 font-serif text-lg font-semibold leading-relaxed text-shu">
-            {{ shop.catch }}
+          <p v-if="catchText" class="mt-3 font-serif text-lg font-semibold leading-relaxed text-shu">
+            {{ catchText }}
           </p>
           <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-ink-faint">
             <span
@@ -198,8 +225,8 @@ useHead(() => ({
                 'bg-shu/10 text-shu-deep': shop.status === 'closed',
               }"
             >{{ statusLabel }}</span>
-            <span v-if="shop.lastVisit">最終訪問 {{ formatDate(shop.lastVisit) }}</span>
-            <span v-if="shop.visitCount > 1">全{{ shop.visitCount }}回訪問</span>
+            <span v-if="shop.lastVisit">{{ t.lastVisit }} {{ formatDate(shop.lastVisit) }}</span>
+            <span v-if="shop.visitCount > 1">{{ t.visitsCount(shop.visitCount) }}</span>
           </div>
         </header>
 
@@ -207,36 +234,36 @@ useHead(() => ({
           <img
             v-if="shop.photo"
             :src="shop.photo"
-            :alt="`${shop.name}の料理写真`"
+            :alt="t.photoAlt(shop.name)"
             width="960"
             height="720"
             class="aspect-[4/3] w-full rounded-xl object-cover shadow-[0_24px_50px_-24px_rgba(38,32,26,0.55)] ring-1 ring-line"
             :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
           >
           <figcaption class="mt-2.5 text-right text-xs text-ink-faint">
-            写真：Instagram「@tsumu_log」投稿より
+            {{ t.photoCaption }}
           </figcaption>
         </figure>
 
         <section class="article-body mt-8 text-[1.02rem] text-ink">
-          <p v-for="(para, i) in shop.column" :key="i">
+          <p v-for="(para, i) in columnText" :key="i">
             {{ para }}
           </p>
         </section>
 
-        <aside v-if="shop.comment" class="relative mt-10 rounded-xl bg-paper-deep/70 px-6 py-6 ring-1 ring-line sm:px-8">
+        <aside v-if="commentText" class="relative mt-10 rounded-xl bg-paper-deep/70 px-6 py-6 ring-1 ring-line sm:px-8">
           <span class="absolute -top-3 left-6 bg-paper px-2 text-[11px] font-bold tracking-[0.28em] text-kin">
-            つむけんの一言
+            {{ t.commentTitle }}
           </span>
           <p class="font-serif text-[1.05rem] font-semibold leading-[1.95]">
-            「{{ shop.comment }}」
+            {{ locale === 'en' ? `“${commentText}”` : `「${commentText}」` }}
           </p>
         </aside>
 
 
         <section v-if="shop.photos.length" class="mt-10">
           <h2 class="flex items-center gap-3 font-serif text-lg font-bold tracking-wide">
-            他の投稿写真
+            {{ t.otherPhotos }}
             <span class="h-px flex-1 bg-line" aria-hidden="true" />
           </h2>
           <ul class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -250,19 +277,19 @@ useHead(() => ({
               >
                 <img
                   :src="photo.src"
-                  :alt="photo.date ? `${shop.name}の投稿写真（${formatDate(photo.date)}）` : `${shop.name}の写真`"
+                  :alt="photo.date ? `${t.photoAlt(shop.name)} (${formatDate(photo.date)})` : t.photoAlt(shop.name)"
                   width="800"
                   height="600"
                   loading="lazy"
                   class="aspect-[4/3] w-full rounded-lg object-cover ring-1 ring-line transition-transform duration-500 group-hover:scale-[1.02]"
                   :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
                 >
-                <span v-if="photo.date" class="mt-1.5 block text-xs text-ink-faint">{{ formatDate(photo.date) }} の投稿</span>
+                <span v-if="photo.date" class="mt-1.5 block text-xs text-ink-faint">{{ t.postOf(formatDate(photo.date)) }}</span>
               </a>
               <img
                 v-else
                 :src="photo.src"
-                :alt="photo.date ? `${shop.name}の投稿写真（${formatDate(photo.date)}）` : `${shop.name}の写真`"
+                :alt="photo.date ? `${t.photoAlt(shop.name)} (${formatDate(photo.date)})` : t.photoAlt(shop.name)"
                 width="800"
                 height="600"
                 loading="lazy"
@@ -274,7 +301,7 @@ useHead(() => ({
 
         <section class="mt-12">
           <h2 class="flex items-center gap-3 font-serif text-lg font-bold tracking-wide">
-            店舗情報
+            {{ t.shopInfo }}
             <span class="h-px flex-1 bg-line" aria-hidden="true" />
           </h2>
           <dl class="mt-4 divide-y divide-line border-y border-line">
@@ -288,7 +315,7 @@ useHead(() => ({
             </div>
           </dl>
           <p class="mt-3 text-xs leading-relaxed text-ink-faint">
-            営業時間・定休日は変わることがあります。来店前に店舗へご確認ください。
+            {{ t.hoursNote }}
           </p>
 
           <div class="mt-6 flex flex-wrap gap-2.5 text-sm">
@@ -297,31 +324,31 @@ useHead(() => ({
               target="_blank"
               rel="noopener noreferrer"
               class="rounded-full bg-ink px-5 py-2.5 font-bold tracking-wider text-paper transition-colors hover:bg-shu"
-            >地図で開く</a>
+            >{{ t.openMap }}</a>
             <a
               :href="searchUrl"
               target="_blank"
               rel="noopener noreferrer"
               class="rounded-full border border-ink/40 px-5 py-2.5 font-bold tracking-wider transition-colors hover:border-shu hover:text-shu"
-            >営業時間を調べる</a>
+            >{{ t.checkHours }}</a>
             <a
               v-if="shop.sourceUrl"
               :href="shop.sourceUrl"
               target="_blank"
               rel="noopener noreferrer"
               class="rounded-full border border-line bg-card px-5 py-2.5 font-medium text-ink-soft transition-colors hover:border-kin hover:text-ink"
-            >店舗ページを見る</a>
+            >{{ t.shopPage }}</a>
           </div>
 
           <div v-if="shop.status !== 'closed'" class="relative mt-8 rounded-xl bg-paper-deep/70 px-5 py-5 ring-1 ring-line sm:px-6">
             <span class="absolute -top-3 left-5 bg-paper px-2 text-[11px] font-bold tracking-[0.28em] text-kin">
-              予約する
+              {{ t.reserve }}
             </span>
             <span class="absolute -top-3 right-5 rounded-sm bg-shu px-1.5 py-0.5 text-[10px] font-black tracking-[0.2em] text-white">
               PR
             </span>
             <p class="text-sm leading-relaxed text-ink-soft">
-              予約サイトでこの店を探せます。掲載がない場合もあります。
+              {{ t.reserveNote }}
             </p>
             <div class="mt-4 flex flex-wrap gap-2.5 text-sm">
               <a
@@ -329,13 +356,13 @@ useHead(() => ({
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 class="rounded-full bg-shu px-5 py-2.5 font-bold tracking-wider text-white transition-colors hover:bg-shu-deep"
-              >一休.comで予約を探す</a>
+              >{{ t.reserveIkyu }}</a>
               <a
                 :href="rettyUrl"
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 class="rounded-full border border-kin bg-card px-5 py-2.5 font-bold tracking-wider text-ink transition-colors hover:border-shu hover:text-shu"
-              >Rettyでお店を探す</a>
+              >{{ t.reserveRetty }}</a>
             </div>
             <img src="https://www15.a8.net/0.gif?a8mat=4BIOXJ+GGEBOY+1OK+TR8TE" alt="" width="1" height="1" class="absolute h-px w-px opacity-0" aria-hidden="true">
             <img src="https://www15.a8.net/0.gif?a8mat=4BIOXJ+GFSW36+4EI4+BX3J6" alt="" width="1" height="1" class="absolute h-px w-px opacity-0" aria-hidden="true">
@@ -344,7 +371,7 @@ useHead(() => ({
 
         <section v-if="shop.visits.length" class="mt-12">
           <h2 class="flex items-center gap-3 font-serif text-lg font-bold tracking-wide">
-            Instagram投稿
+            {{ t.instagramPosts }}
             <span class="h-px flex-1 bg-line" aria-hidden="true" />
           </h2>
           <ul class="mt-4 divide-y divide-line border-y border-line">
@@ -356,8 +383,8 @@ useHead(() => ({
                 rel="noopener noreferrer"
                 class="group flex items-center justify-between py-3.5 text-sm"
               >
-                <span class="font-medium">{{ formatDate(visit.date) }} の投稿</span>
-                <span class="font-bold text-kin transition-colors group-hover:text-shu">見る →</span>
+                <span class="font-medium">{{ t.postOf(formatDate(visit.date)) }}</span>
+                <span class="font-bold text-kin transition-colors group-hover:text-shu">{{ t.viewPost }}</span>
               </a>
               <span v-else class="block py-3.5 text-sm text-ink-faint">{{ formatDate(visit.date) }}</span>
             </li>
@@ -375,7 +402,7 @@ useHead(() => ({
 
       <section v-if="related.length" class="mt-16">
         <h2 class="flex items-center gap-3 font-serif text-xl font-bold tracking-wide">
-          近くの店・似た店
+          {{ t.related }}
           <span class="h-px flex-1 bg-line" aria-hidden="true" />
         </h2>
         <div class="mt-5 grid gap-5 sm:grid-cols-3">
@@ -388,15 +415,15 @@ useHead(() => ({
           to="/"
           class="inline-block rounded-full border border-ink/40 px-8 py-3 font-bold tracking-wider transition-colors hover:border-shu hover:bg-shu hover:text-white"
         >
-          ← お店一覧に戻る
+          {{ t.backToList }}
         </NuxtLink>
       </div>
     </main>
 
     <p v-else class="mx-auto mt-24 max-w-3xl px-4 text-center leading-loose text-ink-soft">
-      お店が見つかりませんでした。<br>
+      {{ t.notFound }}<br>
       <NuxtLink to="/" class="font-bold text-shu underline underline-offset-4">
-        お店一覧に戻る
+        {{ t.backToList }}
       </NuxtLink>
     </p>
 
