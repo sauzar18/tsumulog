@@ -35,7 +35,7 @@ const { t } = useLocale()
           </p>
         </div>
       </div>
-      <div class="mt-10 space-y-1 border-t border-paper/15 pt-6 text-xs leading-relaxed text-paper/50">
+      <div class="mt-10 space-y-1 border-t border-paper/15 pt-6 text-xs leading-relaxed text-paper/65">
         <p>{{ t.footerNote1 }}</p>
         <p>{{ t.footerNote2 }}</p>
       </div>

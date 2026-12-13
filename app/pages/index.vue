@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import shopsData from '~~/data/shops.json'
-import type { Shop } from '~/types/shop'
+import shopsData from '~~/data/shops-summary.json'
+import type { ShopSummary } from '~/types/shop'
+import { shopPhotoSrcset, shopPhotoThumb } from '~/utils/images'
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE, SITE_NAME_EN, SITE_TITLE_EN, SITE_DESCRIPTION_EN } from '~/utils/site'
 import { areaLabel, genreLabel } from '~/utils/i18n'
 
 const { locale, t } = useLocale()
 
-const shops = shopsData as Shop[]
+const shops = shopsData as ShopSummary[]
 
 const route = useRoute()
 const keyword = ref(typeof route.query.q === 'string' ? route.query.q : '')
@@ -359,13 +360,17 @@ useHead(() => ({
       <!-- 写真帯 -->
       <div class="grid grid-cols-4 lg:grid-cols-8" aria-hidden="true">
         <img
-          v-for="shop in heroShops"
+          v-for="(shop, i) in heroShops"
           :key="shop.id"
-          :src="shop.photo ?? ''"
+          :src="shopPhotoThumb(shop.photo ?? '', 320)"
+          :srcset="shopPhotoSrcset(shop.photo ?? '')"
+          sizes="(min-width: 1024px) 144px, 25vw"
           alt=""
-          loading="lazy"
-          width="960"
-          height="720"
+          :loading="i < 4 ? 'eager' : 'lazy'"
+          :fetchpriority="i < 4 ? 'low' : undefined"
+          decoding="async"
+          width="320"
+          height="240"
           class="aspect-[4/3] w-full object-cover"
         >
       </div>
@@ -377,7 +382,7 @@ useHead(() => ({
         <!-- スマホ用：検索エリアの開閉バー（PC幅では非表示で常時展開） -->
         <button
           type="button"
-          class="flex w-full items-center gap-2.5 text-left lg:hidden"
+          class="flex min-h-11 w-full items-center gap-2.5 text-left lg:hidden"
           :aria-expanded="searchOpen"
           aria-controls="search-panel"
           @click="searchOpen = !searchOpen"
@@ -403,25 +408,26 @@ useHead(() => ({
             <input
               v-model="keyword"
               type="search"
+              :aria-label="t.searchLabel"
               :placeholder="t.searchPlaceholder"
               class="w-full rounded-full border border-line bg-card py-3 pl-11 pr-4 text-base shadow-inner outline-none transition-colors placeholder:text-ink-faint focus:border-kin"
             >
           </label>
           <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:flex lg:w-auto lg:shrink">
-            <select v-model="selectedArea" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
+            <select v-model="selectedArea" :aria-label="t.areaFilterLabel" class="select-pill min-h-11 w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">{{ t.allAreas }}</option>
               <option v-for="[area, n] in areas" :key="area" :value="area">{{ areaLabel(area, locale) }} ({{ n }})</option>
             </select>
-            <select v-model="selectedGenre" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
+            <select v-model="selectedGenre" :aria-label="t.genreFilterLabel" class="select-pill min-h-11 w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="">{{ t.allGenres }}</option>
               <option v-for="[genre, n] in genres" :key="genre" :value="genre">{{ genreLabel(genre, locale) }} ({{ n }})</option>
             </select>
-            <select v-model="statusFilter" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
+            <select v-model="statusFilter" :aria-label="t.statusFilterLabel" class="select-pill min-h-11 w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="not-closed">{{ t.statusNotClosed }}</option>
               <option value="open">{{ t.statusOpenOnly }}</option>
               <option value="all">{{ t.statusIncludeClosed }}</option>
             </select>
-            <select v-model="sortBy" class="select-pill w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
+            <select v-model="sortBy" :aria-label="t.sortLabel" class="select-pill min-h-11 w-full min-w-0 cursor-pointer rounded-full border border-line bg-card py-2.5 pl-4 text-sm outline-none transition-colors focus:border-kin">
               <option value="lastVisit">{{ t.sortRecent }}</option>
               <option value="visitCount">{{ t.sortVisits }}</option>
               <option value="name">{{ t.sortName }}</option>
@@ -433,7 +439,7 @@ useHead(() => ({
           <button
             v-for="[area, n] in topAreas"
             :key="area"
-            class="shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition-colors"
+            class="min-h-11 shrink-0 rounded-full border px-3.5 py-2 text-[13px] font-medium transition-colors"
             :class="selectedArea === area
               ? 'border-shu bg-shu text-white'
               : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"
@@ -445,7 +451,7 @@ useHead(() => ({
           <button
             v-for="[genre, n] in topGenres"
             :key="genre"
-            class="shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition-colors"
+            class="min-h-11 shrink-0 rounded-full border px-3.5 py-2 text-[13px] font-medium transition-colors"
             :class="selectedGenre === genre
               ? 'border-ink bg-ink text-paper'
               : 'border-line bg-card text-ink-soft hover:border-kin hover:text-ink'"

@@ -1,10 +1,11 @@
 <script setup lang="ts">
-import type { Shop } from '~/types/shop'
+import type { Shop, ShopSummary } from '~/types/shop'
 import { areaLabel, genreLabel, shopCatch, shopColumn } from '~/utils/i18n'
+import { shopPhotoSrcset, shopPhotoThumb } from '~/utils/images'
 
 const { locale, t } = useLocale()
 
-const props = defineProps<{ shop: Shop }>()
+const props = defineProps<{ shop: ShopSummary | Shop }>()
 
 const kicker = computed(() => {
   const parts = [
@@ -15,7 +16,9 @@ const kicker = computed(() => {
 })
 
 const catchText = computed(() => shopCatch(props.shop, locale.value))
-const excerpt = computed(() => shopColumn(props.shop, locale.value)[0] ?? '')
+const excerpt = computed(() => 'excerpt' in props.shop
+  ? (locale.value === 'en' ? props.shop.excerptEn : props.shop.excerpt)
+  : (shopColumn(props.shop, locale.value)[0] ?? ''))
 
 const visitLabel = computed(() => {
   if (!props.shop.lastVisit) return t.value.legacyShop
@@ -27,14 +30,17 @@ const visitLabel = computed(() => {
 
 <template>
   <article class="shop-card group flex flex-col overflow-hidden rounded-xl bg-card shadow-[0_1px_2px_rgba(38,32,26,0.06),0_10px_30px_-18px_rgba(38,32,26,0.35)] ring-1 ring-line transition-shadow hover:shadow-[0_2px_4px_rgba(38,32,26,0.08),0_18px_40px_-18px_rgba(38,32,26,0.45)]">
-    <NuxtLink :to="`/shops/${shop.id}`" class="relative block overflow-hidden">
+    <NuxtLink :to="`/shops/${shop.id}`" class="relative block overflow-hidden" :aria-label="`${shop.name} — ${t.readArticle}`">
       <img
         v-if="shop.photo"
-        :src="shop.photo"
+        :src="shopPhotoThumb(shop.photo, 560)"
+        :srcset="shopPhotoSrcset(shop.photo)"
+        sizes="(min-width: 1024px) 365px, (min-width: 640px) 50vw, calc(100vw - 2rem)"
         :alt="t.photoAlt(shop.name)"
         loading="lazy"
-        width="960"
-        height="720"
+        decoding="async"
+        width="560"
+        height="420"
         class="aspect-[4/3] w-full object-cover"
         :class="{ 'grayscale-[55%]': shop.status === 'closed' }"
       >
@@ -54,7 +60,7 @@ const visitLabel = computed(() => {
         {{ kicker }}
       </p>
       <h2 class="mt-1.5 font-serif text-[1.35rem] font-bold leading-snug">
-        <NuxtLink :to="`/shops/${shop.id}`" class="transition-colors hover:text-shu">
+        <NuxtLink :to="`/shops/${shop.id}`" :aria-label="`${shop.name} — ${t.readArticle}`" class="transition-colors hover:text-shu">
           {{ shop.name }}
         </NuxtLink>
       </h2>
@@ -69,7 +75,8 @@ const visitLabel = computed(() => {
         <span class="text-xs tracking-wider text-ink-faint">{{ visitLabel }}</span>
         <NuxtLink
           :to="`/shops/${shop.id}`"
-          class="shrink-0 text-sm font-bold text-ink underline decoration-kin decoration-2 underline-offset-4 transition-colors hover:text-shu hover:decoration-shu"
+          :aria-label="`${shop.name} — ${t.readArticle}`"
+          class="inline-flex min-h-11 shrink-0 items-center text-sm font-bold text-ink underline decoration-kin decoration-2 underline-offset-4 transition-colors hover:text-shu hover:decoration-shu"
         >
           {{ t.readArticle }}
         </NuxtLink>

@@ -1,5 +1,9 @@
 import type { Shop } from '~/types/shop'
 
+type CatchFields = Pick<Shop, 'catch' | 'catchEn'>
+type ColumnFields = Pick<Shop, 'column' | 'columnEn'>
+type CommentFields = Pick<Shop, 'comment' | 'commentEn'>
+
 export type Locale = 'ja' | 'en'
 
 /** エリア名の英語ラベル（地名のローマ字表記） */
@@ -208,15 +212,15 @@ export function genreLabel(genre: string, locale: Locale): string {
   return locale === 'en' ? (GENRE_EN[genre] ?? genre) : genre
 }
 
-export function shopCatch(shop: Shop, locale: Locale): string | null {
+export function shopCatch(shop: CatchFields, locale: Locale): string | null {
   return locale === 'en' ? (shop.catchEn ?? shop.catch) : shop.catch
 }
 
-export function shopColumn(shop: Shop, locale: Locale): string[] {
+export function shopColumn(shop: ColumnFields, locale: Locale): string[] {
   return locale === 'en' && shop.columnEn?.length ? shop.columnEn : shop.column
 }
 
-export function shopComment(shop: Shop, locale: Locale): string | null {
+export function shopComment(shop: CommentFields, locale: Locale): string | null {
   return locale === 'en' ? (shop.commentEn ?? shop.comment) : shop.comment
 }
 
@@ -279,6 +283,11 @@ export const UI = {
     shopUnit: '店',
     searchToggle: '検索・絞り込み',
     searchPlaceholder: '店名・エリア・料理名で検索（例：恵比寿 焼鳥）',
+    searchLabel: '店名・エリア・料理名で検索',
+    areaFilterLabel: 'エリアで絞り込む',
+    genreFilterLabel: 'ジャンルで絞り込む',
+    statusFilterLabel: '営業状況で絞り込む',
+    sortLabel: '並び順',
     searchSummaryDefault: 'エリア・ジャンル・店名で探す',
     open: '開く',
     close: '閉じる',
@@ -358,6 +367,11 @@ export const UI = {
     shopUnit: '',
     searchToggle: 'Search & filters',
     searchPlaceholder: 'Search by name, area or food (e.g. Ebisu yakitori)',
+    searchLabel: 'Search by name, area or food',
+    areaFilterLabel: 'Filter by area',
+    genreFilterLabel: 'Filter by genre',
+    statusFilterLabel: 'Filter by open status',
+    sortLabel: 'Sort order',
     searchSummaryDefault: 'Search by area, genre or name',
     open: 'Open',
     close: 'Close',

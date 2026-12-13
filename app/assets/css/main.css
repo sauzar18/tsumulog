@@ -8,10 +8,10 @@
   --color-paper-deep: #f3ead9;
   --color-ink: #26201a;
   --color-ink-soft: #5c5348;
-  --color-ink-faint: #8a7f70;
+  --color-ink-faint: #766857;
   --color-shu: #b23a2a;
   --color-shu-deep: #93301f;
-  --color-kin: #a97c2f;
+  --color-kin: #8a6420;
   --color-line: #e3d7c3;
   --color-card: #fffdf8;
 }
@@ -84,4 +84,22 @@ body {
 }
 .no-scrollbar {
   scrollbar-width: none;
+}
+
+/* キーボード操作時のフォーカス位置を明確にする */
+:focus-visible {
+  outline: 3px solid var(--color-shu);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .shop-card img {
+    transition: none;
+  }
+  .shop-card:hover img {
+    transform: none;
+  }
 }
