@@ -417,7 +417,7 @@ useHead(() => ({
           {{ t.related }}
           <span class="h-px flex-1 bg-line" aria-hidden="true" />
         </h2>
-        <div class="mt-5 grid gap-5 sm:grid-cols-3">
+        <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-3">
           <ShopCard v-for="rel in related" :key="rel.id" :shop="rel" />
         </div>
       </section>

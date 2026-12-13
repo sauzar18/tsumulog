@@ -29,7 +29,7 @@ const visitLabel = computed(() => {
 </script>
 
 <template>
-  <article class="shop-card group flex flex-col overflow-hidden rounded-xl bg-card shadow-[0_1px_2px_rgba(38,32,26,0.06),0_10px_30px_-18px_rgba(38,32,26,0.35)] ring-1 ring-line transition-shadow hover:shadow-[0_2px_4px_rgba(38,32,26,0.08),0_18px_40px_-18px_rgba(38,32,26,0.45)]">
+  <article class="shop-card group flex min-w-0 flex-col overflow-hidden rounded-xl bg-card shadow-[0_1px_2px_rgba(38,32,26,0.06),0_10px_30px_-18px_rgba(38,32,26,0.35)] ring-1 ring-line transition-shadow hover:shadow-[0_2px_4px_rgba(38,32,26,0.08),0_18px_40px_-18px_rgba(38,32,26,0.45)]">
     <NuxtLink :to="`/shops/${shop.id}`" class="relative block overflow-hidden" :aria-label="`${shop.name} — ${t.readArticle}`">
       <img
         v-if="shop.photo"
@@ -56,18 +56,18 @@ const visitLabel = computed(() => {
     </NuxtLink>
 
     <div class="flex flex-1 flex-col p-5">
-      <p v-if="kicker" class="text-[11px] font-bold tracking-[0.22em] text-kin">
+      <p v-if="kicker" class="text-[11px] font-bold tracking-[0.22em] text-kin [overflow-wrap:anywhere]">
         {{ kicker }}
       </p>
-      <h2 class="mt-1.5 font-serif text-[1.35rem] font-bold leading-snug">
+      <h2 class="mt-1.5 font-serif text-[1.35rem] font-bold leading-snug [overflow-wrap:anywhere]">
         <NuxtLink :to="`/shops/${shop.id}`" :aria-label="`${shop.name} — ${t.readArticle}`" class="transition-colors hover:text-shu">
           {{ shop.name }}
         </NuxtLink>
       </h2>
-      <p v-if="catchText" class="mt-1 font-serif text-sm font-semibold leading-relaxed text-shu">
+      <p v-if="catchText" class="mt-1 font-serif text-sm font-semibold leading-relaxed text-shu [overflow-wrap:anywhere]">
         {{ catchText }}
       </p>
-      <p v-if="excerpt" class="mt-2.5 line-clamp-3 text-sm leading-[1.85] text-ink-soft">
+      <p v-if="excerpt" class="mt-2.5 line-clamp-3 text-sm leading-[1.85] text-ink-soft [overflow-wrap:anywhere]">
         {{ excerpt }}
       </p>
 
