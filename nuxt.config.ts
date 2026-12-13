@@ -1,6 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
 import shops from './data/shops.json'
-import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from './app/utils/site'
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE } from './app/utils/site'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -26,8 +26,14 @@ export default defineNuxtConfig({
         { property: 'og:site_name', content: SITE_NAME },
         { property: 'og:locale', content: 'ja_JP' },
         { property: 'og:url', content: `${SITE_URL}/` },
-        { property: 'og:image', content: `${SITE_URL}/logo.svg` },
+        { property: 'og:image', content: SITE_OG_IMAGE },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        { property: 'og:image:alt', content: 'つむログ — うまい店を、歩いて集めた記録。' },
         { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:title', content: SITE_TITLE },
+        { name: 'twitter:description', content: SITE_DESCRIPTION },
+        { name: 'twitter:image', content: SITE_OG_IMAGE },
       ],
       // Googleタグマネージャー（GTM-NF94KWQH）。GA4はGTM側のタグで計測する前提で、
       // 旧GA4直接読み込み（G-EG6QJQCGF2）は二重計測防止のため廃止。

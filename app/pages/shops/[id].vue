@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import shopsData from '~~/data/shops.json'
 import type { Shop } from '~/types/shop'
-import { SITE_URL, SITE_NAME } from '~/utils/site'
+import { SITE_URL, SITE_NAME, SITE_OG_IMAGE } from '~/utils/site'
 
 const route = useRoute()
 const shops = shopsData as Shop[]
@@ -99,6 +99,10 @@ const pageDescription = computed(() => shop.value
   ? `${shop.value.catch ?? ''} ${shop.value.column[0]?.slice(0, 110) ?? ''}`.trim()
   : 'つむログの店舗紹介')
 
+/** OGP画像：店のメイン写真（4:3）を優先し、写真がない店は共通OGP画像にフォールバック */
+const ogImage = computed(() => shop.value?.photo ? `${SITE_URL}${shop.value.photo}` : SITE_OG_IMAGE)
+const ogImageSize = computed(() => shop.value?.photo ? { width: '800', height: '600' } : { width: '1200', height: '630' })
+
 useHead(() => ({
   title: pageTitle.value,
   link: [{ rel: 'canonical', href: pageUrl.value }],
@@ -108,14 +112,14 @@ useHead(() => ({
     { property: 'og:description', content: pageDescription.value },
     { property: 'og:type', content: 'article' },
     { property: 'og:url', content: pageUrl.value },
-    ...(shop.value?.photo
-      ? [
-          { property: 'og:image', content: `${SITE_URL}${shop.value.photo}` },
-          { property: 'og:image:width', content: '800' },
-          { property: 'og:image:height', content: '600' },
-          { property: 'og:image:alt', content: `${shop.value.name}の料理写真` },
-        ]
-      : []),
+    { property: 'og:image', content: ogImage.value },
+    { property: 'og:image:width', content: ogImageSize.value.width },
+    { property: 'og:image:height', content: ogImageSize.value.height },
+    { property: 'og:image:alt', content: shop.value?.photo ? `${shop.value.name}の料理写真` : 'つむログ — うまい店を、歩いて集めた記録。' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: pageTitle.value },
+    { name: 'twitter:description', content: pageDescription.value },
+    { name: 'twitter:image', content: ogImage.value },
     ...(shop.value?.lastVisit ? [{ property: 'article:modified_time', content: shop.value.lastVisit }] : []),
   ],
   script: shop.value
