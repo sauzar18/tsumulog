@@ -17834,7 +17834,7 @@
   {
     "id": 353,
     "name": "博多ラーメン 琉",
-    "catch": "トンテキ定食がめちゃうまい、祐天寺のランチ",
+    "catch": "焦がしニンニク脂が香る、祐天寺の大宰府系豚骨",
     "areas": [
       "祐天寺"
     ],
@@ -17842,19 +17842,27 @@
       "ラーメン",
       "居酒屋"
     ],
-    "address": null,
-    "phone": null,
-    "hours": null,
-    "access": null,
+    "address": "東京都目黒区祐天寺2-4-3 バルト祐天寺 1F",
+    "phone": "03-6303-4723",
+    "hours": "10:00〜14:00／18:00〜20:30（木・日曜定休）",
+    "access": "祐天寺駅から徒歩3分",
     "tags": [
       "トンテキ玉ねぎポンズ",
       "博多ダイナー琉",
       "カンパチ",
       "胡麻",
       "定食",
-      "博多料理"
+      "博多料理",
+      "焦がしニンニク脂",
+      "豚骨ラーメン",
+      "大宰府系",
+      "現金不可"
     ],
     "visits": [
+      {
+        "date": "2026-12-12",
+        "url": "https://www.instagram.com/p/Dg4CEdjj6KU/"
+      },
       {
         "date": "2020-03-18",
         "url": "https://www.instagram.com/p/B95tprgpq82/"
@@ -17865,33 +17873,38 @@
       }
     ],
     "nameSource": "location",
-    "lastVisit": "2020-03-18",
-    "visitCount": 2,
+    "lastVisit": "2026-12-12",
+    "visitCount": 3,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "旧「博多ダイナー琉」が2022年11月にリニューアル。食べログに2026/07訪問口コミあり（祐天寺）（id357と同一店のため統合）",
+    "statusCheckedAt": "2026-12-12",
+    "statusNote": "旧「博多ダイナー琉」が2022年11月にリニューアル。2026-12-12に再訪し営業を確認（祐天寺）",
     "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13281220/",
     "photo": "/images/shops/353.webp",
     "column": [
       "祐天寺にあるお店で、ランチの美味しさが強く印象に残った一軒です。訪れた当時は博多ダイナー琉という名前で、2020年3月の二度の訪問では、トンテキ玉ねぎポンズのトンテキ定食と、博多胡麻カンパチ刺し定食を味わった記録が残っています。",
       "その後、2022年11月にリニューアルし、現在は博多ラーメン琉として営業しています。現在は太宰府ラーメンを看板とするラーメン店で、店の形は変わっても祐天寺の街で長く食事を提供してきた場所です。",
-      "祐天寺で食事の候補を探すなら、まず名前が挙がる一軒です。リニューアル後の姿も、改めて訪れて確かめたいところです。"
+      "2026年12月にリニューアル後の姿を確かめに再訪しました。黒いスープに焦がしニンニク脂が香り、ネギたっぷり、厚めのチャーシューで満足感のある一杯。祐天寺駅から徒歩3分、予約不可・現金不可なので、支払い方法だけ先に確認して向かうのがおすすめです。"
     ],
-    "comment": "ここのランチはめちゃうまい！",
+    "comment": "2026年再訪。焦がしニンニク脂が美味しかった！ここのランチもめちゃうまい。",
     "photos": [
       {
         "src": "/images/shops/353-2.webp",
         "date": "2020-03-02",
         "url": "https://www.instagram.com/p/B9Qjoe9pSLS/"
+      },
+      {
+        "src": "/images/shops/353-3.webp",
+        "date": "2026-12-12",
+        "url": "https://www.instagram.com/p/Dg4CEdjj6KU/"
       }
     ],
-    "catchEn": "The tonteki set meal is incredibly tasty: lunch in Yutenji",
+    "catchEn": "Fragrant burnt garlic oil: Dazaifu-style tonkotsu in Yutenji",
     "columnEn": [
       "This is a restaurant in Yutenji that left a strong impression for the deliciousness of its lunch. At the time of the visit it was named Hakata Diner Ryu, and in two visits in March 2020, records remain of tasting a tonteki set meal with tonteki onion ponzu and a Hakata sesame kanpachi sashimi set meal.",
       "It later renewed in November 2022 and currently operates as Hakata Ramen Ryu. It is now a ramen restaurant with Dazaifu ramen as its signature, and even as the form of the restaurant has changed, it is a place that has long provided meals in the town of Yutenji.",
-      "If looking for dining candidates in Yutenji, this is a place whose name comes up first. Its appearance after renewal is also something to visit again and confirm."
+      "In December 2026, I revisited to see how it looks after the renewal. The black soup is fragrant with burnt garlic oil, topped with plenty of green onions and thick chashu for a satisfying bowl. It is a three-minute walk from Yutenji Station; reservations are not accepted and cash is not accepted, so it is best to check payment methods before heading over."
     ],
-    "commentEn": "The lunch here is incredibly tasty!"
+    "commentEn": "Revisited in 2026. The burnt garlic oil was delicious! The lunch here is incredibly tasty too."
   },
   {
     "id": 354,
