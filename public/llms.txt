@@ -80,7 +80,7 @@
 
 ## ジャンル別（件数順）
 
-- [居酒屋（171店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
+- [居酒屋（170店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
 - [海鮮（78店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
 - [バー（40店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%90%E3%83%BC)
 - [日本酒（40店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
