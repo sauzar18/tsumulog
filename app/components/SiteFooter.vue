@@ -19,6 +19,11 @@ const { t } = useLocale()
             </NuxtLink>
           </p>
           <p>
+            <NuxtLink to="/ie-nomi" class="underline-offset-4 hover:text-paper hover:underline">
+              {{ t.ieNomi }}
+            </NuxtLink>
+          </p>
+          <p>
             <a href="https://www.instagram.com/tsumu_log/" target="_blank" rel="noopener noreferrer" class="underline-offset-4 hover:text-paper hover:underline">
               Instagram @tsumu_log
             </a>

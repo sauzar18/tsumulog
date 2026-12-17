@@ -1,0 +1,37 @@
+/** 家飲み・お取り寄せ／エリア別まとめ記事（data/articles.json） */
+export type ArticleSection = {
+  heading: string
+  paragraphs: string[]
+  list?: string[]
+}
+
+/**
+ * アフィリエイトリンクの設置枠。
+ * url が null の間は「提携準備中」として表示し、リンクにはしない。
+ * 提携後に ASP の発行リンクを url に入れると、そのままボタンになる。
+ */
+export type AffiliateSlot = {
+  label: string
+  program: string
+  asp: string
+  note: string
+  url: string | null
+}
+
+export type Article = {
+  slug: string
+  category: string
+  title: string
+  description: string
+  publishedAt: string
+  updatedAt: string
+  /** 酒類を扱う記事か（20歳未満への注意表示を出す） */
+  alcohol: boolean
+  /** アフィリエイトリンクを含む記事か（冒頭にPR表記を出す） */
+  pr: boolean
+  sections: ArticleSection[]
+  affiliateSlots: AffiliateSlot[]
+  sources: { label: string, url: string }[]
+  /** エリア別まとめ：shops.json から自動で店リストを生成する条件 */
+  shopQuery: { area: string, limit: number } | null
+}

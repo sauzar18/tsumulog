@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SITE_URL = 'https://tsumulog-6b4ea.web.app' // app/utils/site.ts と同じ値
 const shops = JSON.parse(readFileSync(join(root, 'data/shops.json'), 'utf8'))
+const articles = JSON.parse(readFileSync(join(root, 'data/articles.json'), 'utf8'))
 const today = new Date().toISOString().slice(0, 10)
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
@@ -48,6 +49,13 @@ writeFileSync(join(root, 'data/shops-summary.json'), JSON.stringify(summary) + '
 // --- sitemap.xml ---
 const urls = [
   { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'weekly' },
+  { loc: `${SITE_URL}/ie-nomi`, priority: '0.9', changefreq: 'weekly' },
+  ...articles.map(a => ({
+    loc: `${SITE_URL}/ie-nomi/${a.slug}`,
+    priority: '0.8',
+    changefreq: 'monthly',
+    lastmod: a.updatedAt ?? today,
+  })),
   ...shops.map(s => ({
     loc: `${SITE_URL}/shops/${s.id}`,
     priority: s.status === 'closed' ? '0.3' : '0.8',
@@ -86,6 +94,8 @@ writeFileSync(join(root, 'public/llms.txt'), `# つむログ
 ## 主要ページ
 
 - [トップ（お店検索）](${SITE_URL}/): エリア・ジャンル・キーワードで店を探せる
+- [家飲み・お取り寄せ](${SITE_URL}/ie-nomi): 日本酒定期便・宅飲みおつまみ・エリア別はしご酒まとめの選び方ガイド（PR表記あり）
+${articles.map(a => `- [${a.title}](${SITE_URL}/ie-nomi/${a.slug}): ${a.description}`).join('\n')}
 - [全店一覧（LLM向け要約）](${SITE_URL}/llms-full.txt): 全${shops.length}店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
@@ -156,6 +166,13 @@ writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
       url: `${SITE_URL}/sitemap.xml`,
       representativeQueries: ['つむログの全ページURL一覧がほしい'],
     },
+    ...articles.map(a => ({
+      identifier: `urn:air:tsumulog-6b4ea.web.app:article:${a.slug}`,
+      displayName: a.title,
+      type: 'text/html',
+      url: `${SITE_URL}/ie-nomi/${a.slug}`,
+      representativeQueries: [a.title, a.description],
+    })),
     ...shops.map(s => ({
       identifier: `urn:air:tsumulog-6b4ea.web.app:shop:${s.id}`,
       displayName: s.name,
