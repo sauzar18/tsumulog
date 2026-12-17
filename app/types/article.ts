@@ -3,6 +3,8 @@ export type ArticleSection = {
   heading: string
   paragraphs: string[]
   list?: string[]
+  /** サイト内記事への導線リンク */
+  link?: { label: string, url: string }
 }
 
 /**

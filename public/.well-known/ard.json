@@ -61,6 +61,16 @@
    ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:article:furusato-nozei-tokushu",
+   "displayName": "ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/ie-nomi/furusato-nozei-tokushu",
+   "representativeQueries": [
+    "ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品",
+    "つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテの実体験コメントと、家飲み向けの日本酒返礼品をまとめました。"
+   ]
+  },
+  {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:434",
    "displayName": "元祖スタミナ満点らーめん すず鬼",
    "type": "text/html",

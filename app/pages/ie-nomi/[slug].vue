@@ -81,6 +81,11 @@ useHead(() => ({
               <span class="font-bold text-shu">・</span><span>{{ item }}</span>
             </li>
           </ul>
+          <p v-if="sec.link" class="mt-5">
+            <NuxtLink :to="sec.link.url" class="inline-flex min-h-11 items-center rounded-full border border-shu px-5 py-2.5 text-sm font-bold text-shu transition-colors hover:bg-shu hover:text-white">
+              {{ sec.link.label }}
+            </NuxtLink>
+          </p>
         </section>
       </div>
 
