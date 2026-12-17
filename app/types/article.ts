@@ -16,6 +16,8 @@ export type AffiliateSlot = {
   asp: string
   note: string
   url: string | null
+  /** ASP のインプレッション計測ピクセル（1x1画像）。url 設定時に表示する */
+  pixelUrl?: string | null
 }
 
 export type Article = {
