@@ -63,8 +63,20 @@ useHead({
           v-for="a in articles"
           :key="a.slug"
           :to="`/ie-nomi/${a.slug}`"
-          class="group flex flex-col rounded-3xl border border-line bg-card p-6 shadow-sm transition-shadow hover:shadow-md"
+          class="group flex flex-col overflow-hidden rounded-3xl border border-line bg-card shadow-sm transition-shadow hover:shadow-md"
         >
+          <img
+            v-if="a.image"
+            :src="a.image.src"
+            :alt="a.image.alt"
+            width="1200"
+            height="675"
+            loading="lazy"
+            decoding="async"
+            class="aspect-video w-full object-cover"
+            @error="($event.target as HTMLImageElement).style.display = 'none'"
+          >
+          <div class="flex flex-1 flex-col p-6">
           <p class="flex items-center gap-2 text-xs font-bold tracking-wider text-kin">
             {{ a.category }}
             <span v-if="a.pr" class="rounded-sm bg-shu px-1.5 py-0.5 text-[11px] font-black tracking-wider text-white">PR</span>
@@ -72,6 +84,7 @@ useHead({
           <h2 class="mt-3 font-serif text-lg font-bold leading-relaxed group-hover:text-shu-deep">{{ a.title }}</h2>
           <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-ink-soft">{{ a.description }}</p>
           <p class="mt-auto pt-5 text-xs text-ink-faint">{{ a.publishedAt.replaceAll('-', '/') }} 公開</p>
+          </div>
         </NuxtLink>
       </div>
     </main>

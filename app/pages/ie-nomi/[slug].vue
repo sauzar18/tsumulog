@@ -33,11 +33,12 @@ useHead(() => ({
     { property: 'og:description', content: article.value?.description ?? '' },
     { property: 'og:type', content: 'article' },
     { property: 'og:url', content: pageUrl.value },
-    { property: 'og:image', content: SITE_OG_IMAGE },
+    { property: 'og:image', content: article.value?.image ? `${SITE_URL}${article.value.image.src}` : SITE_OG_IMAGE },
+    { property: 'og:image:alt', content: article.value?.image?.alt ?? '' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: pageTitle.value },
     { name: 'twitter:description', content: article.value?.description ?? '' },
-    { name: 'twitter:image', content: SITE_OG_IMAGE },
+    { name: 'twitter:image', content: article.value?.image ? `${SITE_URL}${article.value.image.src}` : SITE_OG_IMAGE },
   ],
   script: article.value ? [{
     type: 'application/ld+json',
@@ -50,6 +51,7 @@ useHead(() => ({
       dateModified: article.value.updatedAt,
       author: { '@type': 'Person', name: 'つむけん' },
       publisher: { '@type': 'Organization', name: SITE_NAME },
+      ...(article.value.image ? { image: `${SITE_URL}${article.value.image.src}` } : {}),
       mainEntityOfPage: pageUrl.value,
     }).replace(/</g, '\\u003c'),
   }] : [],
@@ -71,6 +73,20 @@ useHead(() => ({
         <span v-if="article.updatedAt !== article.publishedAt">／ {{ article.updatedAt.replaceAll('-', '/') }} 更新</span>
       </p>
       <ArticleDisclosure class="mt-5" :pr="article.pr" :alcohol="article.alcohol" />
+
+      <figure v-if="article.image" class="mt-8">
+        <img
+          :src="article.image.src"
+          :alt="article.image.alt"
+          width="1200"
+          height="675"
+          fetchpriority="high"
+          decoding="async"
+          class="aspect-video w-full rounded-3xl border border-line object-cover"
+          @error="($event.target as HTMLImageElement).closest('figure')?.remove()"
+        >
+        <figcaption class="mt-2 text-xs text-ink-faint">イメージイラスト</figcaption>
+      </figure>
 
       <div class="article-body mt-10 space-y-12">
         <section v-for="sec in article.sections" :key="sec.heading">

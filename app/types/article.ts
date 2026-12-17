@@ -33,6 +33,8 @@ export type Article = {
   alcohol: boolean
   /** アフィリエイトリンクを含む記事か（冒頭にPR表記を出す） */
   pr: boolean
+  /** 記事イメージ画像（public/images/articles/ 配下）。未配置でも表示が壊れないよう任意 */
+  image?: { src: string, alt: string } | null
   sections: ArticleSection[]
   affiliateSlots: AffiliateSlot[]
   sources: { label: string, url: string }[]
