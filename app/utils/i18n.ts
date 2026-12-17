@@ -272,6 +272,7 @@ export function accessLabel(access: string, locale: Locale): string {
 export const UI = {
   ja: {
     findShops: 'お店を探す',
+    ieNomi: '家飲み・お取り寄せ',
     heroKicker: 'GOURMET RECORD',
     heroTitle1: 'うまい店を、',
     heroTitle2: '歩いて集めた記録。',
@@ -356,6 +357,7 @@ export const UI = {
   },
   en: {
     findShops: 'Find a place',
+    ieNomi: 'Home drinking (JA)',
     heroKicker: 'GOURMET RECORD',
     heroTitle1: 'Great places,',
     heroTitle2: 'gathered on foot.',

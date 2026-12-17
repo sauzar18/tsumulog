@@ -9,6 +9,11 @@
 ## 主要ページ
 
 - [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
+- [家飲み・お取り寄せ](https://tsumulog-6b4ea.web.app/ie-nomi): 日本酒定期便・宅飲みおつまみ・エリア別はしご酒まとめの選び方ガイド（PR表記あり）
+- [日本酒の定期便・サブスクの選び方｜saketakuとSAKEPOSTを比べる](https://tsumulog-6b4ea.web.app/ie-nomi/sake-subscription-guide): 日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、向いている人を整理しました。
+- [家飲みお取り寄せ入門｜おつまみ宅配とミールキットの使い分け](https://tsumulog-6b4ea.web.app/ie-nomi/ie-nomi-otoriyose-intro): 家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方を整理しました。
+- [祐天寺ではしご酒｜実際に訪れた店から選ぶ飲み歩きコース](https://tsumulog-6b4ea.web.app/ie-nomi/yutenji-hashigozake): つむログで実際に訪れた祐天寺の飲食店の中から、閉店が判明した店を除いて、はしご酒に向く店を自動でピックアップしました。各店の紹介コラムと写真は詳細ページで確認できます。
+- [ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品](https://tsumulog-6b4ea.web.app/ie-nomi/furusato-nozei-tokushu): つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテの実体験コメントと、家飲み向けの日本酒返礼品をまとめました。
 - [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全408店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
