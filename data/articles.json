@@ -992,11 +992,28 @@
       },
       {
         "heading": "2軒目：串焼きサンニイ、お通しはしじみ汁かテキーラ",
-        "image": {
-          "alt": "串焼きサンニイの串焼き",
-          "caption": "串焼きサンニイの串焼き",
-          "src": "/images/articles/shinbashi-hashigozake-02.webp"
-        },
+        "image": [
+          {
+            "alt": "串焼きサンニイの串とハイボール",
+            "caption": "串とハイボール、ねぎとろも一緒",
+            "src": "/images/articles/shinbashi-hashigozake-02.webp"
+          },
+          {
+            "alt": "串焼きサンニイの青いボトル",
+            "caption": "青いボトルが目を引く",
+            "src": "/images/articles/shinbashi-hashigozake-02b.webp"
+          },
+          {
+            "alt": "串焼きサンニイの串3種",
+            "caption": "串3種、焼き上がりがきれい",
+            "src": "/images/articles/shinbashi-hashigozake-02c.webp"
+          },
+          {
+            "alt": "串焼きサンニイのしらすたっぷりの一品",
+            "caption": "しらすたっぷりの一品",
+            "src": "/images/articles/shinbashi-hashigozake-02d.webp"
+          }
+        ],
         "paragraphs": [
           "2軒目は串焼き。お通しの選択肢がすごいんですよ。",
           "しじみ汁かテキーラか、選べるんです。",
@@ -1024,11 +1041,28 @@
       },
       {
         "heading": "4軒目：炉端武蔵、櫂で届く炉端焼き",
-        "image": {
-          "alt": "炉端武蔵の炉端焼き",
-          "caption": "炉端武蔵の炉端焼き",
-          "src": "/images/articles/shinbashi-hashigozake-04.webp"
-        },
+        "image": [
+          {
+            "alt": "炉端武蔵のつくね串",
+            "caption": "つくね串、タレが照ってる",
+            "src": "/images/articles/shinbashi-hashigozake-04.webp"
+          },
+          {
+            "alt": "炉端武蔵の刺身盛り合わせ",
+            "caption": "刺身盛り合わせ",
+            "src": "/images/articles/shinbashi-hashigozake-04b.webp"
+          },
+          {
+            "alt": "炉端武蔵の小海老の唐揚げ",
+            "caption": "小海老の唐揚げ、レモンを絞って",
+            "src": "/images/articles/shinbashi-hashigozake-04c.webp"
+          },
+          {
+            "alt": "炉端武蔵の焼き魚一尾",
+            "caption": "焼き魚一尾、大根おろしと",
+            "src": "/images/articles/shinbashi-hashigozake-04d.webp"
+          }
+        ],
         "paragraphs": [
           "締めは炉端焼きの武蔵へ。",
           "焼き場を囲むカウンターで、焼き上がった料理を大きな櫂（しゃもじ）に載せて差し出してくれる、昔ながらの炉端スタイルで知られるお店です。",
