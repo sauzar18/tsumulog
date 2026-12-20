@@ -777,11 +777,48 @@
       },
       {
         "heading": "2軒目：渋谷鉄火場、コスパいいのにめちゃ美味しい",
-        "image": {
-          "alt": "渋谷鉄火場の海鮮",
-          "caption": "渋谷鉄火場の海鮮",
-          "src": "/images/articles/shibuya-hashigozake-02.webp"
-        },
+        "image": [
+          {
+            "alt": "渋谷鉄火場の鮪の手巻き",
+            "caption": "渋谷鉄火場の鮪の手巻き",
+            "src": "/images/articles/shibuya-hashigozake-02.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の前菜盛り合わせ",
+            "caption": "渋谷鉄火場の前菜盛り合わせ",
+            "src": "/images/articles/shibuya-hashigozake-02b.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の刺身盛り合わせ",
+            "caption": "渋谷鉄火場の刺身盛り合わせ",
+            "src": "/images/articles/shibuya-hashigozake-02c.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の椀物",
+            "caption": "渋谷鉄火場の椀物",
+            "src": "/images/articles/shibuya-hashigozake-02d.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の鮪の角煮",
+            "caption": "渋谷鉄火場の鮪の角煮",
+            "src": "/images/articles/shibuya-hashigozake-02e.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の小鉢三種",
+            "caption": "渋谷鉄火場の小鉢三種",
+            "src": "/images/articles/shibuya-hashigozake-02f.webp"
+          },
+          {
+            "alt": "渋谷鉄火場の鮪丼",
+            "caption": "渋谷鉄火場の鮪丼",
+            "src": "/images/articles/shibuya-hashigozake-02g.webp"
+          },
+          {
+            "alt": "渋谷鉄火場のお土産の包み",
+            "caption": "渋谷鉄火場のお土産の包み",
+            "src": "/images/articles/shibuya-hashigozake-02h.webp"
+          }
+        ],
         "paragraphs": [
           "2軒目はここ。感想がそのまま答えです。",
           "「コスパいいのにめちゃ美味しかった！」",
