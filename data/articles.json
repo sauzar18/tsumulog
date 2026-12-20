@@ -1037,11 +1037,23 @@
       },
       {
         "heading": "3軒目：三政、推しはピーマン🫑",
-        "image": {
-          "alt": "三政のピーマンの肉詰め",
-          "caption": "三政のピーマンの肉詰め",
-          "src": "/images/articles/shinbashi-hashigozake-03.webp"
-        },
+        "image": [
+          {
+            "alt": "三政の生ビールとお通し",
+            "caption": "まずは生ビールとお通しで乾杯",
+            "src": "/images/articles/shinbashi-hashigozake-03.webp"
+          },
+          {
+            "alt": "三政のレバー串",
+            "caption": "厚切りのレバー串、食べごたえ抜群",
+            "src": "/images/articles/shinbashi-hashigozake-03b.webp"
+          },
+          {
+            "alt": "三政のピーマンの肉詰め",
+            "caption": "推しのピーマンの肉詰め",
+            "src": "/images/articles/shinbashi-hashigozake-03c.webp"
+          }
+        ],
         "paragraphs": [
           "3軒目も串。でもこっちは食べごたえが売りです。",
           "感想は「新橋の人気店！串がどれも食べごたえあった！推しはピーマン！」でした。",
