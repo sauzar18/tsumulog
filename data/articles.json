@@ -593,11 +593,18 @@
       },
       {
         "heading": "0次会：センタービーフ、30分一本勝負🥩",
-        "image": {
-          "alt": "センタービーフ中目黒店のステーキとドリンク",
-          "caption": "センタービーフ中目黒店のステーキとドリンク",
-          "src": "/images/articles/nakameguro-hashigozake-01.webp"
-        },
+        "image": [
+          {
+            "alt": "センタービーフ中目黒店のビール",
+            "caption": "センタービーフ中目黒店のビール",
+            "src": "/images/articles/nakameguro-hashigozake-01.webp"
+          },
+          {
+            "alt": "センタービーフ中目黒店のステーキ",
+            "caption": "センタービーフ中目黒店のステーキ",
+            "src": "/images/articles/nakameguro-hashigozake-01b.webp"
+          }
+        ],
         "paragraphs": [
           "まず0次会の話をさせてください。",
           "訪問時の感想が「30分一本勝負の0次会！150円の飲み物とステーキ、最高のスタートだった。」でした。",
@@ -609,11 +616,18 @@
       },
       {
         "heading": "1軒目：もつ焼 でん、ここは天国",
-        "image": {
-          "alt": "もつ焼 でん中目黒店のもつ焼き",
-          "caption": "もつ焼 でん中目黒店のもつ焼き",
-          "src": "/images/articles/nakameguro-hashigozake-02.webp"
-        },
+        "image": [
+          {
+            "alt": "もつ焼 でん中目黒店のもつ焼き",
+            "caption": "もつ焼 でん中目黒店のもつ焼き",
+            "src": "/images/articles/nakameguro-hashigozake-02.webp"
+          },
+          {
+            "alt": "もつ焼 でん中目黒店のれば刺し",
+            "caption": "もつ焼 でん中目黒店のれば刺し",
+            "src": "/images/articles/nakameguro-hashigozake-02b.webp"
+          }
+        ],
         "paragraphs": [
           "1軒目はもつ焼き。",
           "自分の感想、見てください。「もつ焼きでんで独りのみ。ここは天国、うますぎ！」",
@@ -641,8 +655,8 @@
       {
         "heading": "締め：いろは寿司、深夜の寿司でフィニッシュ🍣",
         "image": {
-          "alt": "いろは寿司の寿司や海鮮丼",
-          "caption": "いろは寿司の寿司や海鮮丼",
+          "alt": "いろは寿司の寿司盛り合わせ",
+          "caption": "いろは寿司の寿司盛り合わせ",
           "src": "/images/articles/nakameguro-hashigozake-04.webp"
         },
         "paragraphs": [
