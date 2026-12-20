@@ -80,7 +80,7 @@ useHead(() => ({
     <SiteHeader />
     <main v-if="article" class="mx-auto w-full max-w-3xl px-4 pb-4 pt-10 sm:px-6 sm:pt-14">
       <NuxtLink to="/ie-nomi" class="text-sm font-bold text-ink-soft underline-offset-4 hover:text-shu hover:underline">
-        ← 家飲み・お取り寄せ一覧
+        ← コラム一覧
       </NuxtLink>
 
       <p class="mt-8 text-xs font-bold tracking-[0.3em] text-kin">{{ article.category }}</p>
@@ -175,7 +175,7 @@ useHead(() => ({
     <main v-else class="mx-auto w-full max-w-3xl px-4 py-20 text-center">
       <p class="font-serif text-xl font-bold">記事が見つかりませんでした。</p>
       <NuxtLink to="/ie-nomi" class="mt-6 inline-block font-bold text-shu underline-offset-4 hover:underline">
-        ← 家飲み・お取り寄せ一覧へ
+        ← コラム一覧へ
       </NuxtLink>
     </main>
     <SiteFooter />

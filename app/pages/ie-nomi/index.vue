@@ -8,8 +8,8 @@ const articles = (articlesData as Article[])
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
 
 const pageUrl = `${SITE_URL}/ie-nomi`
-const pageTitle = `家飲み・お取り寄せ | ${SITE_NAME}`
-const pageDescription = '家でうまい酒を飲むための選び方ガイド。日本酒の定期便・サブスク比較、宅飲みおつまみの宅配・ミールキット、エリア別はしご酒まとめを、実際に訪れた店の記録とあわせて紹介します。'
+const pageTitle = `コラム | ${SITE_NAME}`
+const pageDescription = 'うまい店を歩いて集めた記録のコラム。エリア別はしご酒まとめ、日本酒の定期便・サブスク比較、家飲み・お取り寄せの選び方、ふるさと納税特集などを、実際に訪れた店の記録とあわせて紹介します。'
 
 useHead({
   title: pageTitle,
@@ -50,11 +50,11 @@ useHead({
   <div class="paper-texture min-h-screen">
     <SiteHeader />
     <main class="mx-auto w-full max-w-6xl px-4 pb-4 pt-10 sm:px-6 sm:pt-14">
-      <p class="text-xs font-bold tracking-[0.3em] text-kin">IE-NOMI &amp; OTORIYOSE</p>
-      <h1 class="mt-3 font-serif text-3xl font-black leading-snug sm:text-4xl">家飲み・お取り寄せ</h1>
+      <p class="text-xs font-bold tracking-[0.3em] text-kin">COLUMN</p>
+      <h1 class="mt-3 font-serif text-3xl font-black leading-snug sm:text-4xl">コラム</h1>
       <p class="mt-4 max-w-2xl leading-relaxed text-ink-soft">
-        外で飲んだ記録がつむログの本編なら、こちらは家で飲む日のための選び方ガイド。
-        日本酒の定期便、宅飲みおつまみの宅配、エリア別のはしご酒まとめを紹介します。
+        店の記録だけでは書ききれないことをまとめたコラムです。
+        エリア別のはしご酒まとめ、日本酒の定期便、家飲み・お取り寄せの選び方、ふるさと納税特集などを紹介します。
       </p>
       <ArticleDisclosure class="mt-5" pr alcohol />
 

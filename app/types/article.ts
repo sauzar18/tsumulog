@@ -1,7 +1,7 @@
 /** セクション写真（public/images/articles/ 配下）。未配置でも表示が壊れないよう任意 */
 export type ArticleSectionImage = { src: string, alt: string, caption?: string }
 
-/** 家飲み・お取り寄せ／エリア別まとめ記事（data/articles.json） */
+/** コラム記事（data/articles.json） */
 export type ArticleSection = {
   heading: string
   paragraphs: string[]
