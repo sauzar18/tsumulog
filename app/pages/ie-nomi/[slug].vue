@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import articlesData from '~~/data/articles.json'
 import shopsData from '~~/data/shops.json'
-import type { Article } from '~/types/article'
+import type { Article, ArticleSection, ArticleSectionImage } from '~/types/article'
 import type { Shop } from '~/types/shop'
 import { SITE_URL, SITE_NAME, SITE_OG_IMAGE } from '~/utils/site'
 
@@ -10,6 +10,12 @@ const route = useRoute()
 /** 未配置の写真スロットは枠ごと消す（errorイベントが hydration 前に発火した場合の保険） */
 function hideFigure(event: Event) {
   ;(event.target as HTMLImageElement).closest('figure')?.remove()
+}
+
+/** セクション写真を配列に正規化（1枚指定・複数枚指定の両対応） */
+function sectionImages(sec: ArticleSection): ArticleSectionImage[] {
+  if (!sec.image) return []
+  return Array.isArray(sec.image) ? sec.image : [sec.image]
 }
 
 onMounted(() => {
@@ -102,10 +108,10 @@ useHead(() => ({
       <div class="article-body mt-10 space-y-12">
         <section v-for="sec in article.sections" :key="sec.heading">
           <h2 class="border-l-4 border-shu pl-3 font-serif text-xl font-bold leading-relaxed">{{ sec.heading }}</h2>
-          <figure v-if="sec.image" class="mt-5">
+          <figure v-for="img in sectionImages(sec)" :key="img.src" class="mt-5">
             <img
-              :src="sec.image.src"
-              :alt="sec.image.alt"
+              :src="img.src"
+              :alt="img.alt"
               width="1200"
               height="900"
               loading="lazy"
@@ -113,7 +119,7 @@ useHead(() => ({
               class="aspect-[4/3] w-full rounded-3xl border border-line object-cover"
               @error="hideFigure"
             >
-            <figcaption v-if="sec.image.caption" class="mt-2 text-xs text-ink-faint">{{ sec.image.caption }}</figcaption>
+            <figcaption v-if="img.caption" class="mt-2 text-xs text-ink-faint">{{ img.caption }}</figcaption>
           </figure>
           <p v-for="(p, i) in sec.paragraphs" :key="i" class="mt-4 text-ink-soft">{{ p }}</p>
           <ul v-if="sec.list?.length" class="mt-5 space-y-2 rounded-2xl border border-line bg-card p-5 text-sm leading-relaxed">

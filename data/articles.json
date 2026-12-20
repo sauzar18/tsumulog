@@ -415,11 +415,18 @@
           "ここで腹を満たしすぎないのがコツ。餃子を楽しんだら次へ！",
           "🕐 営業時間：月〜金 16:00〜翌1:00／土・日・祝日 15:00〜翌1:00（L.O.0:30）、定休日：不定休。※閉店時刻・定休日は情報源で食い違うため要確認（2026年12月20日確認）。"
         ],
-        "image": {
-          "src": "/images/articles/ebisu-hashigozake-01.webp",
-          "alt": "えびすの安兵衛の焼き餃子",
-          "caption": "えびすの安兵衛の焼き餃子"
-        }
+        "image": [
+          {
+            "src": "/images/articles/ebisu-hashigozake-01.webp",
+            "alt": "えびすの安兵衛の焼き餃子",
+            "caption": "えびすの安兵衛の焼き餃子"
+          },
+          {
+            "src": "/images/articles/ebisu-hashigozake-01b.webp",
+            "alt": "えびすの安兵衛のテーブルに並んだ焼き餃子と小皿",
+            "caption": "えびすの安兵衛のテーブル"
+          }
+        ]
       },
       {
         "heading": "2軒目：まくら とよかつ🏮",
@@ -432,11 +439,28 @@
           "ここは腰を据えてもいいけど、はしご酒の日は「まくら」と煮込みくらいで切り上げるのが我慢のしどころ…。",
           "🕐 営業時間：月〜土 17:00〜22:00（L.O.21:30）、定休日：日曜・祝日（2026年12月20日確認）。閉店が早めなので、2軒目までに回るのがおすすめです。"
         ],
-        "image": {
-          "src": "/images/articles/ebisu-hashigozake-02.webp",
-          "alt": "まくら とよかつの名物まくら",
-          "caption": "まくら とよかつの名物まくら"
-        }
+        "image": [
+          {
+            "src": "/images/articles/ebisu-hashigozake-02.webp",
+            "alt": "まくら とよかつのホッピー",
+            "caption": "まくら とよかつのホッピー"
+          },
+          {
+            "src": "/images/articles/ebisu-hashigozake-02b.webp",
+            "alt": "まくら とよかつの串盛り合わせ",
+            "caption": "まくら とよかつの串盛り合わせ"
+          },
+          {
+            "src": "/images/articles/ebisu-hashigozake-02c.webp",
+            "alt": "まくら とよかつのホッピー白",
+            "caption": "まくら とよかつのホッピー白"
+          },
+          {
+            "src": "/images/articles/ebisu-hashigozake-02d.webp",
+            "alt": "まくら とよかつの名物まくら",
+            "caption": "まくら とよかつの名物まくら"
+          }
+        ]
       },
       {
         "heading": "3軒目：タイ屋台 ラオラオ🇹🇭",

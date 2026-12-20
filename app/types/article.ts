@@ -1,10 +1,13 @@
+/** セクション写真（public/images/articles/ 配下）。未配置でも表示が壊れないよう任意 */
+export type ArticleSectionImage = { src: string, alt: string, caption?: string }
+
 /** 家飲み・お取り寄せ／エリア別まとめ記事（data/articles.json） */
 export type ArticleSection = {
   heading: string
   paragraphs: string[]
   list?: string[]
-  /** セクション写真（public/images/articles/ 配下）。未配置でも表示が壊れないよう任意 */
-  image?: { src: string, alt: string, caption?: string } | null
+  /** セクション写真。1枚はオブジェクト、複数枚は配列で指定する */
+  image?: ArticleSectionImage | ArticleSectionImage[] | null
   /** サイト内記事への導線リンク */
   link?: { label: string, url: string }
 }
