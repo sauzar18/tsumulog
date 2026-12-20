@@ -94,7 +94,7 @@ writeFileSync(join(root, 'public/llms.txt'), `# つむログ
 ## 主要ページ
 
 - [トップ（お店検索）](${SITE_URL}/): エリア・ジャンル・キーワードで店を探せる
-- [家飲み・お取り寄せ](${SITE_URL}/ie-nomi): 日本酒定期便・宅飲みおつまみ・エリア別はしご酒まとめの選び方ガイド（PR表記あり）
+- [コラム](${SITE_URL}/ie-nomi): エリア別はしご酒まとめ・日本酒定期便・家飲み・お取り寄せの選び方ガイド（PR表記あり）
 ${articles.map(a => `- [${a.title}](${SITE_URL}/ie-nomi/${a.slug}): ${a.description}`).join('\n')}
 - [全店一覧（LLM向け要約）](${SITE_URL}/llms-full.txt): 全${shops.length}店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
