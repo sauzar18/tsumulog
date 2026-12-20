@@ -639,11 +639,23 @@
       },
       {
         "heading": "2軒目：クランデスティーノ 41、イタリアンバーでワイン",
-        "image": {
-          "alt": "クランデスティーノ 41の料理とワイン",
-          "caption": "クランデスティーノ 41の料理とワイン",
-          "src": "/images/articles/nakameguro-hashigozake-03.webp"
-        },
+        "image": [
+          {
+            "alt": "クランデスティーノ 41の前菜とアペロール",
+            "caption": "クランデスティーノ 41の前菜とアペロール",
+            "src": "/images/articles/nakameguro-hashigozake-03.webp"
+          },
+          {
+            "alt": "クランデスティーノ 41のハムのピザ",
+            "caption": "クランデスティーノ 41のハムのピザ",
+            "src": "/images/articles/nakameguro-hashigozake-03b.webp"
+          },
+          {
+            "alt": "クランデスティーノ 41の生ハム・サラミ盛り合わせ",
+            "caption": "クランデスティーノ 41の生ハム・サラミ盛り合わせ",
+            "src": "/images/articles/nakameguro-hashigozake-03c.webp"
+          }
+        ],
         "paragraphs": [
           "2軒目はガラッと変えてイタリアンバー。",
           "中目黒駅からすぐの路地裏にある、イタリア人スタッフがもてなす本場の雰囲気のお店です。",
