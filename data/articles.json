@@ -870,11 +870,18 @@
       },
       {
         "heading": "もう一軒行くなら：呑ん処二〇九",
-        "image": {
-          "alt": "呑ん処二〇九のうにと大葉の天ぷら",
-          "caption": "呑ん処二〇九のうにと大葉の天ぷら",
-          "src": "/images/articles/shibuya-hashigozake-04.webp"
-        },
+        "image": [
+          {
+            "alt": "呑ん処二〇九のしめ鯖",
+            "caption": "呑ん処二〇九のしめ鯖",
+            "src": "/images/articles/shibuya-hashigozake-04.webp"
+          },
+          {
+            "alt": "呑ん処二〇九の大根の天ぷら",
+            "caption": "呑ん処二〇九の大根の天ぷら",
+            "src": "/images/articles/shibuya-hashigozake-04b.webp"
+          }
+        ],
         "paragraphs": [
           "まだ飲める日は天ぷらもどうぞ。",
           "うにと大葉の天ぷら、大根の天ぷら、すき焼き、バッテラ…天ぷら中心に酒の進む料理が並ぶお店です。",
