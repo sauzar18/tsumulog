@@ -976,11 +976,23 @@
       },
       {
         "heading": "1軒目：大吉田、超コスパの蕎麦前で飲み過ぎる",
-        "image": {
-          "alt": "大吉田の蕎麦前と蕎麦",
-          "caption": "大吉田の蕎麦前と蕎麦",
-          "src": "/images/articles/shinbashi-hashigozake-01.webp"
-        },
+        "image": [
+          {
+            "alt": "大吉田のおでん（車麩とはんぺん）",
+            "caption": "おでんの車麩、とろろ昆布と辛子で",
+            "src": "/images/articles/shinbashi-hashigozake-01.webp"
+          },
+          {
+            "alt": "大吉田の鍋（ねぎときのこ）",
+            "caption": "ねぎときのこの鍋、湯気が立ってる",
+            "src": "/images/articles/shinbashi-hashigozake-01b.webp"
+          },
+          {
+            "alt": "大吉田のイカの天ぷら",
+            "caption": "揚げたての天ぷら",
+            "src": "/images/articles/shinbashi-hashigozake-01c.webp"
+          }
+        ],
         "paragraphs": [
           "まずは新橋と虎ノ門の間にある蕎麦屋さんから。",
           "感想は「超コスパがいい蕎麦前が色々あって、ついつい飲み過ぎてしまうお店だった。」でした。",
