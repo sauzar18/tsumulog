@@ -6,6 +6,17 @@ import type { Shop } from '~/types/shop'
 import { SITE_URL, SITE_NAME, SITE_OG_IMAGE } from '~/utils/site'
 
 const route = useRoute()
+
+/** 未配置の写真スロットは枠ごと消す（errorイベントが hydration 前に発火した場合の保険） */
+function hideFigure(event: Event) {
+  ;(event.target as HTMLImageElement).closest('figure')?.remove()
+}
+
+onMounted(() => {
+  document.querySelectorAll<HTMLImageElement>('.article-body figure img').forEach((img) => {
+    if (img.complete && img.naturalWidth === 0) img.closest('figure')?.remove()
+  })
+})
 const articles = articlesData as Article[]
 const article = computed(() => articles.find(a => a.slug === String(route.params.slug)))
 
@@ -83,7 +94,7 @@ useHead(() => ({
           fetchpriority="high"
           decoding="async"
           class="aspect-video w-full rounded-3xl border border-line object-cover"
-          @error="($event.target as HTMLImageElement).closest('figure')?.remove()"
+          @error="hideFigure"
         >
         <figcaption class="mt-2 text-xs text-ink-faint">イメージイラスト</figcaption>
       </figure>
@@ -91,6 +102,19 @@ useHead(() => ({
       <div class="article-body mt-10 space-y-12">
         <section v-for="sec in article.sections" :key="sec.heading">
           <h2 class="border-l-4 border-shu pl-3 font-serif text-xl font-bold leading-relaxed">{{ sec.heading }}</h2>
+          <figure v-if="sec.image" class="mt-5">
+            <img
+              :src="sec.image.src"
+              :alt="sec.image.alt"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+              class="aspect-[4/3] w-full rounded-3xl border border-line object-cover"
+              @error="hideFigure"
+            >
+            <figcaption v-if="sec.image.caption" class="mt-2 text-xs text-ink-faint">{{ sec.image.caption }}</figcaption>
+          </figure>
           <p v-for="(p, i) in sec.paragraphs" :key="i" class="mt-4 text-ink-soft">{{ p }}</p>
           <ul v-if="sec.list?.length" class="mt-5 space-y-2 rounded-2xl border border-line bg-card p-5 text-sm leading-relaxed">
             <li v-for="item in sec.list" :key="item" class="flex gap-2">

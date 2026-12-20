@@ -3,6 +3,8 @@ export type ArticleSection = {
   heading: string
   paragraphs: string[]
   list?: string[]
+  /** セクション写真（public/images/articles/ 配下）。未配置でも表示が壊れないよう任意 */
+  image?: { src: string, alt: string, caption?: string } | null
   /** サイト内記事への導線リンク */
   link?: { label: string, url: string }
 }
