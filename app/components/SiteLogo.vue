@@ -8,10 +8,10 @@ withDefaults(defineProps<{
 </script>
 
 <template>
-  <span class="flex items-center gap-3">
+  <span class="flex items-center gap-2 sm:gap-3">
     <!-- ロゴマーク：朱の判子に、徳利とお猪口（G案） -->
     <svg
-      class="size-11 shrink-0 drop-shadow-[0_2px_6px_rgba(178,58,42,0.35)]"
+      class="size-9 shrink-0 sm:size-11 drop-shadow-[0_2px_6px_rgba(178,58,42,0.35)]"
       viewBox="0 0 52 52"
       role="img"
       aria-label="つむログ"
@@ -29,7 +29,7 @@ withDefaults(defineProps<{
     </svg>
     <span class="leading-tight">
       <span
-        class="block font-serif text-[22px] font-black tracking-[0.14em]"
+        class="block font-serif text-[19px] font-black tracking-[0.1em] sm:text-[22px] sm:tracking-[0.14em]"
         :class="tone === 'paper' ? 'text-paper' : 'text-ink'"
       >つむ<span class="text-shu" :class="tone === 'paper' ? 'text-[#e9c88f]' : ''">ログ</span></span>
       <span
