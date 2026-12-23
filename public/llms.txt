@@ -1,6 +1,6 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店408店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（41店）は検索結果から除外している。営業確認済みは353店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店410店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（42店）は検索結果から除外している。営業確認済みは357店。記録期間は2014年〜2026年。
 
 ## English
 
@@ -19,7 +19,7 @@
 - [中目黒はしご酒｜コスパ重視で飲み歩くならこの順番【センタービーフ→もつ焼 でん→クランデスティーノ 41→いろは寿司】](https://tsumulog-6b4ea.web.app/ie-nomi/nakameguro-hashigozake): 中目黒ではしご酒するならコスパ重視で回りたい。150円ドリンクの0次会センタービーフ、もつ焼 でん、イタリアンバーのクランデスティーノ 41、深夜までやっているいろは寿司をつなぐ飲み歩きコースをまとめました。
 - [渋谷はしご酒｜コスパ重視で飲み歩くならこの順番【立呑み なぎ→渋谷鉄火場→魚屋 豪椀】](https://tsumulog-6b4ea.web.app/ie-nomi/shibuya-hashigozake): 渋谷ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、立ち飲みの立呑み なぎ、コスパいいのにめちゃ美味しかった渋谷鉄火場、刺身盛りと車海老が豪快な魚屋 豪椀をつなぐ飲み歩きコースをまとめました。
 - [新橋はしご酒｜コスパ重視で飲み歩くならこの順番【大吉田→串焼きサンニイ→三政→炉端武蔵】](https://tsumulog-6b4ea.web.app/ie-nomi/shinbashi-hashigozake): 新橋ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、超コスパの蕎麦前が楽しめる大吉田、お通しがしじみ汁かテキーラの串焼きサンニイ、食べごたえのある串の三政、そして炉端武蔵をつなぐ飲み歩きコースをまとめました。
-- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全408店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全410店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
 ## エリア別（件数順）
@@ -34,10 +34,10 @@
 - [札幌（10店）](https://tsumulog-6b4ea.web.app/areas/sapporo)
 - [大阪（10店）](https://tsumulog-6b4ea.web.app/areas/osaka)
 - [横浜（8店）](https://tsumulog-6b4ea.web.app/areas/yokohama)
+- [下北沢（8店）](https://tsumulog-6b4ea.web.app/areas/shimokitazawa)
 - [京都（8店）](https://tsumulog-6b4ea.web.app/areas/kyoto)
 - [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/areas/sangenjaya)
 - [沖縄（7店）](https://tsumulog-6b4ea.web.app/areas/okinawa)
-- [下北沢（7店）](https://tsumulog-6b4ea.web.app/areas/shimokitazawa)
 - [銀座（7店）](https://tsumulog-6b4ea.web.app/areas/ginza)
 - [神泉（7店）](https://tsumulog-6b4ea.web.app/areas/shinsen)
 - [那覇（7店）](https://tsumulog-6b4ea.web.app/areas/naha)
@@ -49,13 +49,13 @@
 - [上野（5店）](https://tsumulog-6b4ea.web.app/areas/ueno)
 - [西麻布（5店）](https://tsumulog-6b4ea.web.app/?area=%E8%A5%BF%E9%BA%BB%E5%B8%83)
 - [浅草（5店）](https://tsumulog-6b4ea.web.app/areas/asakusa)
+- [名古屋（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%8D%E5%8F%A4%E5%B1%8B)
 - [六本木（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%85%AD%E6%9C%AC%E6%9C%A8)
-- [その他（4店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [赤羽（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E7%BE%BD)
 - [大宮（4店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E5%AE%AE)
 - [表参道（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%A1%A8%E5%8F%82%E9%81%93)
-- [名古屋（4店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%8D%E5%8F%A4%E5%B1%8B)
 - [有楽町（4店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%89%E6%A5%BD%E7%94%BA)
+- [その他（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [みなとみらい（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84)
 - [横浜中華街（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97)
 - [熊本（3店）](https://tsumulog-6b4ea.web.app/?area=%E7%86%8A%E6%9C%AC)
@@ -69,6 +69,7 @@
 - [下関（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8B%E9%96%A2)
 - [吉祥寺（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%89%E7%A5%A5%E5%AF%BA)
 - [金沢（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%87%91%E6%B2%A2)
+- [郡山（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%83%A1%E5%B1%B1)
 - [虎ノ門（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%99%8E%E3%83%8E%E9%96%80)
 - [御茶ノ水（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4)
 - [広尾（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BA%83%E5%B0%BE)
@@ -90,11 +91,11 @@
 
 ## ジャンル別（件数順）
 
-- [居酒屋（170店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
-- [海鮮（78店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
+- [居酒屋（172店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
+- [海鮮（79店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
+- [日本酒（41店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
 - [バー（40店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%90%E3%83%BC)
-- [日本酒（40店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
-- [焼鳥（39店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E9%B3%A5)
+- [焼鳥（40店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E9%B3%A5)
 - [和食（36店）](https://tsumulog-6b4ea.web.app/?genre=%E5%92%8C%E9%A3%9F)
 - [寿司（32店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AF%BF%E5%8F%B8)
 - [ワイン（30店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%AF%E3%82%A4%E3%83%B3)
@@ -127,7 +128,7 @@
 
 ## 店詳細ページ
 
-各店の紹介コラム・写真・店舗情報は https://tsumulog-6b4ea.web.app/shops/<id> 形式（idは1〜434）。全店分は llms-full.txt と sitemap.xml に列挙している。
+各店の紹介コラム・写真・店舗情報は https://tsumulog-6b4ea.web.app/shops/<id> 形式（idは1〜436）。全店分は llms-full.txt と sitemap.xml に列挙している。
 
 ## 注意
 
