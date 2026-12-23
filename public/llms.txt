@@ -1,6 +1,6 @@
 # つむログ
 
-> Instagram「@tsumu_log」で実際に訪れた飲食店408店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（41店）は検索結果から除外している。営業確認済みは353店。記録期間は2014年〜2026年。
+> Instagram「@tsumu_log」で実際に訪れた飲食店408店を、写真と紹介コラムで綴るグルメ記録サイト。エリア・ジャンル・店名で検索でき、閉店が判明した店（42店）は検索結果から除外している。営業確認済みは355店。記録期間は2014年〜2026年。
 
 ## English
 
@@ -50,12 +50,12 @@
 - [西麻布（5店）](https://tsumulog-6b4ea.web.app/?area=%E8%A5%BF%E9%BA%BB%E5%B8%83)
 - [浅草（5店）](https://tsumulog-6b4ea.web.app/areas/asakusa)
 - [六本木（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%85%AD%E6%9C%AC%E6%9C%A8)
-- [その他（4店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [赤羽（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E7%BE%BD)
 - [大宮（4店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E5%AE%AE)
 - [表参道（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%A1%A8%E5%8F%82%E9%81%93)
 - [名古屋（4店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%8D%E5%8F%A4%E5%B1%8B)
 - [有楽町（4店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%89%E6%A5%BD%E7%94%BA)
+- [その他（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [みなとみらい（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84)
 - [横浜中華街（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97)
 - [熊本（3店）](https://tsumulog-6b4ea.web.app/?area=%E7%86%8A%E6%9C%AC)
@@ -69,6 +69,7 @@
 - [下関（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8B%E9%96%A2)
 - [吉祥寺（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%89%E7%A5%A5%E5%AF%BA)
 - [金沢（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%87%91%E6%B2%A2)
+- [郡山（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%83%A1%E5%B1%B1)
 - [虎ノ門（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%99%8E%E3%83%8E%E9%96%80)
 - [御茶ノ水（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4)
 - [広尾（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BA%83%E5%B0%BE)

@@ -2035,12 +2035,12 @@
     ],
     "visits": [
       {
-        "date": "2026-02-07",
+        "date": "2025-12-29",
         "url": "https://www.instagram.com/p/DUe8sKHE68m/"
       }
     ],
     "nameSource": "location",
-    "lastVisit": "2026-02-07",
+    "lastVisit": "2025-12-29",
     "visitCount": 1,
     "status": "open",
     "statusCheckedAt": "2026-12-11",
@@ -2048,14 +2048,14 @@
     "sourceUrl": "https://tabelog.com/tokyo/A1304/A130402/13293061/",
     "photo": "/images/shops/45.webp",
     "column": [
-      "香箱蟹をつまみに、日本酒。年末に新宿御苑前で過ごした、贅沢な夜です。",
+      "香箱蟹をつまみに、日本酒。2025年12月29日に新宿御苑前で過ごした、贅沢な夜です。",
       "香箱蟹はズワイガニの雌で、冬の短い間しか出回りません。店名のとおり日本酒が真ん中にあって、合わせる酒肴も最高でした。"
     ],
     "comment": "年末に行ったお店で、日本酒と酒肴が最高だった！",
     "photos": [],
     "catchEn": "Sake and sake accompaniments, a Shinjuku-gyoemmae night intoxicated by kobako crab",
     "columnEn": [
-      "Kobako crab with sake. It was a luxurious year-end night in Shinjuku-gyoemmae.",
+      "Kobako crab with sake. It was a luxurious night in Shinjuku-gyoemmae on December 29, 2025.",
       "Kobako is the female snow crab, available only for a short time in winter. True to the name, sake is at the center here, and the small dishes served with it were superb, too."
     ],
     "commentEn": "A shop I went to at year-end — the sake and sake accompaniments were the best!"
@@ -3383,7 +3383,7 @@
   },
   {
     "id": 72,
-    "name": "タコタコキング",
+    "name": "タコタコキング 三休橋店",
     "catch": "たこ焼きから焼きそばまで粉もん三昧の大阪",
     "areas": [
       "大阪"
@@ -3392,9 +3392,9 @@
       "居酒屋",
       "もんじゃ・お好み焼き"
     ],
-    "address": null,
-    "phone": null,
-    "hours": null,
+    "address": "大阪府大阪市中央区東心斎橋1-13-23 イルストリートビル 1F",
+    "phone": "06-6251-0084",
+    "hours": "月〜木・日 17:00〜1:00／金・土・祝前日 17:00〜3:00",
     "access": null,
     "tags": [
       "タコタコキング",
@@ -3415,20 +3415,20 @@
     "lastVisit": "2025-05-11",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-12",
-    "statusNote": "大阪の同名候補が複数あり特定できず判断材料不足／ファクトチェック2026-12-12: 公式サイトに2026.1.1付の年末年始営業案内があり、心斎橋各店が営業中。ただし訪問支店は特定不可",
-    "sourceUrl": "https://takotakoking.com/",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で三休橋店と特定。住所・営業時間は公式サイトの店舗ページによる",
+    "sourceUrl": "https://takotakoking.com/sankyubashiten.html",
     "photo": "/images/shops/72.webp",
     "column": [
       "大阪で粉もん三昧。たこ焼き、お好み焼き、いか焼きに、焼きそばとそばめしまであります。めっちゃ美味しかった！",
-      "2025年5月に心斎橋エリアで入りました。タコタコキングは心斎橋に何店舗かあり、どの支店だったかは分かりません。行くときは場所を確かめてください。"
+      "2025年5月に心斎橋エリアで入りました。タコタコキングは心斎橋に何店舗かあって、私が行ったのは三休橋店です。"
     ],
     "comment": "めっちゃ美味しかった！",
     "photos": [],
     "catchEn": "From takoyaki to yakisoba — flour-based dishes galore in Osaka",
     "columnEn": [
       "A full-on flour-based feast in Osaka. There is takoyaki, okonomiyaki and ikayaki (grilled squid, Osaka style), and even yakisoba and sobameshi (fried rice with chopped noodles). It was so good!",
-      "I went in May 2025, in the Shinsaibashi area. Takotako King has several shops around there, and I'm not sure which one this was. Check the location before you go."
+      "I went in May 2025, in the Shinsaibashi area. Takotako King has several shops around there, and the one I went to is the Sankyubashi branch."
     ],
     "commentEn": "It was really delicious!"
   },
@@ -12235,10 +12235,8 @@
     "tags": [
       "なめろう",
       "オクラ",
-      "ひでぞう",
       "刺し身盛り合わせ",
       "ニシン",
-      "近江屋",
       "串カツ",
       "お刺し身"
     ],
@@ -12252,20 +12250,20 @@
     "lastVisit": "2022-10-27",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
+    "statusCheckedAt": "2026-12-23",
     "statusNote": "食べログ公式掲載で営業時間あり、2025年1月訪問記事も確認",
     "sourceUrl": "https://tabelog.com/osaka/A2701/A270202/27075190/",
     "photo": "/images/shops/247.webp",
     "column": [
       "大阪ではしご酒をした2022年10月の夜に、立ち寄った一軒。難波の千日前エリアで、日本酒を立ち飲みできます。",
-      "肴はなめろう、刺し身盛り合わせ、ニシンなど、日本酒に合うものばかり。なんば駅からも近鉄日本橋駅からも行きやすく、飲み歩きのルートに入れやすい場所です。"
+      "日本酒は「純青」などを飲み比べ。この日のはしご酒でつまんだのは、なめろう、刺し身盛り合わせ、ニシンなど、日本酒に合うものばかりです。なんば駅からも近鉄日本橋駅からも行きやすく、飲み歩きのルートに入れやすい場所です。"
     ],
     "comment": null,
     "photos": [],
     "catchEn": "An Osaka bar crawl: a detour for sake and snacks",
     "columnEn": [
       "This was one of the stops on a bar crawl in Osaka one night in October 2022. It is a standing bar for sake in the Sennichimae area of Namba.",
-      "The snacks include namero (minced raw fish with miso), assorted sashimi and herring, all good matches for sake. It is easy to reach from both Namba and Kintetsu-Nippombashi stations, so it slots neatly into a night of bar-hopping."
+      "I compared several sakes here, including Junsei. The snacks on that night's crawl were namero (minced raw fish with miso), assorted sashimi and herring, all good matches for sake. The bar is easy to reach from both Namba and Kintetsu-Nippombashi stations, so it slots neatly into a night of bar-hopping."
     ],
     "commentEn": null
   },
@@ -13319,18 +13317,18 @@
   },
   {
     "id": 270,
-    "name": "湯葉と豆腐の店 梅の花",
+    "name": "湯葉と豆腐の店 梅の花 郡山店",
     "catch": "湯葉と豆腐の懐石ランチに心ほどける時間",
     "areas": [
-      "その他"
+      "郡山"
     ],
     "genres": [
       "和食"
     ],
-    "address": null,
-    "phone": null,
-    "hours": null,
-    "access": null,
+    "address": "福島県郡山市鳴神1-30-2",
+    "phone": "024-962-7338",
+    "hours": "平日 11:00〜15:30（L.O.14:30）、17:00〜21:30（L.O.20:30）／土・日・祝 11:00〜16:00（L.O.15:00）、17:00〜22:00（L.O.21:00）／年末年始休み",
+    "access": "郡山駅から車で約20分",
     "tags": [
       "ランチコース",
       "豆腐料理",
@@ -13350,15 +13348,15 @@
     "nameSource": "location",
     "lastVisit": "2022-08-17",
     "visitCount": 1,
-    "status": "unknown",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "湯葉と豆腐の創作懐石チェーン「梅の花」。訪問店舗（支店）は特定できず未確認のまま",
-    "sourceUrl": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS4=6343271",
+    "status": "open",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で郡山店と特定。一休に2026年9月1日からの営業時間の案内あり",
+    "sourceUrl": "https://restaurant.ikyu.com/146138/",
     "photo": "/images/shops/270.webp",
     "column": [
       "はじめての梅の花は、ランチコースで。めちゃ良かったです。",
       "湯葉あげ、揚げだし豆腐、豆腐焼売、茶碗蒸し、蓮根餅、田楽。豆腐と湯葉が主役で、一品ごとに違う食べ方を楽しめます。蛸の炊き込みご飯もありました。",
-      "2022年8月のことで、どの店舗だったかは分かりません。行くときは、近くの店舗の営業状況を調べてみてください。"
+      "行ったのは2022年8月、福島の郡山店です。郡山駅からは車で20分ほど。"
     ],
     "comment": "はじめていったけど、めちゃ良かった！！",
     "photos": [],
@@ -13366,7 +13364,7 @@
     "columnEn": [
       "My first time at Ume no Hana was for the lunch course, and it was really great.",
       "Fried yuba (tofu skin), agedashi tofu, tofu shumai, chawanmushi, lotus root mochi, dengaku. Tofu and yuba play the lead, and each dish serves them differently. There was rice cooked with octopus as well.",
-      "This was in August 2022, and I'm not sure which branch it was. If you go, check that the branch near you is open."
+      "I went in August 2022, to the Koriyama branch in Fukushima. It is about 20 minutes by car from Koriyama Station."
     ],
     "commentEn": "Went for the first time and it was really great!!"
   },
@@ -17658,7 +17656,7 @@
   },
   {
     "id": 360,
-    "name": "陳家私菜",
+    "name": "陳家私菜 渋谷店",
     "catch": "激辛四川料理を囲んだ新年会の記録",
     "areas": [
       "渋谷"
@@ -17666,9 +17664,9 @@
     "genres": [
       "中華"
     ],
-    "address": null,
-    "phone": null,
-    "hours": null,
+    "address": "東京都渋谷区神南1-16-3 ブルーヴァールビル B1",
+    "phone": "03-3464-8801",
+    "hours": "月〜土 11:30〜15:00（L.O.14:30）、17:30〜23:00（L.O.22:30）／日・祝 11:30〜15:00（L.O.14:30）、17:30〜21:30（L.O.21:00）／無休（年末年始を除く）",
     "access": null,
     "tags": [
       "激辛",
@@ -17689,21 +17687,21 @@
     "nameSource": "hashtag",
     "lastVisit": "2020-01-09",
     "visitCount": 1,
-    "status": "unknown",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "チェーン各店は営業中（2026年12月案内あり）だが訪問店舗が特定できず",
-    "sourceUrl": "https://tabelog.com/tokyo/A1310/A131001/13117967/",
+    "status": "open",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で渋谷店と特定。食べログに営業中の案内あり（2026年12月31日〜2027年1月2日は休業）",
+    "sourceUrl": "https://tabelog.com/tokyo/A1303/A130301/13128819/",
     "photo": "/images/shops/360.webp",
     "column": [
       "2020年1月の新年会は、激辛で知られる四川料理でした。麻婆豆腐、よだれ鶏、回鍋肉、エビチリ、鶏肉のカシューナッツ炒め、チャーハン。四川らしい一品から中華の定番まで、幅広く食べています。",
-      "「陳家私菜」は何店舗かあって、このとき行ったのがどこだったかは分かりません。"
+      "囲んだのは、「陳家私菜」の渋谷店です。昼も夜も営業しています。"
     ],
     "comment": null,
     "photos": [],
     "catchEn": "A record of a New Year party gathered around extremely spicy Sichuan cuisine",
     "columnEn": [
       "Our New Year party in January 2020 was at a Sichuan restaurant known for its fiery food. We had mapo tofu, yodare chicken (poached chicken in chili sauce), twice-cooked pork, shrimp in chili sauce, chicken with cashew nuts and fried rice, everything from Sichuan-style dishes to Chinese standards.",
-      "Chinkashisai has several locations, and I'm not sure which one this was."
+      "It was the Shibuya branch of Chinkashisai, which is open for both lunch and dinner."
     ],
     "commentEn": null
   },
@@ -18688,15 +18686,15 @@
     "nameSource": "hashtag",
     "lastVisit": "2018-08-03",
     "visitCount": 1,
-    "status": "unknown",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "同名店が複数ありエリア不明で特定できず",
+    "status": "closed",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で那覇の店舗、閉店",
     "sourceUrl": "https://www.mapion.co.jp/phonebook/M01014/23202/G5169437-001/",
     "photo": "/images/shops/386.webp",
     "column": [
       "もずく、島らっきょうの塩漬け、天ぷら、グルクンのかまぼこ。沖縄に来たぞ、という顔ぶれです。グルクンは沖縄の県魚。",
       "お酒は菊之露などの泡盛です。地元の肴に地元の酒で、めちゃよい居酒屋でした。",
-      "行ったのは2018年8月の那覇。同じ名前の店がいくつかあって、どこだったかは分かりません。今も営業しているかは、行く前に調べてみてください。"
+      "行ったのは2018年8月の那覇。お店はその後、閉店しています。"
     ],
     "comment": "沖縄きた！居酒屋すいか、めちゃよい！",
     "photos": [],
@@ -18704,7 +18702,7 @@
     "columnEn": [
       "Mozuku seaweed, salt-pickled island rakkyo (shallots), tempura, and gurukun fish cake. It is a spread that says you have made it to Okinawa. Gurukun is the prefectural fish.",
       "The drink was awamori, Kikunotsuyu among others. Local food with local liquor, at an izakaya that was really great.",
-      "This was in Naha in August 2018. There are several places with the same name, and I'm not sure which one it was. Please check whether it is still open before you go."
+      "This was in Naha in August 2018. The izakaya has since closed."
     ],
     "commentEn": "Made it to Okinawa! Izakaya Suika is really great!"
   },
@@ -18771,7 +18769,7 @@
       "居酒屋"
     ],
     "address": "愛知県名古屋市中区栄1-5-6",
-    "phone": null,
+    "phone": "052-231-1909",
     "hours": "月〜金 15:45〜21:00（L.O. 20:30）／土 15:45〜20:00（L.O. 19:30）／日曜・祝日定休",
     "access": null,
     "tags": [
@@ -18780,7 +18778,6 @@
       "ししゃも",
       "吉田類",
       "大甚",
-      "伍味酉",
       "味噌カツ串",
       "クラゲ"
     ],
@@ -18794,20 +18791,20 @@
     "lastVisit": "2018-07-28",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
+    "statusCheckedAt": "2026-12-23",
     "statusNote": "公式サイト・食べログに2026年12月〜2027年1月の休業日案内（1週間前更新）、名古屋伏見で営業中",
     "sourceUrl": "https://tabelog.com/aichi/A2301/A230102/23000102/",
     "photo": "/images/shops/388.webp",
     "column": [
       "手羽先、味噌カツ串、ししゃも、クラゲ。2018年7月、名古屋で大衆居酒屋を2軒楽しんだ夜の肴です。",
-      "その2軒が伍味酉と、この大甚本店。どちらもよかった！ 料理は両方の店の分が混ざっています。大甚は伏見で今も営業しているので、名古屋で大衆酒場の空気に浸りたい夜にどうぞ。"
+      "行ったのは、伏見の「大甚本店」と、名古屋駅近くの「伍味酉 なごのみせ」。どちらもよかった！手羽先と味噌串かつは、伍味酉で味わえる名古屋めしです。大甚は、名古屋で大衆酒場の空気に浸りたい夜にどうぞ。"
     ],
     "comment": "伍味酉と大甚、よかった！",
     "photos": [],
     "catchEn": "A Night at a Casual Izakaya in Fushimi, Nagoya",
     "columnEn": [
       "Chicken wings, miso-katsu skewers, shishamo smelt, jellyfish. These were the snacks from a night in July 2018 when I enjoyed two casual izakaya in Nagoya.",
-      "The two were Gomitori and this one, Daijin Honten. Both were good! The dishes above are a mix from the two places. Daijin is still open in Fushimi, so try it on a night when you want to soak up the mood of a casual Nagoya izakaya."
+      "I went to Daijin Honten in Fushimi and Gomitori Nagonomise near Nagoya Station. Both were good! The chicken wings and miso-katsu skewers are Nagoya specialties you can have at Gomitori. Try Daijin on a night when you want to soak up the mood of a casual Nagoya izakaya."
     ],
     "commentEn": "Gomitori and Daijin were good!"
   },
@@ -18974,12 +18971,11 @@
       "バー"
     ],
     "address": "東京都世田谷区代田6-3-27 アゼリアハウス 1F",
-    "phone": null,
+    "phone": "03-3485-9090",
     "hours": "水〜日・祝日・祝前日・祝後日 16:00〜23:30（L.O. 料理22:30、ドリンク23:00）／月・火曜定休",
     "access": null,
     "tags": [
       "うしとら",
-      "雷や",
       "下北沢",
       "めちゃうま",
       "カキフライ",
@@ -18996,20 +18992,20 @@
     "lastVisit": "2018-01-21",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "下北沢壱号店が2026年11月時点で営業情報あり",
-    "sourceUrl": "https://blog.benstay.jp/en/posts/craft-beer-hamamatsucho-tokyo/",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "食べログに営業時間の案内あり（お店が2026年5月に更新）。北沢2-9-3から移転",
+    "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13037769/",
     "photo": "/images/shops/395.webp",
     "column": [
       "カキフライがジューシーで、めちゃうま。やけどしそうなほど熱々なので、かじるときは気をつけてください。",
-      "2018年1月、初めての下北沢で入ったビアバーです。クラフトビールと揚げもの、合わないわけがありません。"
+      "2018年1月、初めての下北沢で、ビアバーの「うしとら」と居酒屋の「雷や」に行きました。クラフトビールと揚げもの、合わないわけがありません。うしとらは北沢から移転していて、今は代田にあります。"
     ],
     "comment": "下北沢はじめて！カキフライがジューシーでめちゃうま、やけど注意！",
     "photos": [],
     "catchEn": "Juicy Fried Oysters and Beer: A Night in Shimokitazawa",
     "columnEn": [
       "The fried oysters were juicy and ridiculously good. They come hot enough to burn you, so be careful with that first bite.",
-      "This is the beer bar I went to in January 2018, on my first time in Shimokitazawa. Craft beer and fried food: of course they go together."
+      "In January 2018, on my first time in Shimokitazawa, I went to the beer bar Ushitora and an izakaya called Kaminariya. Craft beer and fried food: of course they go together. Ushitora has moved from Kitazawa and is now in Daita."
     ],
     "commentEn": "First time in Shimokitazawa! The fried oysters are juicy and super delicious — watch out for burns!"
   },
@@ -19359,7 +19355,7 @@
   },
   {
     "id": 404,
-    "name": "焼きあご塩らー麺 たかはし",
+    "name": "焼きあご塩らー麺 たかはし 新宿本店",
     "catch": "あごだしの塩らー麺が味わえる新宿の一杯",
     "areas": [
       "新宿"
@@ -19367,9 +19363,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-27-3 KKビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 11:00〜1:00／金・祝前日 11:00〜2:00／土・祝 10:00〜2:00／日 10:00〜1:00／無休（年末年始を除く）",
     "access": null,
     "tags": [
       "あごだし",
@@ -19387,20 +19383,20 @@
     "lastVisit": "2017-07-29",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "訪問店舗は特定できないがチェーン営業中。公式サイトに新宿本店2026年11月27日新装開店のお知らせ",
-    "sourceUrl": "https://takahashi-ramen.com/",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で新宿本店と特定。公式サイトに2026年11月27日新装開店のお知らせ",
+    "sourceUrl": "https://takahashi-ramen.com/shop/",
     "photo": "/images/shops/404.webp",
     "column": [
       "あごだしの塩ラーメンを、新宿で。2017年7月に食べました。",
-      "「あご」はトビウオのこと。焼きあごの香ばしさが加わって、あっさりしながらも旨みの強い一杯です。新宿のどの店舗で食べたのかは分かりません。"
+      "「あご」はトビウオのこと。焼きあごの香ばしさが加わって、あっさりしながらも旨みの強い一杯です。食べたのは歌舞伎町にある新宿本店で、2026年11月に新装開店しています。"
     ],
     "comment": null,
     "photos": [],
     "catchEn": "A Bowl of Grilled Ago Dashi Salt Ramen in Shinjuku",
     "columnEn": [
       "Salt ramen with ago dashi, eaten in Shinjuku in July 2017.",
-      "Ago is flying fish. Grilled ago adds a toasty fragrance, making for a bowl that is light but strong in umami. I'm not sure which Shinjuku branch I ate at."
+      "Ago is flying fish. Grilled ago adds a toasty fragrance, making for a bowl that is light but strong in umami. I had it at the Shinjuku main shop in Kabukicho, which reopened after a renovation in November 2026."
     ],
     "commentEn": null
   },

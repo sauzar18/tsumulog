@@ -1048,11 +1048,11 @@
   },
   {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:72",
-   "displayName": "タコタコキング",
+   "displayName": "タコタコキング 三休橋店",
    "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/72",
    "representativeQueries": [
-    "大阪の居酒屋「タコタコキング」の紹介が見たい",
+    "大阪の居酒屋「タコタコキング 三休橋店」の紹介が見たい",
     "たこ焼きから焼きそばまで粉もん三昧の大阪"
    ]
   },
@@ -2988,11 +2988,11 @@
   },
   {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:270",
-   "displayName": "湯葉と豆腐の店 梅の花",
+   "displayName": "湯葉と豆腐の店 梅の花 郡山店",
    "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/270",
    "representativeQueries": [
-    "その他の和食「湯葉と豆腐の店 梅の花」の紹介が見たい",
+    "郡山の和食「湯葉と豆腐の店 梅の花 郡山店」の紹介が見たい",
     "湯葉と豆腐の懐石ランチに心ほどける時間"
    ]
   },
@@ -3828,11 +3828,11 @@
   },
   {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:360",
-   "displayName": "陳家私菜",
+   "displayName": "陳家私菜 渋谷店",
    "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/360",
    "representativeQueries": [
-    "渋谷の中華「陳家私菜」の紹介が見たい",
+    "渋谷の中華「陳家私菜 渋谷店」の紹介が見たい",
     "激辛四川料理を囲んだ新年会の記録"
    ]
   },
@@ -4158,11 +4158,11 @@
   },
   {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:404",
-   "displayName": "焼きあご塩らー麺 たかはし",
+   "displayName": "焼きあご塩らー麺 たかはし 新宿本店",
    "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/shops/404",
    "representativeQueries": [
-    "新宿のラーメン「焼きあご塩らー麺 たかはし」の紹介が見たい",
+    "新宿のラーメン「焼きあご塩らー麺 たかはし 新宿本店」の紹介が見たい",
     "あごだしの塩らー麺が味わえる新宿の一杯"
    ]
   },
