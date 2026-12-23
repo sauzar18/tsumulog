@@ -75,6 +75,14 @@ export default defineNuxtConfig({
       ],
     },
   },
+  experimental: {
+    defaults: {
+      nuxtLink: {
+        // 画面に入っただけでは先読みせず、リンクに触れたときに読む（一覧の全店データを店舗ページで読ませない）
+        prefetchOn: { visibility: false, interaction: true },
+      },
+    },
+  },
   nitro: {
     prerender: { routes: ['/', '/ie-nomi', ...articles.map(a => `/ie-nomi/${a.slug}`), ...shops.map(s => `/shops/${s.id}`)] },
   },
