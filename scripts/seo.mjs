@@ -12,6 +12,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SITE_URL = 'https://tsumulog-6b4ea.web.app' // app/utils/site.ts と同じ値
 const shops = JSON.parse(readFileSync(join(root, 'data/shops.json'), 'utf8'))
 const articles = JSON.parse(readFileSync(join(root, 'data/articles.json'), 'utf8'))
+const areaPages = JSON.parse(readFileSync(join(root, 'data/areas.json'), 'utf8'))
 const today = new Date().toISOString().slice(0, 10)
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
@@ -19,6 +20,11 @@ const countBy = (lists) => {
   const map = new Map()
   for (const list of lists) for (const v of list) map.set(v, (map.get(v) ?? 0) + 1)
   return [...map.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja'))
+}
+/** 専用ページがあるエリアはそのURL、なければトップの絞り込み（app/utils/areas.ts と同じ規則） */
+const areaPath = (name) => {
+  const page = areaPages.find(a => a.name === name)
+  return page ? `/areas/${page.slug}` : `/?area=${encodeURIComponent(name)}`
 }
 const areas = countBy(shops.map(s => s.areas))
 const genres = countBy(shops.map(s => s.genres))
@@ -55,6 +61,13 @@ const urls = [
     priority: '0.8',
     changefreq: 'monthly',
     lastmod: a.updatedAt ?? today,
+  })),
+  { loc: `${SITE_URL}/areas`, priority: '0.8', changefreq: 'weekly' },
+  ...areaPages.map(a => ({
+    loc: `${SITE_URL}/areas/${a.slug}`,
+    priority: '0.8',
+    changefreq: 'weekly',
+    lastmod: shops.filter(s => s.areas.includes(a.name)).map(s => s.lastVisit ?? '').sort().at(-1) || today,
   })),
   ...shops.map(s => ({
     loc: `${SITE_URL}/shops/${s.id}`,
@@ -94,6 +107,7 @@ writeFileSync(join(root, 'public/llms.txt'), `# つむログ
 ## 主要ページ
 
 - [トップ（お店検索）](${SITE_URL}/): エリア・ジャンル・キーワードで店を探せる
+- [エリア別一覧](${SITE_URL}/areas): 掲載店の多い${areaPages.length}エリアの店をまとめたページ
 - [コラム](${SITE_URL}/ie-nomi): エリア別はしご酒まとめ・日本酒定期便・家飲み・お取り寄せの選び方ガイド（PR表記あり）
 ${articles.map(a => `- [${a.title}](${SITE_URL}/ie-nomi/${a.slug}): ${a.description}`).join('\n')}
 - [全店一覧（LLM向け要約）](${SITE_URL}/llms-full.txt): 全${shops.length}店の店名・エリア・ジャンル・キャッチコピー・詳細URL
@@ -101,7 +115,7 @@ ${articles.map(a => `- [${a.title}](${SITE_URL}/ie-nomi/${a.slug}): ${a.descript
 
 ## エリア別（件数順）
 
-${areas.filter(([, n]) => n >= 2).map(([a, n]) => `- [${a}（${n}店）](${SITE_URL}/?area=${encodeURIComponent(a)})`).join('\n')}
+${areas.filter(([, n]) => n >= 2).map(([a, n]) => `- [${a}（${n}店）](${SITE_URL}${areaPath(a)})`).join('\n')}
 
 ## ジャンル別（件数順）
 
@@ -172,6 +186,13 @@ writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
       type: 'text/html',
       url: `${SITE_URL}/ie-nomi/${a.slug}`,
       representativeQueries: [a.title, a.description],
+    })),
+    ...areaPages.map(a => ({
+      identifier: `urn:air:tsumulog-6b4ea.web.app:area:${a.slug}`,
+      displayName: `${a.name}で実際に訪れた店`,
+      type: 'text/html',
+      url: `${SITE_URL}/areas/${a.slug}`,
+      representativeQueries: [`${a.name}で実際に訪れた飲食店の一覧が見たい`],
     })),
     ...shops.map(s => ({
       identifier: `urn:air:tsumulog-6b4ea.web.app:shop:${s.id}`,

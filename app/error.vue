@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import type { NuxtError } from '#app'
 import { SITE_NAME, SITE_NAME_EN } from '~/utils/site'
-import { areaLabel } from '~/utils/i18n'
 
 const props = defineProps<{ error: NuxtError }>()
 
@@ -10,9 +9,6 @@ const { locale, t } = useLocale()
 const isNotFound = computed(() => props.error.statusCode === 404)
 const title = computed(() => isNotFound.value ? t.value.errorNotFoundTitle : t.value.errorOtherTitle)
 const lead = computed(() => isNotFound.value ? t.value.errorNotFoundLead : t.value.errorOtherLead)
-
-/** 掲載店の多いエリア */
-const popularAreas = ['恵比寿', '渋谷', '中目黒', '新宿', '祐天寺', '学芸大学', '新橋']
 
 useHead(() => ({
   title: `${title.value} | ${locale.value === 'en' ? SITE_NAME_EN : SITE_NAME}`,
@@ -49,16 +45,7 @@ useHead(() => ({
         <h2 class="font-serif text-base font-bold tracking-wide">
           {{ t.errorAreas }}
         </h2>
-        <ul class="mt-4 flex flex-wrap justify-center gap-2">
-          <li v-for="area in popularAreas" :key="area">
-            <NuxtLink
-              :to="{ path: '/', query: { area } }"
-              class="inline-flex min-h-11 items-center rounded-full border border-line bg-card px-4 py-2 text-[13px] font-medium text-ink-soft transition-colors hover:border-kin hover:text-ink"
-            >
-              {{ areaLabel(area, locale) }}
-            </NuxtLink>
-          </li>
-        </ul>
+        <AreaLinks class="mt-4 justify-center" :limit="7" />
       </section>
     </main>
 

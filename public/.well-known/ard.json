@@ -111,6 +111,222 @@
    ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:ebisu",
+   "displayName": "恵比寿で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/ebisu",
+   "representativeQueries": [
+    "恵比寿で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shibuya",
+   "displayName": "渋谷で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shibuya",
+   "representativeQueries": [
+    "渋谷で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:nakameguro",
+   "displayName": "中目黒で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/nakameguro",
+   "representativeQueries": [
+    "中目黒で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shinjuku",
+   "displayName": "新宿で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shinjuku",
+   "representativeQueries": [
+    "新宿で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:yutenji",
+   "displayName": "祐天寺で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/yutenji",
+   "representativeQueries": [
+    "祐天寺で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:gakugei-daigaku",
+   "displayName": "学芸大学で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/gakugei-daigaku",
+   "representativeQueries": [
+    "学芸大学で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shimbashi",
+   "displayName": "新橋で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shimbashi",
+   "representativeQueries": [
+    "新橋で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:sapporo",
+   "displayName": "札幌で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/sapporo",
+   "representativeQueries": [
+    "札幌で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:osaka",
+   "displayName": "大阪で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/osaka",
+   "representativeQueries": [
+    "大阪で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:sangenjaya",
+   "displayName": "三軒茶屋で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/sangenjaya",
+   "representativeQueries": [
+    "三軒茶屋で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:kyoto",
+   "displayName": "京都で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/kyoto",
+   "representativeQueries": [
+    "京都で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shimokitazawa",
+   "displayName": "下北沢で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shimokitazawa",
+   "representativeQueries": [
+    "下北沢で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shinsen",
+   "displayName": "神泉で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shinsen",
+   "representativeQueries": [
+    "神泉で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:yokohama",
+   "displayName": "横浜で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/yokohama",
+   "representativeQueries": [
+    "横浜で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:okinawa",
+   "displayName": "沖縄で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/okinawa",
+   "representativeQueries": [
+    "沖縄で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:naha",
+   "displayName": "那覇で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/naha",
+   "representativeQueries": [
+    "那覇で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:noge",
+   "displayName": "野毛で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/noge",
+   "representativeQueries": [
+    "野毛で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:ginza",
+   "displayName": "銀座で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/ginza",
+   "representativeQueries": [
+    "銀座で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:namba",
+   "displayName": "難波で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/namba",
+   "representativeQueries": [
+    "難波で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:shinjuku-sanchome",
+   "displayName": "新宿三丁目で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/shinjuku-sanchome",
+   "representativeQueries": [
+    "新宿三丁目で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:susukino",
+   "displayName": "すすきので実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/susukino",
+   "representativeQueries": [
+    "すすきので実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:ueno",
+   "displayName": "上野で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/ueno",
+   "representativeQueries": [
+    "上野で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:nishi-shinjuku",
+   "displayName": "西新宿で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/nishi-shinjuku",
+   "representativeQueries": [
+    "西新宿で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:area:asakusa",
+   "displayName": "浅草で実際に訪れた店",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/areas/asakusa",
+   "representativeQueries": [
+    "浅草で実際に訪れた飲食店の一覧が見たい"
+   ]
+  },
+  {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:434",
    "displayName": "元祖スタミナ満点らーめん すず鬼",
    "type": "text/html",

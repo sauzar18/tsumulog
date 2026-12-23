@@ -9,6 +9,7 @@
 ## 主要ページ
 
 - [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
+- [エリア別一覧](https://tsumulog-6b4ea.web.app/areas): 掲載店の多い24エリアの店をまとめたページ
 - [コラム](https://tsumulog-6b4ea.web.app/ie-nomi): エリア別はしご酒まとめ・日本酒定期便・家飲み・お取り寄せの選び方ガイド（PR表記あり）
 - [日本酒の定期便・サブスクの選び方｜saketakuとSAKEPOSTを比べる](https://tsumulog-6b4ea.web.app/ie-nomi/sake-subscription-guide): 日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、銘柄を自分で選びたい人向けに長野の地酒通販NAGANOSAKE.JPも紹介します。
 - [家飲みお取り寄せ入門｜おつまみ宅配とミールキットの使い分け](https://tsumulog-6b4ea.web.app/ie-nomi/ie-nomi-otoriyose-intro): 家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方、正月におすすめの日本酒・作（ざく）純米大吟醸新酒、旬フルーツ定期便の食べチョク フルーツセレクトを整理しました。
@@ -23,31 +24,31 @@
 
 ## エリア別（件数順）
 
-- [恵比寿（37店）](https://tsumulog-6b4ea.web.app/?area=%E6%81%B5%E6%AF%94%E5%AF%BF)
-- [中目黒（37店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%AD%E7%9B%AE%E9%BB%92)
-- [渋谷（36店）](https://tsumulog-6b4ea.web.app/?area=%E6%B8%8B%E8%B0%B7)
-- [新宿（24店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E5%AE%BF)
-- [祐天寺（18店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%90%E5%A4%A9%E5%AF%BA)
-- [学芸大学（14店）](https://tsumulog-6b4ea.web.app/?area=%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6)
-- [新橋（13店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E6%A9%8B)
-- [札幌（10店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%AD%E5%B9%8C)
-- [大阪（10店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E9%98%AA)
-- [横浜（8店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C)
-- [京都（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%BA%AC%E9%83%BD)
-- [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B)
-- [沖縄（7店）](https://tsumulog-6b4ea.web.app/?area=%E6%B2%96%E7%B8%84)
-- [下北沢（7店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8B%E5%8C%97%E6%B2%A2)
-- [銀座（7店）](https://tsumulog-6b4ea.web.app/?area=%E9%8A%80%E5%BA%A7)
-- [神泉（7店）](https://tsumulog-6b4ea.web.app/?area=%E7%A5%9E%E6%B3%89)
-- [那覇（7店）](https://tsumulog-6b4ea.web.app/?area=%E9%82%A3%E8%A6%87)
-- [すすきの（6店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE)
-- [新宿三丁目（6店）](https://tsumulog-6b4ea.web.app/?area=%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE)
-- [西新宿（6店）](https://tsumulog-6b4ea.web.app/?area=%E8%A5%BF%E6%96%B0%E5%AE%BF)
-- [難波（6店）](https://tsumulog-6b4ea.web.app/?area=%E9%9B%A3%E6%B3%A2)
-- [野毛（6店）](https://tsumulog-6b4ea.web.app/?area=%E9%87%8E%E6%AF%9B)
-- [上野（5店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8A%E9%87%8E)
+- [恵比寿（37店）](https://tsumulog-6b4ea.web.app/areas/ebisu)
+- [中目黒（37店）](https://tsumulog-6b4ea.web.app/areas/nakameguro)
+- [渋谷（36店）](https://tsumulog-6b4ea.web.app/areas/shibuya)
+- [新宿（24店）](https://tsumulog-6b4ea.web.app/areas/shinjuku)
+- [祐天寺（18店）](https://tsumulog-6b4ea.web.app/areas/yutenji)
+- [学芸大学（14店）](https://tsumulog-6b4ea.web.app/areas/gakugei-daigaku)
+- [新橋（13店）](https://tsumulog-6b4ea.web.app/areas/shimbashi)
+- [札幌（10店）](https://tsumulog-6b4ea.web.app/areas/sapporo)
+- [大阪（10店）](https://tsumulog-6b4ea.web.app/areas/osaka)
+- [横浜（8店）](https://tsumulog-6b4ea.web.app/areas/yokohama)
+- [京都（8店）](https://tsumulog-6b4ea.web.app/areas/kyoto)
+- [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/areas/sangenjaya)
+- [沖縄（7店）](https://tsumulog-6b4ea.web.app/areas/okinawa)
+- [下北沢（7店）](https://tsumulog-6b4ea.web.app/areas/shimokitazawa)
+- [銀座（7店）](https://tsumulog-6b4ea.web.app/areas/ginza)
+- [神泉（7店）](https://tsumulog-6b4ea.web.app/areas/shinsen)
+- [那覇（7店）](https://tsumulog-6b4ea.web.app/areas/naha)
+- [すすきの（6店）](https://tsumulog-6b4ea.web.app/areas/susukino)
+- [新宿三丁目（6店）](https://tsumulog-6b4ea.web.app/areas/shinjuku-sanchome)
+- [西新宿（6店）](https://tsumulog-6b4ea.web.app/areas/nishi-shinjuku)
+- [難波（6店）](https://tsumulog-6b4ea.web.app/areas/namba)
+- [野毛（6店）](https://tsumulog-6b4ea.web.app/areas/noge)
+- [上野（5店）](https://tsumulog-6b4ea.web.app/areas/ueno)
 - [西麻布（5店）](https://tsumulog-6b4ea.web.app/?area=%E8%A5%BF%E9%BA%BB%E5%B8%83)
-- [浅草（5店）](https://tsumulog-6b4ea.web.app/?area=%E6%B5%85%E8%8D%89)
+- [浅草（5店）](https://tsumulog-6b4ea.web.app/areas/asakusa)
 - [六本木（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%85%AD%E6%9C%AC%E6%9C%A8)
 - [その他（4店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
 - [赤羽（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E7%BE%BD)
