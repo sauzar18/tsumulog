@@ -192,9 +192,9 @@
     "genres": [
       "和食"
     ],
-    "address": null,
+    "address": "東京都港区赤坂4-2-3 ディアシティ赤坂一ツ木館 203",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜22:30／日・祝定休",
     "access": null,
     "tags": [
       "御料理みかん"
@@ -240,9 +240,9 @@
       "焼鳥",
       "フレンチ"
     ],
-    "address": null,
+    "address": "東京都新宿区津久戸町1-14 ARTS神楽坂 4F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（最終入店 21:00）／日曜定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -284,9 +284,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "埼玉県さいたま市大宮区下町1-5-1 第2マルハチビル 106",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00（L.O. 22:30）／土 15:00〜23:00（L.O. 22:30）／祝前日 16:00〜22:00（L.O. 21:30）／日・祝定休",
     "access": null,
     "tags": [
       "いっちょやってみっか"
@@ -330,9 +330,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区宮川町2-54",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜24:00／火曜定休",
     "access": null,
     "tags": [
       "吉田類の酒場放浪記"
@@ -378,9 +378,9 @@
     "genres": [
       "定食・食堂"
     ],
-    "address": null,
+    "address": "東京都港区新橋1-2-6 第一ホテル東京 B1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜14:00（L.O. 13:30）",
     "access": null,
     "tags": [
       "一石三鳥"
@@ -423,9 +423,9 @@
       "焼肉",
       "居酒屋"
     ],
-    "address": null,
+    "address": "千葉県船橋市本町5-3-2",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金 15:00〜23:00（L.O. 22:30、焼き物22:00）／土 14:00〜23:00（L.O. 22:30、焼き物22:00）／日・祝 14:00〜21:30（L.O. 20:30）／月曜定休",
     "access": null,
     "tags": [
       "若林",
@@ -470,9 +470,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺2-15-5 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜23:00／日曜定休、ほか不定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -514,7 +514,7 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都渋谷区宇田川町15-1 渋谷PARCO B1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -559,9 +559,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-2-5 TH新宿ビル 6F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. フード閉店1時間前、ドリンク閉店30分前）／定休日なし",
     "access": null,
     "tags": [
       "鳥たか"
@@ -606,9 +606,9 @@
     "genres": [
       "定食・食堂"
     ],
-    "address": null,
+    "address": "千葉県富津市金谷2193-5",
     "phone": null,
-    "hours": null,
+    "hours": "月・金・土・日 9:30〜14:00（鯵がなくなり次第終了）／火・水・木曜定休",
     "access": null,
     "tags": [
       "黄金アジ"
@@ -653,9 +653,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都港区新橋2-8-14 1F",
     "phone": null,
-    "hours": null,
+    "hours": "15:00〜23:30（L.O. 23:00）",
     "access": null,
     "tags": [],
     "visits": [
@@ -697,9 +697,9 @@
     "genres": [
       "カレー"
     ],
-    "address": null,
+    "address": "東京都世田谷区代沢5-29-9 ナイスビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・水・木・金 11:00〜15:00・18:00〜21:00／火 11:00〜15:00／土・日 11:00〜15:30・17:30〜21:00",
     "access": null,
     "tags": [
       "旧ヤム邸シモキタ荘",
@@ -744,9 +744,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "埼玉県所沢市旭町2-1",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00・17:00〜21:00（L.O. 20:45）",
     "access": null,
     "tags": [
       "ラーメンカッパハウス"
@@ -791,9 +791,9 @@
       "焼鳥",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都港区六本木3-8-12 TSビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 18:00〜03:00（L.O. 02:00）／土 18:00〜23:00（L.O. 22:30）／日曜・祝日定休",
     "access": null,
     "tags": [
       "yakitori燃"
@@ -838,9 +838,9 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "山口県萩市須佐5010-1",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜14:00（整理券の受付終了14:00）／火曜・水曜・毎月5日定休",
     "access": null,
     "tags": [
       "須佐男命イカ",
@@ -886,7 +886,7 @@
     "genres": [
       "和食"
     ],
-    "address": null,
+    "address": "山口県萩市椿東1189-541",
     "phone": null,
     "hours": null,
     "access": null,
@@ -932,9 +932,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "山口県下関市唐戸町5-50",
     "phone": null,
-    "hours": null,
+    "hours": "活きいき馬関街（寿司の販売） 金・土 8:00〜15:00／日・祝 7:00〜15:00（店舗・仕入れ状況により異なる）",
     "access": null,
     "tags": [
       "お寿司"
@@ -980,9 +980,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "山口県下関市竹崎町2-13-11 三枡ビル",
     "phone": null,
-    "hours": null,
+    "hours": "15:00〜22:00／水曜定休",
     "access": null,
     "tags": [
       "下関ふぐ"
@@ -1026,9 +1026,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-21-18 ライツ恵比寿 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜21:30（麺が売り切れ次第終了）／無休",
     "access": null,
     "tags": [
       "親鶏中華そば綾川"
@@ -1070,7 +1070,7 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-5-13 メゾン中目黒 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -1114,7 +1114,7 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "北海道北広島市Fビレッジ",
     "phone": null,
     "hours": null,
     "access": null,
@@ -1162,9 +1162,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南1条東2丁目2",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 13:00〜21:00／土 13:00〜20:00／日曜・祝日定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -1206,7 +1206,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-36-14 カワノアネックスビル B1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -1250,9 +1250,9 @@
     "genres": [
       "和食"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿3-30-12 RSC恵比寿 2F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 17:00〜23:00／土・日 11:30・13:00（昼二部制）、16:00〜21:30／水曜・不定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -1343,9 +1343,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都港区新橋3-16-9 共立ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・水・土・日 11:00〜16:00・17:00〜02:00／木 11:00〜16:00・17:00〜03:00／金 11:00〜16:00・17:00〜06:00／祝前日 11:00〜06:00",
     "access": null,
     "tags": [],
     "visits": [
@@ -1389,9 +1389,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒3-16-4 山下ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 18:00〜01:00／土 18:00〜00:00／日曜定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -1432,9 +1432,9 @@
       "ステーキ",
       "カレー"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒3-7-3 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜水・金〜日・祝 11:00〜15:00・17:00〜23:00／木 11:00〜15:00・17:00〜22:00（L.O. 料理21:30）",
     "access": null,
     "tags": [
       "センタービーフ中目黒店"
@@ -1479,9 +1479,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都渋谷区円山町5-10 2F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00（L.O. 料理14:00 ドリンク15:00）・17:00〜22:30（L.O. 料理21:30 ドリンク21:00）／不定休",
     "access": null,
     "tags": [],
     "visits": [
@@ -1567,9 +1567,9 @@
     "genres": [
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都港区高輪4-22-11 Village高輪 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜18:05／不定休",
     "access": null,
     "tags": [
       "400dopizza",
@@ -1614,9 +1614,9 @@
     "genres": [
       "ジンギスカン"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂1-17-4 道玄坂ビル 1F・2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:00〜14:00・16:00〜23:30（L.O. 料理22:30 ドリンク23:00）／土 16:00〜23:30（L.O. 料理22:00）／日曜・12/31〜1/3休",
     "access": null,
     "tags": [
       "渋谷ジンギスカン"
@@ -1662,9 +1662,9 @@
       "寿司",
       "海鮮"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区桜木町1-1-93",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:30〜19:30・20:00〜22:00／土・日 12:00〜14:00・17:30〜19:30・20:00〜22:00（完全予約制）",
     "access": null,
     "tags": [
       "浜はち",
@@ -1727,7 +1727,7 @@
     ],
     "address": "東京都渋谷区東3-26-1 丹後町ビルヂング 5F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:30／定休日なし",
     "access": null,
     "tags": [
       "佐田十郎"
@@ -1771,9 +1771,9 @@
     "genres": [
       "そば・うどん"
     ],
-    "address": null,
+    "address": "東京都港区西新橋1-9-8 南佐久間ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 7:00〜23:30（食堂 7:00〜11:00・蕎麦 11:00〜13:00・酒場 13:00〜23:30）／土・日・祝 11:00〜23:00（酒場）",
     "access": null,
     "tags": [
       "蕎麦前"
@@ -1817,9 +1817,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺1-16-5",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜02:00（L.O. 01:00）／年中無休",
     "access": null,
     "tags": [],
     "visits": [
@@ -1863,9 +1863,9 @@
       "鍋",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都中央区銀座7-2-8 東建ビル 4F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日・祝後日 11:30〜14:30（料理L.O. 13:30）・17:30〜23:00／土・日・祝 11:00〜15:00（L.O. 料理14:00、ドリンク14:30）・17:30〜23:00",
     "access": null,
     "tags": [],
     "visits": [
@@ -1911,9 +1911,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂2-6-14 HYビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝前日・祝後日 17:00〜23:00／日・祝 15:00〜23:00（L.O. 料理22:00、ドリンク22:30）／年末年始・不定休あり",
     "access": null,
     "tags": [],
     "visits": [
@@ -1953,9 +1953,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都港区北青山3-13-3 R's AOYAMA B1F",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜15:00（L.O. 14:00）・17:00〜23:30（L.O. 22:30）／平日の昼は休み",
     "access": null,
     "tags": [
       "シャトーブリアン"
@@ -1999,9 +1999,9 @@
     "genres": [
       "ビストロ"
     ],
-    "address": null,
+    "address": "東京都新宿区大久保1-1-9 新宿フラワーハイホーム 107",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金 17:00〜23:00／土・日・祝 15:00〜17:30・18:00〜21:00（予約がない場合は17:00〜）／月曜定休（月曜が祝日の場合は営業、翌火曜休み）",
     "access": null,
     "tags": [
       "ジビエ",
@@ -2047,9 +2047,9 @@
       "フレンチ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都新宿区神楽坂3-1-17 ハイポイントビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金・土 11:30〜13:30（L.O. 12:30）・17:00〜22:00（L.O. 料理20:00、ドリンク21:00）／祝日・祝前日 11:30〜14:00（L.O. 12:30）・17:00〜22:00（L.O. 料理20:00、ドリンク21:00）／水・日曜定休",
     "access": null,
     "tags": [
       "レザロム",
@@ -2093,9 +2093,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿1-32-12 ルネフラッツ新宿御苑前 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:30〜23:00（L.O. 料理22:00・ドリンク22:30）／不定休",
     "access": null,
     "tags": [
       "割烹角打sakeand",
@@ -2188,9 +2188,9 @@
       "イタリアン",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都世田谷区羽根木1-4-18",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・金・土・日 17:00〜23:00／水・木定休",
     "access": null,
     "tags": [
       "クロスティーニ"
@@ -2235,9 +2235,9 @@
       "フレンチ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都港区南麻布2-5-21 丸善ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜水 18:00〜22:30（L.O. 21:30）／木〜土 11:30〜14:30（L.O. 13:00）・18:00〜22:30（L.O. 21:30）／日曜定休",
     "access": null,
     "tags": [
       "タストゥー",
@@ -2283,9 +2283,9 @@
       "バー",
       "ビストロ"
     ],
-    "address": null,
+    "address": "東京都港区芝浦1-1-1 BLUE FRONT SHIBAURA TOWER S 43F",
     "phone": null,
-    "hours": null,
+    "hours": "ディナー 18:00〜22:00／バー 18:00〜00:00／日曜ブランチ 11:00〜16:00",
     "access": null,
     "tags": [
       "松阪牛"
@@ -2330,9 +2330,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都世田谷区北沢2-9-20",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・金 16:00〜24:00／土・日・祝 14:00〜24:00／月〜木のうち2〜4日間定休",
     "access": null,
     "tags": [
       "ボラの白子",
@@ -2392,9 +2392,9 @@
     "genres": [
       "メキシカン"
     ],
-    "address": null,
+    "address": "東京都目黒区東山2-3-5 ビラ・アペックスタワー B1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00・17:00〜21:00／定休日なし",
     "access": null,
     "tags": [
       "タコス"
@@ -2440,9 +2440,9 @@
       "そば・うどん",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "長野県松本市大手3-5-11",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜17:00（そばL.O. 16:00）／12〜2月 11:00〜16:30（そばL.O. 15:30）／水曜定休",
     "access": null,
     "tags": [
       "小昼堂",
@@ -2491,9 +2491,9 @@
     "genres": [
       "もんじゃ・お好み焼き"
     ],
-    "address": null,
+    "address": "東京都中央区月島1-9-15",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 12:00〜22:00／土・日 11:30〜22:00",
     "access": null,
     "tags": [
       "竹の子",
@@ -2543,7 +2543,7 @@
       "寿司",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都台東区東上野2-2-9 川島ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -2596,9 +2596,9 @@
     "genres": [
       "カフェ"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺1-23-19",
     "phone": null,
-    "hours": null,
+    "hours": "8:00〜15:00（L.O. 14:30）／木曜定休",
     "access": null,
     "tags": [
       "alleycats",
@@ -2756,7 +2756,7 @@
       "居酒屋",
       "和食"
     ],
-    "address": null,
+    "address": "奈良県奈良市三条大路1-10-11 タカハシビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -2811,9 +2811,9 @@
       "和食",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都世田谷区三軒茶屋2-15-14 ABCビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 料理22:00・ドリンク22:30）",
     "access": null,
     "tags": [
       "和食ごしき",
@@ -2864,9 +2864,9 @@
     "genres": [
       "ステーキ"
     ],
-    "address": null,
+    "address": "東京都中央区銀座8-8-1 第7セントラルビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜15:00・17:30〜22:30／土 11:30〜15:00・17:00〜22:30／日 11:30〜15:00・17:00〜22:00",
     "access": null,
     "tags": [
       "銀座会食",
@@ -2918,9 +2918,9 @@
       "寿司",
       "居酒屋"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区野毛2-89 クラスミライ 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・木・金 17:00〜22:00（L.O. 料理21:00）／土・日・祝 15:00〜22:00（L.O. 料理21:00）／火・水曜定休",
     "access": null,
     "tags": [
       "生シラス",
@@ -2967,9 +2967,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区目黒本町1-1-21 センチュリー学芸大 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜22:00（L.O. 料理21:15、ドリンク21:30）／木曜定休",
     "access": null,
     "tags": [
       "タン",
@@ -3023,9 +3023,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "京都府京都市中京区中之町580",
     "phone": null,
-    "hours": null,
+    "hours": "火・木・金 17:00〜00:00／土・日 15:00〜00:00／月・水曜定休",
     "access": null,
     "tags": [
       "お刺身",
@@ -3077,9 +3077,9 @@
       "和食",
       "日本酒"
     ],
-    "address": null,
+    "address": "京都府京都市中京区西大黒町336-10",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金 17:00〜22:30／土・日 15:00〜22:00／水曜定休",
     "access": null,
     "tags": [
       "京都おばんざい",
@@ -3132,9 +3132,9 @@
       "日本酒",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒3-9-5 プラージュ目黒 3F",
     "phone": null,
-    "hours": null,
+    "hours": "日・祝 12:00〜14:30／ディナー 18:00〜・20:30〜（2部制・完全予約制）／不定休",
     "access": null,
     "tags": [
       "お寿司",
@@ -3239,9 +3239,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都中央区銀座6-12-15 いちご銀座612ビル 2F C",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜20:00・20:30〜22:30（完全予約制）／無休",
     "access": null,
     "tags": [],
     "visits": [
@@ -3283,9 +3283,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂2-25-15 阿久津ビル 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土・日・祝 15:00〜23:00（L.O. 料理22:00 ドリンク22:30）／定休日なし",
     "access": null,
     "tags": [
       "チャーハン",
@@ -3337,9 +3337,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区千日前2-8-3",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜01:00",
     "access": null,
     "tags": [
       "パンドラの箱",
@@ -3447,9 +3447,9 @@
       "居酒屋",
       "中華"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区難波千日前15-19 油谷西ビル 3F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜24:00（L.O. 料理23:00）／不定休",
     "access": null,
     "tags": [
       "ヒレカツ",
@@ -3553,9 +3553,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区千日前2-4-12",
     "phone": null,
-    "hours": null,
+    "hours": "15:00〜22:30",
     "access": null,
     "tags": [
       "生つくね",
@@ -3607,9 +3607,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区釣鐘町1-1-1",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:00〜14:15・17:30〜21:15／土・日・祝 11:00〜21:15／第3火曜は夜のみ休業",
     "access": null,
     "tags": [
       "中華そば辻",
@@ -3657,7 +3657,7 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "大阪府大阪市西区阿波座1-14-4 サインカンパニービル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -3710,9 +3710,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-5-10（恵比寿店）",
     "phone": null,
-    "hours": null,
+    "hours": "恵比寿店 11:00〜23:00",
     "access": null,
     "tags": [
       "荻窪",
@@ -3772,9 +3772,9 @@
       "海鮮",
       "鍋"
     ],
-    "address": null,
+    "address": "東京都品川区西五反田1-9-3 リバーライトビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:30（L.O. 料理22:00、ドリンク23:00）／土 17:00〜23:30（L.O. 料理21:30、ドリンク23:00）／日・祝定休",
     "access": null,
     "tags": [
       "飲み放題",
@@ -3824,9 +3824,9 @@
       "スペイン料理",
       "バー"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区長者町5-85 三共横浜ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・木・金 17:00〜22:00（L.O. 料理21:00 ドリンク21:45）／土・日・祝 11:30〜14:30（L.O. 料理13:30 ドリンク14:15）・17:00〜22:00（L.O. 料理21:00 ドリンク21:45）／火・水曜定休",
     "access": null,
     "tags": [
       "ビオッツァ",
@@ -3878,9 +3878,9 @@
       "イタリアン",
       "バー"
     ],
-    "address": null,
+    "address": "東京都渋谷区円山町15-6",
     "phone": null,
-    "hours": null,
+    "hours": "15:00〜23:00（L.O. 21:30）／不定休",
     "access": null,
     "tags": [
       "フレンチ",
@@ -3933,7 +3933,7 @@
       "和食",
       "鍋"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂2-20-7 渋谷妙見屋ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -3986,9 +3986,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都港区新橋4-6-7",
     "phone": null,
-    "hours": null,
+    "hours": "10:30〜15:45・17:00〜22:30（材料切れ終了あり）／無休",
     "access": null,
     "tags": [
       "えどもんど",
@@ -4035,9 +4035,9 @@
       "寿司",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都港区西麻布2-9-14 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜16:00・17:00〜01:00／水曜定休",
     "access": null,
     "tags": [
       "トロタク発祥",
@@ -4141,9 +4141,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都港区新橋2-16-1 ニュー新橋ビル B1F・2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 15:00〜23:30／土・日・祝 12:00〜23:30（2Fは全日16:00から）／奇数月の第2日曜定休",
     "access": null,
     "tags": [
       "ズワイガニ",
@@ -4193,9 +4193,9 @@
       "ダイニングバー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-18-9 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日 16:00〜00:30／土・日・祝 14:00〜00:30（L.O. 料理23:30・ドリンク00:00）",
     "access": null,
     "tags": [
       "牛タン",
@@ -4247,9 +4247,9 @@
       "フレンチ",
       "ビストロ"
     ],
-    "address": null,
+    "address": "東京都豊島区北大塚2-27-2 シューエイト北大塚 4F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜日・祝日・祝前日 18:00〜24:00（L.O. 料理23:00、ドリンク23:30）／月曜定休（月曜が祝日の場合は祝後日休み）",
     "access": null,
     "tags": [
       "ビストロ",
@@ -4297,9 +4297,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都渋谷区桜丘町3-4 渋谷サクラステージ SAKURAサイド 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00（L.O. 料理14:00、ドリンク14:30）・17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／無休",
     "access": null,
     "tags": [
       "渋谷サクラステージ",
@@ -4347,9 +4347,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "埼玉県さいたま市大宮区大門町1-19-4 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 16:00〜22:30（L.O. 22:00）／土・日・祝 12:00〜22:30（L.O. 22:00）",
     "access": null,
     "tags": [
       "大宮店",
@@ -4401,9 +4401,9 @@
       "中華",
       "バー"
     ],
-    "address": null,
+    "address": "東京都目黒区五本木2-42-3",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜22:30／日曜定休",
     "access": null,
     "tags": [
       "自家製",
@@ -4456,9 +4456,9 @@
       "和食",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都豊島区南大塚2-44-2",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:30〜23:00／日・祝 16:00〜23:00／不定休（主に日曜・月曜）",
     "access": null,
     "tags": [
       "地酒やもっと",
@@ -4510,9 +4510,9 @@
       "バー",
       "肉料理"
     ],
-    "address": null,
+    "address": "東京都渋谷区桜丘町24-8 新南平台マンション 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 11:30〜14:30（L.O. 14:00）・17:00〜23:00（L.O. 22:00）／日・祝 11:30〜14:30（L.O. 14:00）・17:00〜22:00（L.O. 21:00）／不定休",
     "access": null,
     "tags": [
       "肉バルshoutaian",
@@ -4565,9 +4565,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区中町2-38-2 サンハイツ中町 1F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜日 18:00〜22:30／月曜定休",
     "access": null,
     "tags": [
       "香箱蟹",
@@ -4675,9 +4675,9 @@
       "和食",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都港区西麻布4-11-28 麻布エンパイアマンション 2F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 18:00〜23:30／日 15:00〜23:00／月曜定休",
     "access": null,
     "tags": [
       "eureka",
@@ -4732,9 +4732,9 @@
       "和食",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺2-3-3 永和パルフェ102",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜00:00（L.O. 23:30）／水曜定休",
     "access": null,
     "tags": [
       "刺身盛り合わせ",
@@ -4783,9 +4783,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "神奈川県川崎市中原区今井南町480",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜03:00（L.O. 02:00）／日・祝 17:00〜01:00",
     "access": null,
     "tags": [
       "酒",
@@ -4838,9 +4838,9 @@
       "海鮮",
       "和食"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区岡野1-6-29 翔’s横濱 1F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金・祝前日・祝後日 18:00〜23:00／土 15:00〜23:00（L.O. 料理22:00、ドリンク22:15）／月・日・祝定休",
     "access": null,
     "tags": [
       "みかん",
@@ -4997,9 +4997,9 @@
       "もんじゃ・お好み焼き",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "東京都千代田区神田駿河台1-5-6",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜23:30／土・日・祝定休",
     "access": null,
     "tags": [
       "もんじゃ",
@@ -5047,9 +5047,9 @@
       "焼肉",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-35-11 あぜみビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜00:00／不定休（年始休業あり）",
     "access": null,
     "tags": [
       "焼肉ぼんず",
@@ -5095,9 +5095,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都品川区東大井6-1-7 ニックハイム大井町 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金・日 14:00〜23:00（L.O. 22:30）／土・祝 14:00〜21:30（L.O. 21:00）／水曜定休",
     "access": null,
     "tags": [
       "カツオ",
@@ -5200,7 +5200,7 @@
     "genres": [
       "バー"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿6-6-2",
     "phone": "03-3344-5111",
     "hours": "日～木 11:00～23:00、金・土・祝前日 11:00～24:00",
     "access": "ヒルトン東京2階 ダイニングフロアTSUNOHAZU",
@@ -5355,9 +5355,9 @@
       "定食・食堂",
       "天ぷら"
     ],
-    "address": null,
+    "address": "茨城県北茨城市大津町五浦1-131",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜14:30／水曜・木曜定休",
     "access": null,
     "tags": [
       "北茨城魚力",
@@ -5408,9 +5408,9 @@
     "genres": [
       "タイ料理"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-15-17 伊勢丹会館 4F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜22:00（L.O. 21:00）／不定休（伊勢丹百貨店に準ずる）",
     "access": null,
     "tags": [
       "タイチャーハン",
@@ -5458,9 +5458,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-25-11 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土・日・祝 12:00〜14:00（L.O. 13:30）・17:00〜23:00（ディナーL.O. 料理22:00、ドリンク22:30）／不定休",
     "access": null,
     "tags": [
       "鮨はつめ",
@@ -5510,9 +5510,9 @@
       "そば・うどん",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "沖縄県国頭郡本部町渡久地5",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜17:00（売り切れ次第閉店）／水曜定休",
     "access": null,
     "tags": [
       "じゅーしー"
@@ -5557,9 +5557,9 @@
     "genres": [
       "メキシカン"
     ],
-    "address": null,
+    "address": "沖縄県国頭郡金武町金武4244-4",
     "phone": null,
-    "hours": null,
+    "hours": "10:30〜21:00／無休",
     "access": null,
     "tags": [
       "キングタコス",
@@ -5610,9 +5610,9 @@
       "居酒屋",
       "沖縄料理"
     ],
-    "address": null,
+    "address": "沖縄県中頭郡北谷町美浜2-4-7",
     "phone": null,
-    "hours": null,
+    "hours": "17:30〜22:40／水曜定休",
     "access": null,
     "tags": [
       "北谷町沖縄料理",
@@ -5664,9 +5664,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "沖縄県那覇市牧志1-11-1 2F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／日・月曜定休",
     "access": null,
     "tags": [
       "お刺身盛り合わせ",
@@ -5717,9 +5717,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区下目黒1-1-2 七幸ビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "16:30〜22:40（L.O. 22:10）／年末年始休、不定休あり",
     "access": null,
     "tags": [
       "一心たん助",
@@ -5821,7 +5821,7 @@
       "居酒屋",
       "おでん"
     ],
-    "address": null,
+    "address": "石川県金沢市片町2-1-23",
     "phone": null,
     "hours": null,
     "access": null,
@@ -5886,9 +5886,9 @@
       "居酒屋",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "東京都台東区浅草2-4-9",
     "phone": null,
-    "hours": null,
+    "hours": "10:00〜20:00／火・水曜定休",
     "access": null,
     "tags": [
       "まぐろぶつ切り",
@@ -5932,9 +5932,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区青葉台1-28-3 エルアルカサル中目黒 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜23:00",
     "access": null,
     "tags": [
       "焼肉てっちゃん",
@@ -5985,9 +5985,9 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "福井県坂井市三国町安島64-1",
     "phone": null,
-    "hours": null,
+    "hours": "8:30〜16:30（L.O. 16:00）",
     "access": null,
     "tags": [
       "東尋坊",
@@ -6037,7 +6037,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "福井県福井市大手2-5-5 辻ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -6135,9 +6135,9 @@
       "居酒屋",
       "和食"
     ],
-    "address": null,
+    "address": "東京都目黒区東山1-5-11 ドミールフジ 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00／無休",
     "access": null,
     "tags": [
       "おばんざい",
@@ -6289,9 +6289,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区高島2-10-28 杉本ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜23:30／日曜定休",
     "access": null,
     "tags": [
       "おばんざい盛り合わせ",
@@ -6343,9 +6343,9 @@
       "居酒屋",
       "天ぷら"
     ],
-    "address": null,
+    "address": "東京都渋谷区幡ヶ谷2-8-13",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金 11:30〜13:30・17:00〜23:00／土 17:00〜22:30／月・日・祝定休",
     "access": null,
     "tags": [
       "ワカコ酒",
@@ -6410,9 +6410,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都渋谷区円山町23-8 円ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜23:30（L.O. 料理21:30、ドリンク22:30、最終入店21:30）／不定休",
     "access": null,
     "tags": [
       "お刺身盛り合わせ",
@@ -6467,9 +6467,9 @@
       "日本酒",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都港区新橋4-20-2 新橋フォーワンビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00・16:30〜22:30",
     "access": null,
     "tags": [
       "赤酢",
@@ -6569,9 +6569,9 @@
       "イタリアン",
       "バー"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区新港2-14-1",
     "phone": null,
-    "hours": null,
+    "hours": "レストランLarboard 朝食 7:00〜11:00（L.O. 10:30）／ランチ 11:30〜15:00（L.O. 14:00）／ティータイム 11:30〜17:00（L.O. 15:00）／ディナー 17:30〜22:00（L.O. 料理21:00・ドリンク21:45）／バー 17:00〜22:00（L.O. 21:45）",
     "access": null,
     "tags": [
       "larboard",
@@ -6623,9 +6623,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-13-6",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝前日 17:00〜23:00（L.O. 料理22:00）／日・祝定休",
     "access": null,
     "tags": [
       "和牛のカルパッチョ",
@@ -6673,9 +6673,9 @@
     "genres": [
       "メキシカン"
     ],
-    "address": null,
+    "address": "東京都渋谷区神南1-19-3 ハイマンテン神南ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜15:00・17:00〜22:30／土・日・祝・祝前日 11:30〜22:30",
     "access": null,
     "tags": [
       "texmexfactory",
@@ -6726,9 +6726,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒2-8-5",
     "phone": null,
-    "hours": null,
+    "hours": "16:00〜22:00（L.O. 料理21:00 ドリンク21:30）／火曜定休",
     "access": null,
     "tags": [
       "鳥よし",
@@ -6781,9 +6781,9 @@
       "中華",
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都目黒区青葉台3-9-9",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金 11:10〜14:30・17:00〜20:30（L.O. 20:30）／水・土 11:10〜14:30／日曜・祝日定休",
     "access": null,
     "tags": [
       "肉細切りソバ",
@@ -6830,9 +6830,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都世田谷区三軒茶屋2-15-14 ABCビル 111",
     "phone": null,
-    "hours": null,
+    "hours": "16:00〜22:00（L.O. 21:30）",
     "access": null,
     "tags": [
       "生牡蠣",
@@ -6884,9 +6884,9 @@
       "海鮮",
       "天ぷら"
     ],
-    "address": null,
+    "address": "東京都世田谷区三軒茶屋2-15-3",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:30〜23:30／土 17:00〜23:30／日・祝 17:00〜23:00／無休",
     "access": null,
     "tags": [
       "十四代",
@@ -6938,9 +6938,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区北幸2-6-5 GEMS横浜 6F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日 11:30〜23:00／土・日・祝 11:00〜23:00（いずれも料理L.O. 22:00）",
     "access": null,
     "tags": [
       "釜飯",
@@ -6991,9 +6991,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都台東区浅草2-7-13",
     "phone": null,
-    "hours": null,
+    "hours": "水〜日 12:00〜21:00（L.O. 20:30）／月・火定休（天候により変動あり）",
     "access": null,
     "tags": [
       "肉豆腐",
@@ -7092,9 +7092,9 @@
       "日本酒",
       "肉料理"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿4-9-9 恵比寿Kビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・祝前日・祝後日 17:00〜00:00（L.O. 料理23:00・ドリンク23:30）／金 17:00〜03:00（L.O. 02:30）／土 12:00〜03:00（L.O. 02:30）／日 12:00〜00:00（L.O. 23:00）／祝日 12:00〜00:00（L.O. 料理23:00・ドリンク23:30）／不定休",
     "access": null,
     "tags": [
       "うまえびす",
@@ -7143,9 +7143,9 @@
       "スペイン料理",
       "バー"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番2-20-19 コーラルかりゆし 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金 17:00〜01:00（L.O. 料理00:00、ドリンク00:30）／土 13:00〜01:00（L.O. 料理00:00、ドリンク00:30）／日・祝 13:00〜00:00（L.O. 料理22:30、ドリンク23:30）／水曜定休",
     "access": null,
     "tags": [
       "ピンチョス",
@@ -7194,9 +7194,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-1-3 1F",
     "phone": null,
-    "hours": null,
+    "hours": "13:00〜04:00（L.O. 料理03:00、ドリンク03:30）",
     "access": null,
     "tags": [
       "酒と焼肉ニュートミー",
@@ -7241,9 +7241,9 @@
     "genres": [
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都江東区富岡1-25-4 NICハイム八幡 203",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 22:00）／不定休",
     "access": null,
     "tags": [
       "鴨",
@@ -7294,9 +7294,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区東3-23-4 ゼネラルビル渋谷東 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝前日 17:00〜23:00（L.O. 料理22:00 ドリンク22:30）／日・祝 17:00〜22:30（L.O. 料理21:30 ドリンク22:00）",
     "access": null,
     "tags": [
       "いくら",
@@ -7348,9 +7348,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都江東区富岡1-5-15 伊藤ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 16:00〜22:45（L.O. 21:45）／土 15:00〜22:45（L.O. 21:45）／日・祝 15:00〜21:30（L.O. 21:00）／不定休",
     "access": null,
     "tags": [
       "ますらお",
@@ -7415,9 +7415,9 @@
       "海鮮",
       "天ぷら"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区南幸1-2-9 プリンス会館 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜23:30（L.O. 料理22:00、ドリンク23:00）／日曜定休（日・月連休の場合は月曜休み）",
     "access": null,
     "tags": [
       "魚寅",
@@ -7480,7 +7480,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-5-10 中目黒マンション 114",
     "phone": null,
     "hours": null,
     "access": null,
@@ -7530,9 +7530,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区宇田川町11-11 柳光ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:30（L.O. 料理22:30 ドリンク23:00）／定休日なし",
     "access": null,
     "tags": [
       "車海老",
@@ -7580,9 +7580,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-10-5 エビス会館 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜23:00（L.O. 22:30）／日曜定休",
     "access": null,
     "tags": [
       "上タン",
@@ -7634,9 +7634,9 @@
       "居酒屋",
       "バー"
     ],
-    "address": null,
+    "address": "東京都台東区上野6-4-14 JR高架下",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 15:30〜21:30／金 15:30〜21:45／土・日・祝 14:00〜20:30",
     "access": null,
     "tags": [
       "もつ焼き",
@@ -7686,9 +7686,9 @@
       "ビストロ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都世田谷区船橋1-12-14 トドロキビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 11:30〜14:00（L.O. 13:00）・18:00〜23:00（L.O. 料理21:00・ドリンク22:30）／日 11:30〜14:00（L.O. 13:00）・18:00〜21:00（L.O. 20:00）／月曜定休",
     "access": null,
     "tags": [
       "マクアケ",
@@ -7740,9 +7740,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-15-5 佐奈ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "16:00〜24:00（L.O. 23:00）／定休日なし",
     "access": null,
     "tags": [
       "赤身肉",
@@ -7791,9 +7791,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都世田谷区玉川2-21-1 二子玉川ライズ タウンフロント 7F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜21:00（最終受付20:00、L.O. 20:30）／不定休（二子玉川ライズS.C.に準ずる）",
     "access": null,
     "tags": [
       "寿司虎",
@@ -7896,9 +7896,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都港区六本木5-2-6 TKビル 3F",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜15:00（L.O. 料理14:30）・17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／年中無休",
     "access": null,
     "tags": [
       "ヒロキヤ",
@@ -7950,9 +7950,9 @@
     "genres": [
       "そば・うどん"
     ],
-    "address": null,
+    "address": "沖縄県那覇市壺屋1-5-14",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜20:00（L.O. 19:30）／定休日は公式Instagramで案内",
     "access": null,
     "tags": [
       "eibun",
@@ -8002,9 +8002,9 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "沖縄県那覇市松尾2-10-1",
     "phone": null,
-    "hours": null,
+    "hours": "8:00〜22:00（店舗により異なる、2階食堂 L.O. 20:00）／毎月第4日曜（12月は営業）・正月・旧正月・旧盆 休み（店舗により異なる）",
     "access": null,
     "tags": [
       "夜光貝",
@@ -8055,9 +8055,9 @@
       "海鮮",
       "沖縄料理"
     ],
-    "address": null,
+    "address": "沖縄県那覇市久茂地2-13-14 1F",
     "phone": null,
-    "hours": null,
+    "hours": "火・木・金 11:00〜14:00・17:00〜24:00／土・日・祝 17:00〜24:00／月・水曜定休",
     "access": null,
     "tags": [
       "沖縄料理",
@@ -8111,9 +8111,9 @@
       "居酒屋",
       "天ぷら"
     ],
-    "address": null,
+    "address": "沖縄県那覇市久茂地3-3-3",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜21:30",
     "access": null,
     "tags": [
       "ゆうなんぎい",
@@ -8181,9 +8181,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "沖縄県那覇市牧志2-17-46",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜00:00（L.O. 23:00）／年中無休",
     "access": null,
     "tags": [
       "じまんや",
@@ -8237,7 +8237,7 @@
       "イタリアン",
       "バー"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-19-4 2F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -8287,9 +8287,9 @@
     "genres": [
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー 17F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜22:00（ランチ11:30〜14:00、ティータイム14:00〜17:00、ディナー17:00〜22:00、L.O. 21:00）",
     "access": null,
     "tags": [
       "jam17dining",
@@ -8341,9 +8341,9 @@
       "居酒屋",
       "中華"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区花咲町1-40 叶家ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:00〜23:00（L.O. 22:30）／金 16:00〜23:00（L.O. 22:30）／土 14:00〜23:00（L.O. 22:30）／日・祝 14:00〜22:00（L.O. 21:30）／年末年始（12/30〜1/3）休業",
     "access": null,
     "tags": [
       "モツ鍋串",
@@ -8394,9 +8394,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒2-7-11 2F〜4F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:30〜23:00／日 17:00〜23:00／不定休",
     "access": null,
     "tags": [
       "ミノ",
@@ -8446,9 +8446,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "埼玉県さいたま市大宮区宮町1-44-1",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 17:00〜22:00（L.O. 22:00）／日・祝 17:00〜21:30（L.O. 21:30）／月曜定休、不定休あり",
     "access": null,
     "tags": [
       "カニ玉",
@@ -8499,9 +8499,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都杉並区高円寺南4-27-18 ケーアイ高円寺ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 17:00〜00:00／土・日・祝 13:00〜00:00／定休日なし",
     "access": null,
     "tags": [
       "メジナ",
@@ -8552,9 +8552,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都港区新橋3-19-6 新陽ビルディング 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土 17:00〜22:00／日・祝定休",
     "access": null,
     "tags": [
       "炭火串焼三政",
@@ -8607,9 +8607,9 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区広尾5-18-8 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・日・祝 11:00〜16:00・17:00〜00:00／金・土 11:00〜16:00・17:00〜02:00／不定休",
     "access": null,
     "tags": [
       "モモスタンドトウキョウ",
@@ -8658,9 +8658,9 @@
     "genres": [
       "カフェ"
     ],
-    "address": null,
+    "address": "東京都台東区寿3-15-6",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・金〜日 11:00〜18:00／水・木曜定休",
     "access": null,
     "tags": [
       "hatcoffee",
@@ -8710,9 +8710,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都台東区浅草1-1-6",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 16:30〜23:00／日・祝 15:30〜23:00／月曜定休",
     "access": null,
     "tags": [
       "お刺身盛り合わせ",
@@ -8763,9 +8763,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都中央区銀座4-8-13 銀座蟹睦会館ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜21:30（L.O. 21:30）／日・祝定休",
     "access": null,
     "tags": [
       "鴨焼",
@@ -8818,7 +8818,7 @@
     "genres": [
       "バー"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-12-11 Biosビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -8870,9 +8870,9 @@
       "フレンチ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都世田谷区玉川1-17-16 1F",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜15:00（L.O. 13:00）・18:00〜22:00／火曜・水曜定休",
     "access": null,
     "tags": [
       "naturam",
@@ -8922,9 +8922,9 @@
       "和食",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都世田谷区太子堂4-28-9 中村ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:00〜00:00／金 17:00〜01:00／土 16:00〜01:00／日 15:00〜00:00",
     "access": null,
     "tags": [
       "お刺身盛り合わせ",
@@ -8977,9 +8977,9 @@
       "和食",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都中野区中野5-60-2 ライオンズプラザ中野110号",
     "phone": null,
-    "hours": null,
+    "hours": "平日 17:00〜24:00／土・日・祝 15:00〜24:00（L.O. 23:30）／不定休",
     "access": null,
     "tags": [
       "角打ち割烹三才",
@@ -9139,9 +9139,9 @@
       "居酒屋",
       "バー"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番2-4-10 1F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 17:00〜23:00／土・日・祝 15:00〜23:00／定休日なし",
     "access": null,
     "tags": [
       "RALIHO",
@@ -9192,9 +9192,9 @@
     "genres": [
       "中華"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-16-1 新宿EX2ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜23:00（L.O. 22:00）／年中無休",
     "access": null,
     "tags": [
       "麻婆豆腐",
@@ -9248,7 +9248,7 @@
     ],
     "address": "東京都渋谷区桜丘町1-4 渋谷サクラステージ SHIBUYAサイド 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜15:00（L.O. 14:30）・17:00〜23:00（L.O. フード22:00 ドリンク22:30）／土 16:00〜23:00（L.O. フード22:00 ドリンク22:30）／日・祝 15:00〜22:00（L.O. フード21:00 ドリンク21:30）",
     "access": null,
     "tags": [
       "目黒バルぴんちょ",
@@ -9300,9 +9300,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-3-5 アルス恵比寿メイクス 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜22:00（L.O. 21:30）／日・祝定休",
     "access": null,
     "tags": [
       "まくらとよかつ",
@@ -9350,9 +9350,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都港区西麻布4-2-2 Barbizon92 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:30（L.O. 23:00）／不定休",
     "access": null,
     "tags": [
       "けんしろう",
@@ -9401,9 +9401,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都北区東十条2-6-1",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜22:00／火・水曜定休",
     "access": null,
     "tags": [
       "きたなシュラン",
@@ -9452,7 +9452,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都世田谷区下馬1-17-8",
     "phone": null,
     "hours": null,
     "access": null,
@@ -9503,9 +9503,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都目黒区八雲1-8-9 エルミタージェ八雲 1F",
     "phone": null,
-    "hours": null,
+    "hours": "火・木〜日 11:30〜14:00（L.O. 13:30）・17:00〜22:00（L.O. 21:00）／水 17:00〜22:00（L.O. 21:00）／月曜定休",
     "access": null,
     "tags": [
       "ホタテの磯辺焼き",
@@ -9556,9 +9556,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区円山町1-3 猪鼻ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝 17:00〜23:00／土・日 16:00〜23:00（L.O. 料理22:00 ドリンク22:30）／不定休",
     "access": null,
     "tags": [
       "igorcosy渋谷本店",
@@ -9663,9 +9663,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "北海道小樽市花園1-7-16",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜22:00（L.O. 21:30）／日曜定休",
     "access": null,
     "tags": [
       "伊志井"
@@ -9711,9 +9711,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南3条西3 都ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜00:00（L.O. 23:00）／日・祝 17:00〜23:00（L.O. 22:00）／年末年始休み",
     "access": null,
     "tags": [
       "毛ガニ",
@@ -9824,9 +9824,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南2条西1-6-1 第3広和ビル 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜00:00／日曜・第3月曜定休",
     "access": null,
     "tags": [
       "話食屋ひろ志",
@@ -9878,9 +9878,9 @@
       "居酒屋",
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-10-8 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 18:00〜02:00／土 17:00〜02:00／祝 18:00〜00:00／日曜定休",
     "access": null,
     "tags": [
       "もつ焼き大膳",
@@ -9931,9 +9931,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都台東区上野6-10-7 アメ横プラザ",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 12:00〜19:30／日 12:00〜20:00",
     "access": null,
     "tags": [
       "魚草",
@@ -10036,9 +10036,9 @@
       "ベトナム料理",
       "フレンチ"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-4-15 恵比寿銀座クロスビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:00〜15:00（L.O. 料理14:00）・17:00〜22:30（L.O. 料理21:30 ドリンク22:00）／土 11:00〜16:00（L.O. 料理15:00 ドリンク15:30）・17:00〜22:30（L.O. 料理21:30 ドリンク22:00）／日・祝 11:00〜16:00（L.O. 料理15:00 ドリンク15:30）・17:00〜22:00（L.O. 料理21:00 ドリンク21:30）／不定休、12/31〜1/3休",
     "access": null,
     "tags": [
       "ベトナム料理",
@@ -10089,9 +10089,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区野毛町2-80",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金 17:00〜21:30／土 15:30〜20:30／月・日・祝定休",
     "access": null,
     "tags": [
       "やきとり",
@@ -10142,9 +10142,9 @@
       "カレー",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区難波3-1-34",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜19:35／月曜定休",
     "access": null,
     "tags": [
       "自由軒難波本店",
@@ -10191,7 +10191,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "大阪府大阪市北区天神橋4-11-2",
     "phone": null,
     "hours": null,
     "access": null,
@@ -10245,9 +10245,9 @@
     "genres": [
       "もんじゃ・お好み焼き"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区難波1-7-16",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜22:00／月曜・元日休",
     "access": null,
     "tags": [
       "味乃家",
@@ -10294,9 +10294,9 @@
     "genres": [
       "ステーキ"
     ],
-    "address": null,
+    "address": "兵庫県神戸市中央区下山手通3-1-9 コスモビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜15:30（L.O. 料理14:00）・17:00〜23:00（L.O. 料理21:00）／無休",
     "access": null,
     "tags": [
       "神戸牛",
@@ -10347,9 +10347,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都西東京市南町3-1-13",
     "phone": null,
-    "hours": null,
+    "hours": "16:00〜23:00",
     "access": null,
     "tags": [
       "お刺身盛り合わせ",
@@ -10454,9 +10454,9 @@
     "genres": [
       "フレンチ"
     ],
-    "address": null,
+    "address": "東京都品川区上大崎3-4-9 SEIWAビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 料理22:00、ドリンク22:30）",
     "access": null,
     "tags": [
       "ラメゾンダミ",
@@ -10510,9 +10510,9 @@
     "genres": [
       "中華"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区山下町138",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜21:30／土・日・祝 11:00〜21:30／定休日なし",
     "access": null,
     "tags": [
       "京華樓",
@@ -10562,9 +10562,9 @@
       "イタリアン",
       "ワイン"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区みなとみらい3-3-3 三井ガーデンホテル横浜みなとみらいプレミア 20F",
     "phone": null,
-    "hours": null,
+    "hours": "朝食 7:00〜10:30（最終入店10:00）／ランチ 12:00〜15:00（最終入店14:00）／カフェ 14:00〜16:30（最終入店16:00）／ディナー 17:30〜22:00（L.O. コース20:00 ドリンク21:30）",
     "access": null,
     "tags": [
       "三井ガーデンホテルみなとみらいプレミア",
@@ -10612,9 +10612,9 @@
       "海鮮",
       "そば・うどん"
     ],
-    "address": null,
+    "address": "神奈川県川崎市川崎区駅前本町3-3 ムラタヤビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝 11:00〜24:00（L.O. 23:30）／日 11:00〜24:00（L.O. 23:00）／1/1〜1/3休",
     "access": null,
     "tags": [
       "北前そば高田屋",
@@ -10666,9 +10666,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-2-16 第1オスカービル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜04:00（L.O. 料理03:00・ドリンク03:30）／無休",
     "access": null,
     "tags": [
       "極串コース"
@@ -10711,9 +10711,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都文京区水道2-4-4",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:30／土 17:00〜23:00／日曜定休",
     "access": null,
     "tags": [
       "なめろう",
@@ -10873,9 +10873,9 @@
     "genres": [
       "タイ料理"
     ],
-    "address": null,
+    "address": "東京都渋谷区宇田川町15-1 渋谷PARCO 4F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜22:30（L.O. 21:30）",
     "access": null,
     "tags": [
       "chompoo",
@@ -11031,9 +11031,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "埼玉県さいたま市大宮区仲町1-50 福田ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 16:00〜23:00（L.O. 22:30）／土・祝 14:00〜23:00（L.O. 22:30）／日 14:00〜23:00（L.O. 22:00）／正月・盆休み",
     "access": null,
     "tags": [
       "刺身盛り合わせ",
@@ -11084,7 +11084,7 @@
       "焼鳥",
       "バー"
     ],
-    "address": null,
+    "address": "東京都渋谷区神南1-20-8 Parkway terrace 10F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -11128,9 +11128,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都渋谷区渋谷3-21-3 渋谷ストリーム 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 12:00〜14:30（L.O. 14:00）・17:00〜23:00（L.O. 料理22:00 ドリンク22:30）／土・祝 12:00〜23:00（L.O. 料理22:00 ドリンク22:30）／日 12:00〜22:00（L.O. 料理21:00 ドリンク21:30）",
     "access": null,
     "tags": [
       "渋谷ビーフキッチン",
@@ -11176,9 +11176,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区野毛町1-37-1",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・日 14:00〜23:00／金・土 14:00〜23:30／12/31〜1/1休",
     "access": null,
     "tags": [
       "牡蠣",
@@ -11227,7 +11227,7 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区野毛町2-76",
     "phone": null,
     "hours": null,
     "access": null,
@@ -11274,7 +11274,7 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都杉並区高円寺北3-17-3 プラザ高円寺 B1A",
     "phone": null,
     "hours": null,
     "access": null,
@@ -11322,9 +11322,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-7-8 ニューライフ恵比寿 203",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:30（L.O. 23:00）／不定休",
     "access": null,
     "tags": [
       "恵比寿美星",
@@ -11373,9 +11373,9 @@
       "ビストロ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-3-20 Nakameguro Hillz 2F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 料理22:00 ドリンク22:30）／月曜定休、ほか月に数日の不定休",
     "access": null,
     "tags": [
       "ローストビーフ",
@@ -11423,9 +11423,9 @@
       "焼肉",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺2-6-11",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土・日・祝 12:00〜23:00（L.O. 料理22:00・ドリンク22:30）",
     "access": null,
     "tags": [
       "おおにし",
@@ -11477,9 +11477,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都世田谷区北沢2-34-8 KMビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:30（L.O. 23:00）",
     "access": null,
     "tags": [
       "胡麻かんぱち",
@@ -11531,9 +11531,9 @@
       "フレンチ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区広尾1-4-10 鴻貴ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜23:00（最終入店20:00）／日曜定休",
     "access": null,
     "tags": [
       "regulier",
@@ -11579,9 +11579,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺2-12-21 香村ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜24:00／土 15:00〜24:00／日・祝 15:00〜23:30",
     "access": null,
     "tags": [
       "前菜盛り合わせ",
@@ -11688,9 +11688,9 @@
       "海鮮",
       "天ぷら"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区新山下1-5-9",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜23:00／不定休",
     "access": null,
     "tags": [
       "アジ釣り",
@@ -11745,9 +11745,9 @@
       "海鮮",
       "バー"
     ],
-    "address": null,
+    "address": "東京都渋谷区円山町14-2 福富ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜23:30／不定休",
     "access": null,
     "tags": [
       "spiral",
@@ -11797,9 +11797,9 @@
     "genres": [
       "中華"
     ],
-    "address": null,
+    "address": "神奈川県横浜市中区山下町190",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜22:00（L.O. 21:30）／土・日・祝 11:00〜22:00（L.O. 21:30）／無休",
     "access": null,
     "tags": [
       "景徳鎮",
@@ -11850,9 +11850,9 @@
       "ビストロ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都港区南青山4-16-3 南青山コトリビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:30〜22:30（L.O. 20:30）／土・日・祝 12:00〜14:30（L.O. 12:30）・17:00〜22:30（L.O. 20:30）／不定休",
     "access": null,
     "tags": [
       "ラス",
@@ -11898,9 +11898,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂2-29-18 清水ビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜15:00（L.O. 14:00）・17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／不定休",
     "access": null,
     "tags": [
       "森田シェフ",
@@ -12005,9 +12005,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-8-3",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝前日 17:00〜23:00（L.O. 22:15）／日・祝 17:00〜22:00（L.O. 21:00）／年末休み",
     "access": null,
     "tags": [
       "魚三四味家",
@@ -12059,9 +12059,9 @@
       "居酒屋",
       "そば・うどん"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-8-9 京城ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜15:00・17:00〜23:00（L.O. 料理22:00 ドリンク22:30）／土 16:00〜23:00（L.O. 22:00）／祝 12:00〜23:00（L.O. 22:00）／日曜定休",
     "access": null,
     "tags": [
       "イチカバチカ",
@@ -12114,9 +12114,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-22-48 キャッスルマンション西新宿101",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日 17:00〜23:00（L.O. 22:00）／土・日・祝 16:00〜23:00（L.O. 22:00）／不定休",
     "access": null,
     "tags": [
       "ふりそで",
@@ -12171,9 +12171,9 @@
       "和食",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都世田谷区太子堂2-22-9 中野ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜00:00（L.O. 23:00）／土 15:00〜00:00（L.O. 23:00）／日 15:00〜23:00（L.O. 22:00）／不定休",
     "access": null,
     "tags": [
       "おばんざい盛り合わせ",
@@ -12234,7 +12234,7 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-7-5",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12283,9 +12283,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都北区赤羽1-53-5 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜24:00／土 14:00〜24:00／日曜定休",
     "access": null,
     "tags": [
       "お刺し身盛り合わせ",
@@ -12334,7 +12334,7 @@
       "焼鳥",
       "鍋"
     ],
-    "address": null,
+    "address": "東京都北区赤羽1-12-1",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12385,7 +12385,7 @@
     "genres": [
       "バー"
     ],
-    "address": null,
+    "address": "沖縄県石垣市石垣264-2",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12439,9 +12439,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "沖縄県石垣市字大川197-1",
     "phone": null,
-    "hours": null,
+    "hours": "16:30〜23:00",
     "access": null,
     "tags": [
       "ひとし石敢當店",
@@ -12492,7 +12492,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都北区赤羽1-3-8",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12544,9 +12544,9 @@
       "居酒屋",
       "おでん"
     ],
-    "address": null,
+    "address": "東京都北区赤羽1-22-8",
     "phone": null,
-    "hours": null,
+    "hours": "火・木・金 10:30〜14:30・16:30〜20:30／土・日 10:30〜20:30／月・水曜定休",
     "access": null,
     "tags": [
       "おでん",
@@ -12594,9 +12594,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "大阪府大阪市中央区千日前2-3-24 久富千日プラザ 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 18:00〜23:00（L.O. 22:30）／金 18:00〜23:30（L.O. 23:00）／土 15:00〜23:30（L.O. 23:00）／日・祝 15:00〜23:00（L.O. 22:30）／不定休",
     "access": null,
     "tags": [
       "なめろう",
@@ -12647,9 +12647,9 @@
     "genres": [
       "バー"
     ],
-    "address": null,
+    "address": "京都府京都市北区衣笠鏡石町44-1",
     "phone": null,
-    "hours": null,
+    "hours": "TENJIN ザ バー 17:30〜24:00（L.O. フード23:00・ドリンク23:30）",
     "access": null,
     "tags": [
       "rokukyoto",
@@ -12701,7 +12701,7 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "京都府京都市中京区石屋町115 辻田ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12753,7 +12753,7 @@
       "和食",
       "日本酒"
     ],
-    "address": null,
+    "address": "京都府京都市中京区河原町通四条上ル米屋町388 2F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -12856,9 +12856,9 @@
     "genres": [
       "和食"
     ],
-    "address": null,
+    "address": "京都府京都市下京区木屋町通五条上ル下材木町451",
     "phone": null,
-    "hours": null,
+    "hours": "12:00〜14:00（L.O.）・17:00〜21:30（L.O. 20:00）／不定休",
     "access": null,
     "tags": [
       "鴨川納涼床",
@@ -13010,7 +13010,7 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都港区赤坂3-21-8 高和赤坂ビル B1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -13064,9 +13064,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "宮崎県宮崎市橘通西3-6-7",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝 17:00〜22:00（L.O. 21:00）／日曜定休（日曜が祝日の場合は翌月曜休、月1回日・月連休あり）",
     "access": null,
     "tags": [
       "宮崎地鶏",
@@ -13113,9 +13113,9 @@
       "ラーメン",
       "中華"
     ],
-    "address": null,
+    "address": "熊本県熊本市西区田崎2-1-4",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜15:00・18:00〜21:30",
     "access": null,
     "tags": [
       "二刀流",
@@ -13163,9 +13163,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "熊本県熊本市中央区新市街3-11 ロゼ花畑1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:30〜23:00（L.O. 22:30）／金・土 17:30〜00:00（L.O. 23:30）／日曜定休（月曜が祝日の場合は日曜営業、翌月曜休み）",
     "access": null,
     "tags": [
       "馬刺し",
@@ -13217,9 +13217,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "熊本県熊本市中央区新市街3-12 ヴィラキムラビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・日・祝 17:00〜22:00（L.O. 21:30）／金・土・祝前日 17:00〜23:00（L.O. 22:30）／不定休",
     "access": null,
     "tags": [
       "鶫",
@@ -13272,9 +13272,9 @@
     "genres": [
       "ハンバーガー"
     ],
-    "address": null,
+    "address": "長崎県佐世保市島瀬町9-7",
     "phone": null,
-    "hours": null,
+    "hours": "10:00〜20:00（L.O. 19:30）／不定休",
     "access": null,
     "tags": [
       "佐世保バーガー",
@@ -13322,9 +13322,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "長崎県佐世保市下京町4-4",
     "phone": null,
-    "hours": null,
+    "hours": "11:30〜23:00（L.O. 料理22:00頃、ドリンク22:30頃）／水曜は17:00から営業／12/31・1/1休み",
     "access": null,
     "tags": [
       "ささいずみ",
@@ -13376,9 +13376,9 @@
       "居酒屋",
       "焼鳥"
     ],
-    "address": null,
+    "address": "長崎県佐世保市本島町4-3",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00／日曜定休",
     "access": null,
     "tags": [
       "鳥刺し",
@@ -13477,9 +13477,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都千代田区神田司町2-15-2",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜13:30・17:00〜22:00／土 17:00〜21:30／日・祝定休",
     "access": null,
     "tags": [
       "吉田類",
@@ -13577,9 +13577,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-9-2 AIビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 22:00）",
     "access": null,
     "tags": [
       "岩牡蠣",
@@ -13631,9 +13631,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-10-14 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土・日・祝 15:00〜23:00（L.O. 料理・ドリンク22:00）／定休日なし",
     "access": null,
     "tags": [
       "俺の魚を食ってみろ",
@@ -13683,9 +13683,9 @@
       "鍋",
       "中華"
     ],
-    "address": null,
+    "address": "東京都新宿区歌舞伎町1-21-1 第二東亜会館ビル 6F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜07:00（L.O. 06:30）／無休",
     "access": null,
     "tags": [
       "火鍋"
@@ -13782,9 +13782,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-9-13 ステージファースト恵比寿 1・2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 13:00〜23:00／土・日・祝 12:00〜23:00（L.O. 料理22:00 ドリンク22:30）／12/31〜1/3休み",
     "access": null,
     "tags": [
       "串カツ",
@@ -13836,9 +13836,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒3-9-5 プラージュメグロ 1F",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜05:00（L.O. 料理04:00 ドリンク04:30）／不定休",
     "access": null,
     "tags": [
       "浜焼き鯖",
@@ -13888,7 +13888,7 @@
       "居酒屋",
       "おでん"
     ],
-    "address": null,
+    "address": "静岡県静岡市葵区常磐町2-3-11",
     "phone": null,
     "hours": null,
     "access": null,
@@ -13943,9 +13943,9 @@
       "海鮮",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都港区虎ノ門1-17-1 虎ノ門ヒルズ ビジネスタワー 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜23:00（L.O. 料理22:00、ドリンク22:30。平日ランチは「GOOD LUCK CURRY」の間借り営業）／土 12:00〜23:00（L.O. 料理22:00、ドリンク22:30）／祝 12:00〜23:00（L.O. 料理22:00、ドリンク23:00）／ディナーは16:00〜／日曜定休",
     "access": null,
     "tags": [
       "渚のアフタヌーンティー",
@@ -13996,9 +13996,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南4条西3 第2グリーンビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝 17:00〜02:00／日曜定休",
     "access": null,
     "tags": [
       "ちょこっと寿し",
@@ -14047,9 +14047,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南7条西4-2-6 LC拾壱番館 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 11:00〜14:30・18:00〜03:00／金・土 11:00〜14:30・18:00〜04:00／日 11:00〜14:30・18:00〜00:30（L.O. 閉店30分前）／定休日なし",
     "access": null,
     "tags": [
       "雪風",
@@ -14099,9 +14099,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南3条西5-36-1 F・DRESS 五番街ビル 7F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜24:00（L.O. 23:00、ランチL.O. 15:00）／不定休",
     "access": null,
     "tags": [
       "さかなとお酒うぉんたな",
@@ -14154,9 +14154,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南3条西3-3-1 サンスリービル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 18:00〜01:00（L.O. 料理00:00、ドリンク00:30）／日 15:00〜23:00（L.O. 料理22:00、ドリンク22:30）／不定休",
     "access": null,
     "tags": [
       "つぶ貝刺し",
@@ -14208,7 +14208,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南3条西1-2-1 チトセビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -14260,9 +14260,9 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "北海道札幌市中央区南3条東2丁目 二条市場角地",
     "phone": null,
-    "hours": null,
+    "hours": "月・火・木・金・土 7:30〜15:30（L.O. 15:00）・17:00〜21:00（L.O. 20:30）／日・祝 7:30〜15:30（L.O. 15:00）／水曜定休",
     "access": null,
     "tags": [
       "二条市場大磯",
@@ -14314,9 +14314,9 @@
       "バー",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都台東区上野2-9-5",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 12:00〜22:30（L.O. 21:45）／金 17:00〜23:00（L.O. 22:00）／土・祝前日 12:00〜23:00（L.O. 22:00）／日・祝 12:00〜22:00（L.O. 21:00）",
     "access": null,
     "tags": [
       "ながおか屋",
@@ -14367,9 +14367,9 @@
     "genres": [
       "フレンチ"
     ],
-    "address": null,
+    "address": "東京都港区海岸1-15-5",
     "phone": null,
-    "hours": null,
+    "hours": "火〜日 11:30〜15:00（L.O. 14:00）・17:30〜22:00（L.O. 20:00）／月曜定休（祝日の場合は翌日）、年末年始休み",
     "access": null,
     "tags": [
       "ツキシュールラメール",
@@ -14414,9 +14414,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-20-5 エーワンビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 22:00）",
     "access": null,
     "tags": [],
     "visits": [
@@ -14460,9 +14460,9 @@
       "海鮮",
       "ビストロ"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-7-13 ホワイトウエル鷹番 1F",
     "phone": null,
-    "hours": null,
+    "hours": "火〜金・祝前日 18:00〜00:00／土・日・祝 15:00〜00:00／祝後日 17:00〜00:00（いずれもL.O. 料理23:00、ドリンク23:30）／月曜定休（祝日・祝前日の場合は営業）",
     "access": null,
     "tags": [
       "ガーリックトースト",
@@ -14512,7 +14512,7 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都世田谷区北沢2-14-5 イスズビル 1F AB号",
     "phone": null,
     "hours": null,
     "access": null,
@@ -14564,9 +14564,9 @@
       "居酒屋",
       "中華"
     ],
-    "address": null,
+    "address": "東京都世田谷区北沢3-30-2 1F",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜23:30（L.O. 料理22:30）／火曜定休",
     "access": null,
     "tags": [
       "餃子",
@@ -14665,7 +14665,7 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都目黒区五本木2-15-12 ウオツネビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -14718,7 +14718,7 @@
     "genres": [
       "鍋"
     ],
-    "address": null,
+    "address": "東京都渋谷区渋谷1-8-10 2F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -14767,9 +14767,9 @@
       "居酒屋",
       "鍋"
     ],
-    "address": null,
+    "address": "東京都中央区銀座西2-2 銀座インズ2 B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日 14:00〜23:00／土・日・祝 13:00〜23:00／定休日なし",
     "access": null,
     "tags": [
       "ハタハタ",
@@ -14820,7 +14820,7 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒2-18-12 林ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -14891,9 +14891,9 @@
       "居酒屋",
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂1-10-1 B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・日・祝 17:00〜00:00／金・土 17:00〜02:00",
     "access": null,
     "tags": [
       "tezuka",
@@ -14946,9 +14946,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒2-44-24 COMS中目黒1 2F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜22:30（最終入店20:30）／不定休",
     "access": null,
     "tags": [
       "くま君",
@@ -14998,7 +14998,7 @@
       "寿司",
       "和食"
     ],
-    "address": null,
+    "address": "東京都港区海岸2-7-104",
     "phone": null,
     "hours": null,
     "access": null,
@@ -15156,9 +15156,9 @@
       "スペイン料理",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都目黒区東山1-6-13 リテーラ中目黒 102",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00（L.O. 料理21:30）／土・日・祝 12:00〜15:00（L.O. 料理13:00）・17:00〜23:00（L.O. 料理21:30）／不定休",
     "access": null,
     "tags": [
       "pablo",
@@ -15210,9 +15210,9 @@
       "フレンチ",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都渋谷区渋谷2-8-4 東和青山ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 11:30〜14:30（L.O. 14:00）・18:00〜23:00（L.O. 22:00）／日曜・祝日定休",
     "access": null,
     "tags": [
       "boucherie",
@@ -15319,9 +15319,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂1-19-6 道玄坂OKビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:30〜23:30",
     "access": null,
     "tags": [
       "生搾りグレープフルーツサワー",
@@ -15373,9 +15373,9 @@
       "居酒屋",
       "バー"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂1-13-5 MSTビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:00〜23:00（L.O. 料理22:00 ドリンク22:30）／金・祝前日 17:00〜23:30（L.O. 料理22:30 ドリンク23:00）／土 16:00〜23:30（L.O. 料理22:30 ドリンク23:00）／日・祝 16:00〜23:00（L.O. 料理22:00 ドリンク22:30）／定休日なし",
     "access": null,
     "tags": [
       "鳥どシ",
@@ -15533,7 +15533,7 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒3-6-4",
     "phone": null,
     "hours": null,
     "access": null,
@@ -15583,9 +15583,9 @@
       "ビストロ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-8-2 恵比寿ウエストパレスビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金・祝前日・祝後日 18:00〜00:00／土・日・祝 17:30〜00:00（L.O. 料理22:30 ドリンク23:30）",
     "access": null,
     "tags": [
       "ココット飯",
@@ -15638,7 +15638,7 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区渋谷1-12-7 CR-VITE 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -15689,9 +15689,9 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-1-2 2F",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜01:00（L.O. 料理23:30・ドリンク00:30）／不定休",
     "access": null,
     "tags": [
       "barbin",
@@ -15738,9 +15738,9 @@
       "ワイン",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区中目黒1-10-23 リバーサイドテラス 103",
     "phone": null,
-    "hours": null,
+    "hours": "金〜日 11:30〜15:00（最終入店13:00）／水〜土 18:00〜23:00（最終入店21:00）／日 18:00〜22:00（最終入店20:00）／月・火曜定休（月曜が祝日の場合は営業し火・水曜休）",
     "access": null,
     "tags": [
       "restaurantre:",
@@ -15790,9 +15790,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都千代田区有楽町1-1-2 東京ミッドタウン日比谷 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 15:00〜22:00（L.O. 21:00）／土・日・祝 12:00〜22:00（L.O. 21:00）／不定休（施設に準ずる）",
     "access": null,
     "tags": [
       "豚肉のアタリメ",
@@ -15948,9 +15948,9 @@
       "寿司",
       "おでん"
     ],
-    "address": null,
+    "address": "東京都千代田区丸の内3-7-3",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 16:00〜23:00／土・日・祝 15:00〜23:00／無休",
     "access": null,
     "tags": [
       "おでん",
@@ -16002,9 +16002,9 @@
       "イタリアン",
       "ビストロ"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-11-5 GEMS恵比寿 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 17:00〜23:30（L.O. 22:30）／日曜定休（月曜が祝日の場合は日曜営業）",
     "access": null,
     "tags": [
       "カルネジーオイースト",
@@ -16056,9 +16056,9 @@
       "フレンチ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都港区新橋3-15-1",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜00:00（L.O. 23:00）／日曜・祝日定休",
     "access": null,
     "tags": [
       "牛ランプステーキ",
@@ -16109,9 +16109,9 @@
       "居酒屋",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西1-3-2 恵比寿テラスビル 1-B",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝前日 17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／日・祝 17:00〜22:30（L.O. 料理21:30、ドリンク22:00）",
     "access": null,
     "tags": [
       "うにといくらの土鍋ご飯",
@@ -16162,9 +16162,9 @@
     "genres": [
       "海鮮"
     ],
-    "address": null,
+    "address": "石川県金沢市本町1-3-33",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土・祝 18:00〜23:00（L.O. 22:30）／日曜定休（月曜が祝日の場合は月曜休み）",
     "access": null,
     "tags": [
       "香箱蟹",
@@ -16215,9 +16215,9 @@
       "居酒屋",
       "寿司"
     ],
-    "address": null,
+    "address": "大阪府大阪市北区梅田3-1-3 ルクア B2F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜23:00",
     "access": null,
     "tags": [
       "刺身盛り合わせ",
@@ -16265,9 +16265,9 @@
     "genres": [
       "寿司"
     ],
-    "address": null,
+    "address": "東京都渋谷区神宮前5-1-6 イルパラッツィーノ表参道 1F",
     "phone": null,
-    "hours": null,
+    "hours": "10:30〜22:30（最終入店 21:30、L.O. 22:00）／不定休",
     "access": null,
     "tags": [
       "本マグロ",
@@ -16320,7 +16320,7 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-6-3 ISビル 5F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -16369,9 +16369,9 @@
       "バー",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-14-22 10F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 15:00〜23:00（L.O. 22:30）／土・日・祝 14:00〜22:30（L.O. 22:00）／1月1日のみ休業",
     "access": null,
     "tags": [
       "作",
@@ -16530,7 +16530,7 @@
       "カフェ",
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-22-19 プライムメゾン 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -16584,9 +16584,9 @@
       "海鮮",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都世田谷区太子堂4-23-11 GEMS三軒茶屋 B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:00〜23:00／金・祝前日 17:00〜24:00／土 12:00〜24:00／日 12:00〜23:00／不定休",
     "access": null,
     "tags": [
       "サンチャモニカ",
@@ -16635,7 +16635,7 @@
     "genres": [
       "もんじゃ・お好み焼き"
     ],
-    "address": null,
+    "address": "東京都港区新橋4-19-10 タカソビル 1F-B",
     "phone": null,
     "hours": null,
     "access": null,
@@ -16781,9 +16781,9 @@
     "genres": [
       "洋食"
     ],
-    "address": null,
+    "address": "神奈川県横浜市西区みなとみらい3-5-1 MARK IS みなとみらい 4F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木・祝後日 11:00〜15:30（L.O. 14:30）・17:00〜23:00（L.O. 料理21:30、ドリンク22:00）／金・祝前日 11:00〜15:30・17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／土 11:00〜23:00（L.O. 料理22:00、ドリンク22:30）／日・祝 11:00〜23:00（L.O. 料理21:30、ドリンク22:00）／不定休（施設に準ずる）",
     "access": null,
     "tags": [
       "白いオムライス",
@@ -16831,9 +16831,9 @@
     "genres": [
       "ダイニングバー"
     ],
-    "address": null,
+    "address": "東京都台東区上野2-1-9 VOLT上野広小路 6F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00（L.O. 22:00）／土・日・祝 16:00〜23:00（L.O. 22:00）／不定休",
     "access": null,
     "tags": [
       "自家製ソーセージ",
@@ -16885,9 +16885,9 @@
       "海鮮",
       "おでん"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒1-4-3 エクセル中目黒 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜00:00／土 16:00〜00:00／日 16:00〜23:00／不定休",
     "access": null,
     "tags": [
       "魚魚郎",
@@ -16939,7 +16939,7 @@
       "もんじゃ・お好み焼き",
       "タイ料理"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿4-4-14 イナビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -17004,7 +17004,7 @@
     "genres": [
       "定食・食堂"
     ],
-    "address": null,
+    "address": "東京都目黒区下目黒1-8-1",
     "phone": null,
     "hours": null,
     "access": null,
@@ -17054,7 +17054,7 @@
       "居酒屋",
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-7-13 2F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -17107,9 +17107,9 @@
       "焼鳥",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都世田谷区三軒茶屋1-36-6 三軒茶屋ラビ B1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜00:00（L.O. 料理23:00、ドリンク23:30）／不定休",
     "access": null,
     "tags": [
       "パルミジャーノつくね",
@@ -17157,9 +17157,9 @@
       "バー",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都目黒区祐天寺1-22-6 中村ビル 3F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜土 19:00〜03:00（02:00時点で客がいなければ閉店）／日・祝 19:00〜24:00／フードL.O. 23:00（深夜は軽食のみ）",
     "access": null,
     "tags": [
       "燻製盛り合わせ",
@@ -17203,9 +17203,9 @@
       "バー",
       "イタリアン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿2-11-6",
     "phone": null,
-    "hours": null,
+    "hours": "18:00〜03:00／無休（大晦日・年始は休業）",
     "access": null,
     "tags": [
       "恵比寿",
@@ -17271,9 +17271,9 @@
       "海鮮",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南2-1-4 ジョワレ恵比寿 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜01:00（L.O. 料理00:00、ドリンク00:30）／土 16:00〜01:00（L.O. 料理00:00、ドリンク00:30）／日・祝 16:00〜00:00（L.O. 料理23:00、ドリンク23:30）",
     "access": null,
     "tags": [
       "ハガツオ",
@@ -17483,7 +17483,7 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-8-15 長屋ビル 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -17533,9 +17533,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都世田谷区南烏山6-29-13 G2キャビン 1F",
     "phone": null,
-    "hours": null,
+    "hours": "17:00〜23:00（L.O. 料理22:00、ドリンク22:30）／水曜定休（月2回木曜も休み）",
     "access": null,
     "tags": [
       "チーズのパイ皮包み焼き",
@@ -17587,7 +17587,7 @@
     ],
     "address": "東京都世田谷区南烏山5-18-19 多胡ビル102",
     "phone": null,
-    "hours": null,
+    "hours": "17:30〜00:00（L.O. 22:30）／日曜定休",
     "access": null,
     "tags": [
       "オムレツ",
@@ -17919,9 +17919,9 @@
       "居酒屋",
       "天ぷら"
     ],
-    "address": null,
+    "address": "東京都渋谷区道玄坂2-9-10 松本ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 15:00〜03:00／金・土・祝前日 15:00〜05:00／日・祝 15:00〜23:30／元日休",
     "access": null,
     "tags": [
       "すき焼き",
@@ -17970,9 +17970,9 @@
       "天ぷら",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区鷹番3-3-19 YK2ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜00:00／土 15:00〜00:00／日・祝 15:00〜23:00（月曜以外の祝日と祝前日の日曜は00:00まで）",
     "access": null,
     "tags": [
       "おばんざい",
@@ -18025,7 +18025,7 @@
       "ビストロ",
       "ワイン"
     ],
-    "address": null,
+    "address": "東京都渋谷区宇田川町42-15 中島ビル B1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -18075,9 +18075,9 @@
       "バー",
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都中央区日本橋室町1-5-5 COREDO室町3 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 11:30〜14:00（L.O. 13:30）・17:00〜23:00／土・日・祝 11:00〜23:00（ディナー・土日祝 L.O. 料理22:00、ドリンク22:30）／年中無休",
     "access": null,
     "tags": [
       "三越前",
@@ -18127,9 +18127,9 @@
       "ビストロ",
       "フレンチ"
     ],
-    "address": null,
+    "address": "東京都目黒区上目黒2-47-11",
     "phone": null,
-    "hours": null,
+    "hours": "火〜木 18:00〜23:00／金・祝・祝前日 17:30〜23:00／土・日 12:00〜15:00（L.O. 14:00）・17:30〜23:00／ディナー最終入店21:30／月曜定休（祝日の場合は翌日）",
     "access": null,
     "tags": [
       "中目黒",
@@ -18287,9 +18287,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "栃木県宇都宮市池上町4-21",
     "phone": null,
-    "hours": null,
+    "hours": "月・木 17:30〜23:00／火・水・金・土 17:00〜23:00（L.O. 料理22:30）／日曜・祝日定休",
     "access": null,
     "tags": [
       "いわしや",
@@ -18691,9 +18691,9 @@
       "焼鳥",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都目黒区青葉台1-20-2 1F",
     "phone": null,
-    "hours": null,
+    "hours": "10:00〜19:00（角打ち 平日 15:00〜18:30、土・日 12:00〜18:30、L.O. 18:00）／火曜・祝日・お盆・年末年始定休",
     "access": null,
     "tags": [
       "七ロ万",
@@ -18889,7 +18889,7 @@
       "和食",
       "海鮮"
     ],
-    "address": null,
+    "address": "島根県松江市玉湯町玉造1042",
     "phone": null,
     "hours": null,
     "access": null,
@@ -18998,9 +18998,9 @@
       "居酒屋",
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿西2-3-11 1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00／土・日・祝 16:00〜23:00（L.O. 料理22:00 ドリンク22:30）／年末年始休",
     "access": null,
     "tags": [
       "あなご",
@@ -19151,9 +19151,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-4-1 アーバンハウス 1F",
     "phone": null,
-    "hours": null,
+    "hours": "07:00〜23:00（材料がなくなり次第終了）／不定休",
     "access": null,
     "tags": [
       "恵比寿",
@@ -19259,9 +19259,9 @@
       "うなぎ",
       "和食"
     ],
-    "address": null,
+    "address": "愛知県名古屋市中区栄1-6-15 御園座タワー 1F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜14:30（L.O. 14:00）・17:00〜22:00（L.O. 21:00）／不定休（1月1日は休業）",
     "access": null,
     "tags": [
       "ひつまぶし",
@@ -19312,9 +19312,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "愛知県名古屋市中区栄1-5-6",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 15:45〜21:00（L.O. 20:30）／土 15:45〜20:00（L.O. 19:30）／日曜・祝日定休",
     "access": null,
     "tags": [
       "名古屋",
@@ -19468,7 +19468,7 @@
     "genres": [
       "シンガポール料理"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿1-21-14 COSTA DE VERANO 1F",
     "phone": null,
     "hours": null,
     "access": null,
@@ -19519,9 +19519,9 @@
     "genres": [
       "バー"
     ],
-    "address": null,
+    "address": "東京都世田谷区代田6-3-27 アゼリアハウス 1F",
     "phone": null,
-    "hours": null,
+    "hours": "水〜日・祝日・祝前日・祝後日 16:00〜23:30（L.O. 料理22:30、ドリンク23:00）／月・火曜定休",
     "access": null,
     "tags": [
       "うしとら",
@@ -19571,9 +19571,9 @@
     "genres": [
       "イタリアン"
     ],
-    "address": null,
+    "address": "福島県いわき市郷ケ丘2-7-11",
     "phone": null,
-    "hours": null,
+    "hours": "10:00〜22:00（L.O. 21:00）／元旦のみ休み",
     "access": null,
     "tags": [
       "マンママリィ郷ヶ丘店",
@@ -19671,7 +19671,7 @@
     ],
     "address": "東京都杉並区西荻北3-13-18",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 12:00〜13:30・17:00〜20:00／土 12:00〜13:30・16:30〜20:00／日曜定休、祝日不定休",
     "access": null,
     "tags": [
       "荻窪",
@@ -19721,9 +19721,9 @@
     "genres": [
       "日本酒"
     ],
-    "address": null,
+    "address": "東京都新宿区新宿3-9-9 新宿ワタセイ・タマビル 6F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 18:00〜23:00（L.O. 22:30）／土・日 12:00〜16:00（L.O. 15:30）・18:00〜23:00（L.O. 22:30）／定休日なし",
     "access": null,
     "tags": [
       "やばい",
@@ -19774,9 +19774,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "東京都足立区千住3-60 土井川ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "日〜木 11:00〜24:00／金・土 11:00〜01:00／元日休み",
     "access": null,
     "tags": [
       "北千住"
@@ -19821,9 +19821,9 @@
       "イタリアン",
       "海鮮"
     ],
-    "address": null,
+    "address": "東京都新宿区西新宿7-14-12 1F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 11:30〜14:30・17:00〜23:00／土・日・祝 13:00〜16:00・17:00〜23:00／年末年始休",
     "access": null,
     "tags": [
       "ペスカトーレ",
@@ -19874,9 +19874,9 @@
     "genres": [
       "居酒屋"
     ],
-    "address": null,
+    "address": "東京都目黒区青葉台1-30-14 山口ビル 1F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 16:00〜23:00（L.O. 22:30）／土・日・祝 14:00〜売切次第終了／祝日は不定休",
     "access": null,
     "tags": [
       "ここは",
@@ -20500,9 +20500,9 @@
     "genres": [
       "中華"
     ],
-    "address": null,
+    "address": "東京都豊島区南池袋1-27-2",
     "phone": null,
-    "hours": null,
+    "hours": "火〜土 11:00〜22:00（L.O. 21:30）／日 11:00〜21:30（L.O. 21:00）／月曜定休",
     "access": null,
     "tags": [
       "餃子",
@@ -20550,9 +20550,9 @@
     "genres": [
       "焼鳥"
     ],
-    "address": null,
+    "address": "東京都港区新橋1-5-6 銀座第三誠和ビル B1F",
     "phone": null,
-    "hours": null,
+    "hours": "月〜金 17:00〜23:00（L.O. 22:00）／土 11:30〜23:00（L.O. 22:00）／日・祝 11:30〜22:00（L.O. 21:00）／不定休",
     "access": null,
     "tags": [
       "俺のやきとり",
@@ -20600,9 +20600,9 @@
     "genres": [
       "ラーメン"
     ],
-    "address": null,
+    "address": "大阪府大阪市淀川区西中島1-12-15",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 10:00〜03:00／金 10:00〜04:00／土 9:00〜04:00／日 9:00〜03:00",
     "access": null,
     "tags": [
       "西中島南方",
@@ -20748,7 +20748,7 @@
       "和食",
       "海鮮"
     ],
-    "address": null,
+    "address": "三重県鳥羽市答志町735",
     "phone": null,
     "hours": null,
     "access": null,
@@ -20795,7 +20795,7 @@
     "genres": [
       "カフェ"
     ],
-    "address": null,
+    "address": "愛知県名古屋市中区栄4-16-10",
     "phone": null,
     "hours": null,
     "access": null,
@@ -20896,9 +20896,9 @@
     "genres": [
       "焼肉"
     ],
-    "address": null,
+    "address": "東京都目黒区青葉台1-17-5 1F・2F",
     "phone": null,
-    "hours": null,
+    "hours": "平日 17:00〜23:00／土・日・祝 11:30〜23:00",
     "access": null,
     "tags": [
       "中目黒",
@@ -20945,9 +20945,9 @@
       "ラーメン",
       "定食・食堂"
     ],
-    "address": null,
+    "address": "福島県白河市双石滝ノ尻1",
     "phone": null,
-    "hours": null,
+    "hours": "火〜日 11:00〜14:30・16:00〜17:30／月曜定休",
     "access": null,
     "tags": [
       "白河らーめん",
@@ -20992,9 +20992,9 @@
       "バー",
       "ハンバーガー"
     ],
-    "address": null,
+    "address": "東京都武蔵野市吉祥寺本町2-20-1 TYビル 2F",
     "phone": null,
-    "hours": null,
+    "hours": "11:00〜22:00（L.O. 21:00）",
     "access": null,
     "tags": [
       "ハンバーガー",
@@ -21131,7 +21131,7 @@
     ],
     "address": "東京都渋谷区鶯谷町4-1 アバヴ渋谷ビル 1F",
     "phone": "03-5784-1626",
-    "hours": null,
+    "hours": "月〜金 17:00〜23:30／土・日・祝 13:00〜23:30（L.O. 料理22:30、ドリンク23:00）",
     "access": null,
     "tags": [
       "刺身",

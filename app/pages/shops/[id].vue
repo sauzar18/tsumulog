@@ -153,7 +153,6 @@ useHead(() => ({
               ? { address: { '@type': 'PostalAddress', 'streetAddress': shop.value.address, 'addressCountry': 'JP' } }
               : {}),
             ...(shop.value.phone ? { telephone: shop.value.phone } : {}),
-            ...(shop.value.hours ? { openingHours: shop.value.hours } : {}),
             ...(shop.value.sourceUrl ? { sameAs: [shop.value.sourceUrl] } : {}),
           }).replace(/</g, '\\u003c'),
         },

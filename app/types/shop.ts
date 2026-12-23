@@ -12,7 +12,7 @@ export type Shop = {
   genres: string[]
   address: string | null
   phone: string | null
-  /** 営業時間（投稿キャプションに記載があった店のみ） */
+  /** 営業時間（投稿キャプション、または店舗ページで確認できた店のみ） */
   hours: string | null
   /** アクセス（投稿キャプションに記載があった店のみ） */
   access: string | null
