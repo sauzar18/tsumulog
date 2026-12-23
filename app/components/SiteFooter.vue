@@ -19,6 +19,11 @@ const { t } = useLocale()
             </NuxtLink>
           </p>
           <p>
+            <NuxtLink to="/areas" class="underline-offset-4 hover:text-paper hover:underline">
+              {{ t.areasTitle }}
+            </NuxtLink>
+          </p>
+          <p>
             <NuxtLink to="/ie-nomi" class="underline-offset-4 hover:text-paper hover:underline">
               {{ t.ieNomi }}
             </NuxtLink>

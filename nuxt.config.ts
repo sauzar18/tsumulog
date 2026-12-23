@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 import shops from './data/shops.json'
 import articles from './data/articles.json'
+import areas from './data/areas.json'
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE } from './app/utils/site'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -75,7 +76,15 @@ export default defineNuxtConfig({
       ],
     },
   },
+  experimental: {
+    defaults: {
+      nuxtLink: {
+        // 画面に入っただけでは先読みせず、リンクに触れたときに読む（一覧の全店データを店舗ページで読ませない）
+        prefetchOn: { visibility: false, interaction: true },
+      },
+    },
+  },
   nitro: {
-    prerender: { routes: ['/', '/ie-nomi', ...articles.map(a => `/ie-nomi/${a.slug}`), ...shops.map(s => `/shops/${s.id}`)] },
+    prerender: { routes: ['/', '/ie-nomi', '/areas', ...areas.map(a => `/areas/${a.slug}`), ...articles.map(a => `/ie-nomi/${a.slug}`), ...shops.map(s => `/shops/${s.id}`)] },
   },
 })

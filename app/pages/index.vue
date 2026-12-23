@@ -494,6 +494,14 @@ useHead(() => ({
           {{ t.showMore(filtered.length - visibleCount) }}
         </button>
       </div>
+
+      <section class="mt-20">
+        <h2 class="flex items-center gap-3 font-serif text-xl font-bold tracking-wide">
+          <NuxtLink to="/areas" class="transition-colors hover:text-shu">{{ t.areasTitle }}</NuxtLink>
+          <span class="h-px flex-1 bg-line" aria-hidden="true" />
+        </h2>
+        <AreaLinks class="mt-5" />
+      </section>
     </main>
 
     <SiteFooter />

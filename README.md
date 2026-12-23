@@ -75,6 +75,19 @@ pnpm deploy                # SEOファイル生成 → nuxt generate → firebas
 unknown 64店は、店名が料理名・地名のみで特定できない店や、
 直近の営業証拠が取れなかった店です。店名修正154件、移転に伴う住所更新6件も反映済みです。
 
+### 住所と営業時間
+
+2026-12-23 に、閉店を除く店で空欄だった住所と営業時間をWeb調査し、住所307店・営業時間263店を補完しました。
+店ごとの情報源URL・メモ・反映しなかった理由は `data/info-check-20261223.json` に保存しています。
+支店を特定できない店、情報が古い店や情報源どうしで食い違う店、閉店の疑いがある店は空欄のままです。
+
+### エリア別ページ
+
+`data/areas.json` に載せたエリアは `/areas/<slug>` のページになります
+（目安は閉店を除いて5店以上）。店舗リスト・件数は `shops.json` から自動生成されます。
+追加するときは `slug`（英字小文字）と `name` を1行足してください。
+`slug` は公開URLなので、公開後は変更しないでください。
+
 ### 写真について
 
 メイン画像は `public/images/shops/<id>.webp`、他の投稿画像は
@@ -97,7 +110,7 @@ GitHubコネクタではバイナリをpushできないため、画像はZIPで�
 `pnpm generate`（と `pnpm deploy`）の前段で `scripts/seo.mjs` が
 `data/shops.json` から以下を `public/` に生成します。
 
-- `sitemap.xml`（トップ＋全店の詳細ページ）
+- `sitemap.xml`（トップ・コラム・エリア別・全店の詳細ページ）
 - `robots.txt`（主要AIクローラーを明示的に許可）
 - `llms.txt` / `llms-full.txt`（サイト概要と全店要約）
 - `.well-known/ard.json`（`entries` にトップ・サイトマップ・llms等のリソース一覧）

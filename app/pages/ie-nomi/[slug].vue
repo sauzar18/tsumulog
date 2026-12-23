@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import articlesData from '~~/data/articles.json'
-import shopsData from '~~/data/shops.json'
 import type { Article, ArticleSection, ArticleSectionImage } from '~/types/article'
-import type { Shop } from '~/types/shop'
 import { SITE_URL, SITE_NAME, SITE_OG_IMAGE } from '~/utils/site'
 
 const route = useRoute()
@@ -26,14 +24,12 @@ onMounted(() => {
 const articles = articlesData as Article[]
 const article = computed(() => articles.find(a => a.slug === String(route.params.slug)))
 
-/** エリア別まとめ：shops.json から閉店を除き、訪問回数→最終訪問日の順に自動生成 */
-const pickedShops = computed<Shop[]>(() => {
-  const q = article.value?.shopQuery
-  if (!q) return []
-  return (shopsData as Shop[])
-    .filter(s => s.areas.includes(q.area) && s.status !== 'closed')
-    .sort((a, b) => b.visitCount - a.visitCount || (b.lastVisit ?? '').localeCompare(a.lastVisit ?? ''))
-    .slice(0, q.limit)
+if (!article.value) throw createError({ statusCode: 404, fatal: true })
+
+/** エリア別まとめの店リスト（server/api/articles/[slug]/shops.get.ts で抽出） */
+const { data: pickedShops } = await useFetch(`/api/articles/${article.value.slug}/shops`, {
+  key: `article-shops-${article.value.slug}`,
+  default: () => [],
 })
 
 const others = computed(() => articles.filter(a => a.slug !== article.value?.slug).slice(0, 3))
@@ -171,12 +167,6 @@ useHead(() => ({
           </li>
         </ul>
       </section>
-    </main>
-    <main v-else class="mx-auto w-full max-w-3xl px-4 py-20 text-center">
-      <p class="font-serif text-xl font-bold">記事が見つかりませんでした。</p>
-      <NuxtLink to="/ie-nomi" class="mt-6 inline-block font-bold text-shu underline-offset-4 hover:underline">
-        ← コラム一覧へ
-      </NuxtLink>
     </main>
     <SiteFooter />
   </div>

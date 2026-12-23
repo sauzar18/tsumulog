@@ -1,15 +1,20 @@
 <script setup lang="ts">
-import shopsData from '~~/data/shops.json'
-import type { Shop } from '~/types/shop'
 import { SITE_URL, SITE_NAME, SITE_OG_IMAGE, SITE_NAME_EN } from '~/utils/site'
 import { areaLabel, genreLabel, shopCatch, shopColumn, shopComment, hoursLabel, accessLabel } from '~/utils/i18n'
+import { areaPath } from '~/utils/areas'
 import { shopPhotoSrcset, shopPhotoThumb } from '~/utils/images'
 
 const { locale, t } = useLocale()
 
 const route = useRoute()
-const shops = shopsData as Shop[]
-const shop = computed(() => shops.find(s => s.id === Number(route.params.id)))
+// 全店データは読み込まず、この店と関連店の分だけを受け取る（server/api/shops/[id].get.ts）
+const shopId = String(route.params.id)
+const { data, error } = await useFetch(`/api/shops/${encodeURIComponent(shopId)}`, { key: `shop-${shopId}` })
+if (error.value || !data.value) {
+  throw createError({ statusCode: error.value?.statusCode ?? 404, fatal: true })
+}
+const shop = computed(() => data.value?.shop)
+const related = computed(() => data.value?.related ?? [])
 
 const statusLabel = computed(() => {
   if (!shop.value) return ''
@@ -57,24 +62,6 @@ function formatDate(date: string | null) {
   const [y, m, d] = date.split('-')
   return t.value.formatDate(y!, Number(m), Number(d))
 }
-
-/** 同じエリア・ジャンルの店（閉店を除く） */
-const related = computed(() => {
-  if (!shop.value) return []
-  const current = shop.value
-  return shops
-    .filter(s => s.id !== current.id && s.status !== 'closed')
-    .map(s => ({
-      shop: s,
-      score:
-        s.areas.filter(a => current.areas.includes(a)).length * 2
-        + s.genres.filter(g => current.genres.includes(g)).length,
-    }))
-    .filter(x => x.score > 0)
-    .sort((a, b) => b.score - a.score || (b.shop.lastVisit ?? '').localeCompare(a.shop.lastVisit ?? ''))
-    .slice(0, 3)
-    .map(x => x.shop)
-})
 
 const infoRows = computed(() => {
   if (!shop.value) return []
@@ -166,7 +153,6 @@ useHead(() => ({
               ? { address: { '@type': 'PostalAddress', 'streetAddress': shop.value.address, 'addressCountry': 'JP' } }
               : {}),
             ...(shop.value.phone ? { telephone: shop.value.phone } : {}),
-            ...(shop.value.hours ? { openingHours: shop.value.hours } : {}),
             ...(shop.value.sourceUrl ? { sameAs: [shop.value.sourceUrl] } : {}),
           }).replace(/</g, '\\u003c'),
         },
@@ -178,7 +164,7 @@ useHead(() => ({
             'itemListElement': [
               { '@type': 'ListItem', 'position': 1, 'name': SITE_NAME, 'item': `${SITE_URL}/` },
               ...(shop.value.areas[0]
-                ? [{ '@type': 'ListItem', 'position': 2, 'name': shop.value.areas[0], 'item': `${SITE_URL}/?area=${encodeURIComponent(shop.value.areas[0])}` }]
+                ? [{ '@type': 'ListItem', 'position': 2, 'name': shop.value.areas[0], 'item': `${SITE_URL}${areaPath(shop.value.areas[0])}` }]
                 : []),
               { '@type': 'ListItem', 'position': shop.value.areas[0] ? 3 : 2, 'name': shop.value.name, 'item': pageUrl.value },
             ],
@@ -199,7 +185,7 @@ useHead(() => ({
           {{ t.siteName }}
         </NuxtLink>
         <span aria-hidden="true">/</span>
-        <NuxtLink v-if="shop.areas[0]" :to="`/?area=${encodeURIComponent(shop.areas[0])}`" class="font-medium transition-colors hover:text-shu">
+        <NuxtLink v-if="shop.areas[0]" :to="areaPath(shop.areas[0])" class="font-medium transition-colors hover:text-shu">
           {{ areaLabel(shop.areas[0], locale) }}
         </NuxtLink>
         <span v-if="shop.areas[0]" aria-hidden="true">/</span>
@@ -431,13 +417,6 @@ useHead(() => ({
         </NuxtLink>
       </div>
     </main>
-
-    <p v-else class="mx-auto mt-24 max-w-3xl px-4 text-center leading-loose text-ink-soft">
-      {{ t.notFound }}<br>
-      <NuxtLink to="/" class="font-bold text-shu underline underline-offset-4">
-        {{ t.backToList }}
-      </NuxtLink>
-    </p>
 
     <SiteFooter />
   </div>

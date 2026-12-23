@@ -14,6 +14,9 @@ const { locale, t, setLocale } = useLocale()
         <NuxtLink to="/" class="hidden min-h-11 items-center font-medium text-ink-soft transition-colors hover:text-shu sm:inline-flex">
           {{ t.findShops }}
         </NuxtLink>
+        <NuxtLink to="/areas" class="hidden min-h-11 items-center font-medium text-ink-soft transition-colors hover:text-shu md:inline-flex">
+          {{ t.areasTitle }}
+        </NuxtLink>
         <NuxtLink to="/ie-nomi" class="inline-flex min-h-11 shrink-0 items-center whitespace-nowrap px-0.5 text-[13px] font-bold text-ink-soft transition-colors hover:text-shu sm:px-0 sm:text-sm sm:font-medium">
           <span class="sm:hidden">{{ t.ieNomiShort }}</span>
           <span class="hidden sm:inline">{{ t.ieNomi }}</span>

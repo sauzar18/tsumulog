@@ -24,7 +24,9 @@ export function useLocale() {
   onMounted(() => {
     if (initialized) return
     initialized = true
-    const param = new URLSearchParams(window.location.search).get('lang')
+    // 書き出し済みページではマウント時点でルーターがクエリを外しているため、最初に開いたURLから読む
+    const openedUrl = performance.getEntriesByType('navigation')[0]?.name ?? window.location.href
+    const param = new URL(openedUrl).searchParams.get('lang')
     if (param === 'en' || param === 'ja') {
       setLocale(param)
       return
