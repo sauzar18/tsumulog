@@ -4047,6 +4047,16 @@
    ]
   },
   {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:436",
+   "displayName": "伍味酉 なごのみせ",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/shops/436",
+   "representativeQueries": [
+    "名古屋の居酒屋「伍味酉 なごのみせ」の紹介が見たい",
+    "手羽先と味噌串かつ、名古屋めしで飲む夜"
+   ]
+  },
+  {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:391",
    "displayName": "らーめん恵本将裕中目黒店",
    "type": "text/html",
@@ -4083,7 +4093,17 @@
    "url": "https://tsumulog-6b4ea.web.app/shops/395",
    "representativeQueries": [
     "下北沢のバー「ビアバー うしとら 壱号店」の紹介が見たい",
-    "ジューシーなカキフライとビール、下北沢の夜"
+    "クラフトビールを楽しむ、下北沢のビアバー"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:shop:435",
+   "displayName": "雷や",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/shops/435",
+   "representativeQueries": [
+    "下北沢の居酒屋「雷や」の紹介が見たい",
+    "ジューシーなカキフライに出会った、下北沢の居酒屋"
    ]
   },
   {

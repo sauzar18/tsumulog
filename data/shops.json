@@ -18774,12 +18774,10 @@
     "access": null,
     "tags": [
       "名古屋",
-      "手羽先",
       "ししゃも",
       "吉田類",
       "大甚",
-      "味噌カツ串",
-      "クラゲ"
+      "お刺身"
     ],
     "visits": [
       {
@@ -18796,15 +18794,64 @@
     "sourceUrl": "https://tabelog.com/aichi/A2301/A230102/23000102/",
     "photo": "/images/shops/388.webp",
     "column": [
-      "手羽先、味噌カツ串、ししゃも、クラゲ。2018年7月、名古屋で大衆居酒屋を2軒楽しんだ夜の肴です。",
-      "行ったのは、伏見の「大甚本店」と、名古屋駅近くの「伍味酉 なごのみせ」。どちらもよかった！手羽先と味噌串かつは、伍味酉で味わえる名古屋めしです。大甚は、名古屋で大衆酒場の空気に浸りたい夜にどうぞ。"
+      "ししゃもに、お刺身。2018年7月、名古屋の伏見にある大甚本店で飲んだ夜の肴です。よかった！",
+      "この旅では、名古屋駅近くの「伍味酉」にも行って、手羽先と味噌串かつを食べています。大甚は、名古屋で大衆酒場の空気に浸りたい夜にどうぞ。"
     ],
     "comment": "伍味酉と大甚、よかった！",
     "photos": [],
     "catchEn": "A Night at a Casual Izakaya in Fushimi, Nagoya",
     "columnEn": [
-      "Chicken wings, miso-katsu skewers, shishamo smelt, jellyfish. These were the snacks from a night in July 2018 when I enjoyed two casual izakaya in Nagoya.",
-      "I went to Daijin Honten in Fushimi and Gomitori Nagonomise near Nagoya Station. Both were good! The chicken wings and miso-katsu skewers are Nagoya specialties you can have at Gomitori. Try Daijin on a night when you want to soak up the mood of a casual Nagoya izakaya."
+      "Shishamo smelt and sashimi. These were the snacks from a night in July 2018 at Daijin Honten in Fushimi, Nagoya. It was good!",
+      "On the same trip I also went to Gomitori near Nagoya Station and had chicken wings and miso-katsu skewers. Try Daijin on a night when you want to soak up the mood of a casual Nagoya izakaya."
+    ],
+    "commentEn": "Gomitori and Daijin were good!"
+  },
+  {
+    "id": 436,
+    "name": "伍味酉 なごのみせ",
+    "catch": "手羽先と味噌串かつ、名古屋めしで飲む夜",
+    "areas": [
+      "名古屋"
+    ],
+    "genres": [
+      "居酒屋",
+      "焼鳥"
+    ],
+    "address": "愛知県名古屋市中村区名駅3-16-2",
+    "phone": "052-551-5310",
+    "hours": "17:00〜24:00（L.O. 料理23:00、ドリンク23:30）",
+    "access": "名古屋駅から徒歩3分",
+    "tags": [
+      "名古屋",
+      "手羽先",
+      "伍味酉",
+      "味噌カツ串",
+      "クラゲ"
+    ],
+    "visits": [
+      {
+        "date": "2018-07-28",
+        "url": "https://www.instagram.com/p/BlxdbQCnmxM/"
+      }
+    ],
+    "nameSource": "hashtag",
+    "lastVisit": "2018-07-28",
+    "visitCount": 1,
+    "status": "open",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で追加。食べログに営業時間と年末年始の案内あり",
+    "sourceUrl": "https://tabelog.com/aichi/A2301/A230101/23033259/",
+    "photo": "/images/shops/436.webp",
+    "column": [
+      "手羽先に味噌串かつ。名古屋めしを、名古屋駅近くの居酒屋で食べました。よかった！",
+      "ほかにはクラゲや、かつお節をたっぷりのせた鉄板の一品も。2018年7月に行きました。この旅では、伏見の「大甚本店」でも飲んでいます。"
+    ],
+    "comment": "伍味酉と大甚、よかった！",
+    "photos": [],
+    "catchEn": "Chicken wings and miso-katsu skewers: a night of Nagoya food and drinks",
+    "columnEn": [
+      "Chicken wings and miso-katsu skewers. I had these Nagoya specialties at an izakaya near Nagoya Station. It was good!",
+      "There was also jellyfish, and a hot-plate dish piled with bonito flakes. I went in July 2018. On the same trip I also drank at Daijin Honten in Fushimi."
     ],
     "commentEn": "Gomitori and Daijin were good!"
   },
@@ -18963,7 +19010,7 @@
   {
     "id": 395,
     "name": "ビアバー うしとら 壱号店",
-    "catch": "ジューシーなカキフライとビール、下北沢の夜",
+    "catch": "クラフトビールを楽しむ、下北沢のビアバー",
     "areas": [
       "下北沢"
     ],
@@ -18977,10 +19024,8 @@
     "tags": [
       "うしとら",
       "下北沢",
-      "めちゃうま",
-      "カキフライ",
-      "ジューシー",
-      "やけど"
+      "クラフトビール",
+      "ビアバー"
     ],
     "visits": [
       {
@@ -18997,15 +19042,66 @@
     "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13037769/",
     "photo": "/images/shops/395.webp",
     "column": [
+      "店のロゴが入ったグラスで、クラフトビール。黒いビールと琥珀色のビールを飲みました。",
+      "2018年1月、初めての下北沢でのことです。このときは居酒屋の「雷や」にも行って、カキフライを食べました。うしとらは北沢から移転していて、今は代田にあります。"
+    ],
+    "comment": "下北沢はじめて！",
+    "photos": [],
+    "catchEn": "A Shimokitazawa beer bar for craft beer",
+    "columnEn": [
+      "Craft beer in glasses with the bar's own logo. I had a dark one and an amber one.",
+      "This was in January 2018, on my first time in Shimokitazawa. I also went to an izakaya called Kaminariya on that outing and had fried oysters. Ushitora has moved from Kitazawa and is now in Daita."
+    ],
+    "commentEn": "First time in Shimokitazawa!"
+  },
+  {
+    "id": 435,
+    "name": "雷や",
+    "catch": "ジューシーなカキフライに出会った、下北沢の居酒屋",
+    "areas": [
+      "下北沢"
+    ],
+    "genres": [
+      "居酒屋",
+      "海鮮",
+      "日本酒"
+    ],
+    "address": "東京都世田谷区北沢2-19-13 斉藤ビル 1F",
+    "phone": null,
+    "hours": "月〜金 16:30〜23:30（L.O. 22:30）／土 15:00〜23:30（L.O. 22:30）／日・祝 15:00〜23:00（L.O. 22:00）／祝前日 16:30〜23:00／年末年始休み（12月31日〜1月2日）",
+    "access": "下北沢駅から徒歩2分",
+    "tags": [
+      "雷や",
+      "下北沢",
+      "めちゃうま",
+      "カキフライ",
+      "ジューシー",
+      "やけど"
+    ],
+    "visits": [
+      {
+        "date": "2018-01-21",
+        "url": "https://www.instagram.com/p/BeNQAg_nRjW/"
+      }
+    ],
+    "nameSource": "hashtag",
+    "lastVisit": "2018-01-21",
+    "visitCount": 1,
+    "status": "open",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "つむけん本人の確認で追加。食べログに営業時間の案内あり",
+    "sourceUrl": "https://tabelog.com/tokyo/A1318/A131802/13013754/",
+    "photo": "/images/shops/435.webp",
+    "column": [
       "カキフライがジューシーで、めちゃうま。やけどしそうなほど熱々なので、かじるときは気をつけてください。",
-      "2018年1月、初めての下北沢で、ビアバーの「うしとら」と居酒屋の「雷や」に行きました。クラフトビールと揚げもの、合わないわけがありません。うしとらは北沢から移転していて、今は代田にあります。"
+      "2018年1月、初めての下北沢で行った居酒屋です。海鮮と日本酒の店で、下北沢駅から歩いて2分ほど。このときはビアバーの「うしとら」でクラフトビールも飲みました。"
     ],
     "comment": "下北沢はじめて！カキフライがジューシーでめちゃうま、やけど注意！",
     "photos": [],
-    "catchEn": "Juicy Fried Oysters and Beer: A Night in Shimokitazawa",
+    "catchEn": "A Shimokitazawa izakaya where I met some juicy fried oysters",
     "columnEn": [
       "The fried oysters were juicy and ridiculously good. They come hot enough to burn you, so be careful with that first bite.",
-      "In January 2018, on my first time in Shimokitazawa, I went to the beer bar Ushitora and an izakaya called Kaminariya. Craft beer and fried food: of course they go together. Ushitora has moved from Kitazawa and is now in Daita."
+      "I went to this izakaya in January 2018, on my first time in Shimokitazawa. It does seafood and sake, about a two-minute walk from Shimokitazawa Station. I also had craft beer at the beer bar Ushitora on that outing."
     ],
     "commentEn": "First time in Shimokitazawa! The fried oysters are juicy and super delicious — watch out for burns!"
   },
