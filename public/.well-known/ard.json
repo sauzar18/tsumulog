@@ -37,7 +37,7 @@
    "url": "https://tsumulog-6b4ea.web.app/ie-nomi/sake-subscription-guide",
    "representativeQueries": [
     "日本酒の定期便・サブスクの選び方｜saketakuとSAKEPOSTを比べる",
-    "日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、向いている人を整理しました。"
+    "日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、銘柄を自分で選びたい人向けに長野の地酒通販NAGANOSAKE.JPも紹介します。"
    ]
   },
   {
@@ -47,17 +47,17 @@
    "url": "https://tsumulog-6b4ea.web.app/ie-nomi/ie-nomi-otoriyose-intro",
    "representativeQueries": [
     "家飲みお取り寄せ入門｜おつまみ宅配とミールキットの使い分け",
-    "家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方を整理しました。"
+    "家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方、正月におすすめの日本酒・作（ざく）純米大吟醸新酒、旬フルーツ定期便の食べチョク フルーツセレクトを整理しました。"
    ]
   },
   {
    "identifier": "urn:air:tsumulog-6b4ea.web.app:article:yutenji-hashigozake",
-   "displayName": "祐天寺ではしご酒｜実際に訪れた店から選ぶ飲み歩きコース",
+   "displayName": "祐天寺はしご酒｜コスパ重視で飲み歩くならこの順番【はがくれ→ユースタンド→大衆酒場 カラカゼ】",
    "type": "text/html",
    "url": "https://tsumulog-6b4ea.web.app/ie-nomi/yutenji-hashigozake",
    "representativeQueries": [
-    "祐天寺ではしご酒｜実際に訪れた店から選ぶ飲み歩きコース",
-    "つむログで実際に訪れた祐天寺の飲食店の中から、閉店が判明した店を除いて、はしご酒に向く店を自動でピックアップしました。各店の紹介コラムと写真は詳細ページで確認できます。"
+    "祐天寺はしご酒｜コスパ重視で飲み歩くならこの順番【はがくれ→ユースタンド→大衆酒場 カラカゼ】",
+    "祐天寺ではしご酒するならコスパ重視で回りたい。もつ焼きのはがくれ、一人でも入りやすいユースタンド、何を食べても安定の大衆酒場 カラカゼ、深夜までやっている焼鳥サントラをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。"
    ]
   },
   {
@@ -67,7 +67,47 @@
    "url": "https://tsumulog-6b4ea.web.app/ie-nomi/furusato-nozei-tokushu",
    "representativeQueries": [
     "ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品",
-    "つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテの実体験コメントと、家飲み向けの日本酒返礼品をまとめました。"
+    "つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテ・気仙沼の味付いくらの実体験コメントと、家飲み向けの日本酒・牛タンの返礼品をまとめました。"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:article:ebisu-hashigozake",
+   "displayName": "恵比寿はしご酒｜コスパ重視で飲み歩くならこの順番【安兵衛→まくら とよかつ→ラオラオ】",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/ie-nomi/ebisu-hashigozake",
+   "representativeQueries": [
+    "恵比寿はしご酒｜コスパ重視で飲み歩くならこの順番【安兵衛→まくら とよかつ→ラオラオ】",
+    "恵比寿ではしご酒するならコスパ重視で回りたい。えびすの安兵衛の餃子、大衆酒場まくら とよかつ、タイ屋台ラオラオをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:article:nakameguro-hashigozake",
+   "displayName": "中目黒はしご酒｜コスパ重視で飲み歩くならこの順番【センタービーフ→もつ焼 でん→クランデスティーノ 41→いろは寿司】",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/ie-nomi/nakameguro-hashigozake",
+   "representativeQueries": [
+    "中目黒はしご酒｜コスパ重視で飲み歩くならこの順番【センタービーフ→もつ焼 でん→クランデスティーノ 41→いろは寿司】",
+    "中目黒ではしご酒するならコスパ重視で回りたい。150円ドリンクの0次会センタービーフ、もつ焼 でん、イタリアンバーのクランデスティーノ 41、深夜までやっているいろは寿司をつなぐ飲み歩きコースをまとめました。"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:article:shibuya-hashigozake",
+   "displayName": "渋谷はしご酒｜コスパ重視で飲み歩くならこの順番【立呑み なぎ→渋谷鉄火場→魚屋 豪椀】",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/ie-nomi/shibuya-hashigozake",
+   "representativeQueries": [
+    "渋谷はしご酒｜コスパ重視で飲み歩くならこの順番【立呑み なぎ→渋谷鉄火場→魚屋 豪椀】",
+    "渋谷ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、立ち飲みの立呑み なぎ、コスパいいのにめちゃ美味しかった渋谷鉄火場、刺身盛りと車海老が豪快な魚屋 豪椀をつなぐ飲み歩きコースをまとめました。"
+   ]
+  },
+  {
+   "identifier": "urn:air:tsumulog-6b4ea.web.app:article:shinbashi-hashigozake",
+   "displayName": "新橋はしご酒｜コスパ重視で飲み歩くならこの順番【大吉田→串焼きサンニイ→三政→炉端武蔵】",
+   "type": "text/html",
+   "url": "https://tsumulog-6b4ea.web.app/ie-nomi/shinbashi-hashigozake",
+   "representativeQueries": [
+    "新橋はしご酒｜コスパ重視で飲み歩くならこの順番【大吉田→串焼きサンニイ→三政→炉端武蔵】",
+    "新橋ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、超コスパの蕎麦前が楽しめる大吉田、お通しがしじみ汁かテキーラの串焼きサンニイ、食べごたえのある串の三政、そして炉端武蔵をつなぐ飲み歩きコースをまとめました。"
    ]
   },
   {
@@ -947,7 +987,7 @@
    "url": "https://tsumulog-6b4ea.web.app/shops/88",
    "representativeQueries": [
     "渋谷の寿司「鮨飛鳥」の紹介が見たい",
-    "サクラステージで味わう雲丹といくらの中トロ"
+    "サクラステージで味わう雲丹、いくら、中トロ"
    ]
   },
   {
@@ -2967,7 +3007,7 @@
    "url": "https://tsumulog-6b4ea.web.app/shops/294",
    "representativeQueries": [
     "中目黒の焼鳥「熊の焼鳥中目黒」の紹介が見たい",
-    "くーま君とTKGまで楽しめる中目黒の焼鳥"
+    "くま君とTKGまで楽しめる中目黒の焼鳥"
    ]
   },
   {
@@ -3517,7 +3557,7 @@
    "url": "https://tsumulog-6b4ea.web.app/shops/353",
    "representativeQueries": [
     "祐天寺のラーメン「博多ラーメン 琉」の紹介が見たい",
-    "焦がしニンニク脂が香る、祐天寺の大宰府系豚骨"
+    "焦がしニンニク脂が香る、祐天寺の太宰府系豚骨"
    ]
   },
   {
@@ -4047,7 +4087,7 @@
    "url": "https://tsumulog-6b4ea.web.app/shops/422",
    "representativeQueries": [
     "祐天寺のラーメン「醤丸」の紹介が見たい",
-    "がっつりこってり麺でお腹パンパン、祐天寺の記録"
+    "がっつり、こってり麺でお腹パンパン、祐天寺の記録"
    ]
   },
   {
