@@ -2233,15 +2233,15 @@
   },
   {
     "id": 215,
-    "name": "とさかーな 武蔵小杉創業本店",
+    "name": "Tosaka-na Dining Gosso 武蔵小杉店",
     "checkedAt": "2026-12-23",
-    "address": null,
-    "addressSource": "https://tabelog.com/kanagawa/A1405/A140504/14015210/",
-    "hours": null,
-    "hoursSource": null,
-    "sourceUpdated": null,
-    "note": "閉店の疑い: 食べログに「【閉店】」「このお店は現在閉店しております。」の表示。このためhoursはnull(閉店前の掲載は17:00〜23:00 L.O.22:15)。Yahooマップとぐるなびのページには閉店の記載なし",
-    "excluded": "閉店の疑い"
+    "address": "神奈川県川崎市中原区小杉町3-441",
+    "addressSource": "https://tabelog.com/kanagawa/A1405/A140504/14005058/",
+    "hours": "月〜木 17:00〜23:00／金・土・日・祝 16:00〜23:00／12/31・1/1休",
+    "hoursSource": "https://tabelog.com/kanagawa/A1405/A140504/14005058/",
+    "sourceUpdated": "お店が更新（2026/01）",
+    "note": "訪問店を本人確認。以前の店名「とさかーな 武蔵小杉創業本店」は別店舗（食べログで閉店表示）",
+    "excluded": null
   },
   {
     "id": 216,
@@ -3399,13 +3399,13 @@
     "id": 330,
     "name": "七福餃子楼",
     "checkedAt": "2026-12-23",
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-8-10",
     "addressSource": "https://tabelog.com/tokyo/A1303/A130302/13171120/",
     "hours": null,
     "hoursSource": null,
     "sourceUpdated": "お店が更新（2026/09）",
     "note": "閉店の記載あり: 食べログに「2026年12月23日で閉店 通常営業は12月18日迄 19日～23日迄特別営業」。通常営業が終わっているためhoursはnull（従来は月〜土18:00〜23:00・祝日18:00〜22:30・日曜定休）",
-    "excluded": "2026-12-23閉店の記載"
+    "excluded": "営業時間は、2026-12-23閉店の告知があるため未反映"
   },
   {
     "id": 331,

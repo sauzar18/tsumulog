@@ -2671,9 +2671,9 @@
     "nameSource": "location",
     "lastVisit": "2025-10-01",
     "visitCount": 1,
-    "status": "open",
-    "statusCheckedAt": "2026-12-12",
-    "statusNote": "ホットペッパーに表示、食べログは掲載保留／ファクトチェック2026-12-12: ホットペッパー掲載は2026/08/21更新、2026/09/06投稿口コミもあり営業中。閉店の根拠なし",
+    "status": "closed",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "ホットペッパーに【閉店】の表示、ネット予約も停止。入居施設の公式11Fに該当店舗なし",
     "sourceUrl": "https://www.hotpepper.jp/strJ001209264/",
     "photo": "/images/shops/56.webp",
     "column": [
@@ -6537,9 +6537,9 @@
     "nameSource": "hashtag",
     "lastVisit": "2024-06-24",
     "visitCount": 1,
-    "status": "unknown",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "食べログ掲載保留で移転・閉店の事実確認ができていない旨の表示あり",
+    "status": "closed",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "食べログに「11月30日をもって閉店」の告知（年の記載なし）、公式サイトは404",
     "sourceUrl": "https://tabelog.com/tokyo/A1307/A130701/13241635/",
     "photo": "/images/shops/130.webp",
     "column": [
@@ -10969,7 +10969,7 @@
   },
   {
     "id": 215,
-    "name": "とさかーな 武蔵小杉創業本店",
+    "name": "Tosaka-na Dining Gosso 武蔵小杉店",
     "catch": "雰囲気のよい空間でつくねを味わう武蔵小杉",
     "areas": [
       "武蔵小杉"
@@ -10979,9 +10979,9 @@
       "居酒屋",
       "バー"
     ],
-    "address": null,
+    "address": "神奈川県川崎市中原区小杉町3-441",
     "phone": null,
-    "hours": null,
+    "hours": "月〜木 17:00〜23:00／金・土・日・祝 16:00〜23:00／12/31・1/1休",
     "access": null,
     "tags": [
       "gosso",
@@ -11001,9 +11001,9 @@
     "lastVisit": "2023-04-13",
     "visitCount": 1,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "Yahooマップ営業中、2026-08-31食べログ口コミ。現表記はとさかーな 武蔵小杉創業本店",
-    "sourceUrl": "https://map.yahoo.co.jp/v3/place/p-ndFPKz8fI",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "訪問店を本人確認し、店名を「とさかーな 武蔵小杉創業本店」から訂正。食べログに2026/12訪問口コミあり",
+    "sourceUrl": "https://tabelog.com/kanagawa/A1405/A140504/14005058/",
     "photo": "/images/shops/215.webp",
     "column": [
       "武蔵小杉にある焼鳥店で、雰囲気の良さが印象に残るお店です。2023年4月の訪問では、つくねの美味しさが特に挙げられていました。焼鳥店の実力を測る一串がしっかり美味しいのは心強いものです。",
@@ -16733,7 +16733,7 @@
     "genres": [
       "中華"
     ],
-    "address": null,
+    "address": "東京都渋谷区恵比寿南1-8-10",
     "phone": null,
     "hours": null,
     "access": null,
@@ -16753,10 +16753,10 @@
     "nameSource": "location",
     "lastVisit": "2021-06-24",
     "visitCount": 1,
-    "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "恵比寿店が直近の店舗一覧・予約サイトに掲載",
-    "sourceUrl": "https://hamoni.jp/en/area/tokyo/shibuya/ebisu/shops/gyoza",
+    "status": "closed",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "食べログの店舗告知：2026年12月23日で閉店（通常営業は12月18日まで、19〜23日は特別営業）",
+    "sourceUrl": "https://tabelog.com/tokyo/A1303/A130302/13171120/",
     "photo": "/images/shops/330.webp",
     "column": [
       "恵比寿の中華料理店で、味噌で食べる餃子を味わった記録です。よだれ鶏、エビマヨ、小籠包、たたききゅうりと、タグには中華の定番が並び、どれもお酒と一緒に楽しみたい一品ばかりです。",
@@ -20325,10 +20325,10 @@
     "nameSource": "location",
     "lastVisit": "2016-12-27",
     "visitCount": 1,
-    "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "2026年11月更新で営業時間掲載",
-    "sourceUrl": "https://www.yelp.co.jp/biz/%E9%B0%93%E5%91%BC%E5%90%B8-%E4%B8%AD%E7%9B%AE%E9%BB%92%E5%BA%97-%E7%9B%AE%E9%BB%92%E5%8C%BA",
+    "status": "closed",
+    "statusCheckedAt": "2026-12-23",
+    "statusNote": "食べログに閉店の表示（最新の口コミは2023/12訪問）",
+    "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13100617/",
     "photo": "/images/shops/412.webp",
     "column": [
       "中目黒にある海鮮の店です。うにやいくら、あん肝、白子といった、海の幸の中でも濃厚な味わいの品々が並びます。思わず「高プリン体」というタグが付けられるほどの、贅沢な顔ぶれです。",
