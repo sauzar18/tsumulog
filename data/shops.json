@@ -1,5 +1,63 @@
 [
   {
+    "id": 437,
+    "name": "炭焼 うな富士 有楽町店",
+    "catch": "名古屋の名店の味を有楽町で、炭焼きのひつまぶし",
+    "areas": [
+      "有楽町",
+      "新橋"
+    ],
+    "genres": [
+      "うなぎ"
+    ],
+    "address": "東京都千代田区内幸町1-7-1 H12",
+    "phone": "050-5457-0685",
+    "hours": "11:00〜22:00（L.O. 21:00）／不定休",
+    "access": "有楽町駅から徒歩6分／新橋駅から徒歩4分",
+    "tags": [
+      "うな富士",
+      "ひつまぶし",
+      "青うなぎ",
+      "炭焼うなぎ",
+      "百名店",
+      "日比谷OKUROJI"
+    ],
+    "visits": [
+      {
+        "date": "2026-12-24",
+        "url": "https://www.instagram.com/p/DhVR0kWD9OD/"
+      }
+    ],
+    "nameSource": "caption",
+    "lastVisit": "2026-12-24",
+    "visitCount": 1,
+    "status": "open",
+    "statusCheckedAt": "2026-12-25",
+    "statusNote": "2026-12-25 Web確認：食べログに11:00〜22:00（L.O. 21:00）・不定休、うなぎ 百名店 2026選出の記載あり。予約可",
+    "sourceUrl": "https://tabelog.com/tokyo/A1301/A130103/13250032/",
+    "photo": "/images/shops/437.webp",
+    "column": [
+      "ひつまぶしは、香ばしく焼き上げられたうなぎがぎっしり。薬味と出汁で味変しながら、最後まで楽しめました。",
+      "名古屋の名店「うな富士」の有楽町店です。特大の青うなぎを使った、関西風の炭焼うなぎが名物で、食べログ うなぎ 百名店 2026にも選ばれています。",
+      "日比谷OKUROJIの中にあり、有楽町駅から徒歩6分、新橋駅から徒歩4分。11時から22時まで通し営業で、予約もできます。"
+    ],
+    "comment": "香ばしく焼き上げられたうなぎがぎっしり。薬味と出汁で味変しながら最後まで楽しめるひつまぶしでした。",
+    "photos": [
+      {
+        "src": "/images/shops/437-2.webp",
+        "date": "2026-12-24",
+        "url": "https://www.instagram.com/p/DhVR0kWD9OD/"
+      }
+    ],
+    "catchEn": "The taste of Nagoya's famed eel house in Yurakucho: charcoal-grilled hitsumabushi",
+    "columnEn": [
+      "The hitsumabushi was packed with fragrantly grilled eel. I enjoyed it to the very end, changing the flavor with condiments and dashi broth.",
+      "This is the Yurakucho branch of Unafuji, the famed Nagoya eel house. Its specialty is Kansai-style charcoal-grilled eel made with extra-large blue eels, and it was selected for Tabelog's Top 100 Eel Restaurants 2026.",
+      "It sits inside Hibiya OKUROJI, six minutes on foot from Yurakucho Station and four from Shimbashi Station. It stays open straight through from 11 a.m. to 10 p.m., and reservations are accepted."
+    ],
+    "commentEn": "Packed with fragrantly grilled eel. A hitsumabushi to enjoy to the end, changing the flavor with condiments and dashi."
+  },
+  {
     "id": 434,
     "name": "元祖スタミナ満点らーめん すず鬼",
     "catch": "夜だけ営業、ニンニクと生姜が効いたスタミナ満点の一杯",
