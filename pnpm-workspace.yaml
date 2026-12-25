@@ -5,3 +5,11 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - vue-router@5.7.0
+
+# 脆弱性対応: 親パッケージに修正版がない間接依存だけを引き上げる。
+# 親側が対応したら該当行を削除する（pnpm audit で確認）。
+overrides:
+  '@mapbox/node-pre-gyp>tar': ^8.1.7
+  'archiver-utils>glob': ^14.0.9
+  'exegesis>glob': ^14.0.9
+  'readdir-glob>minimatch': ^11.0.12
