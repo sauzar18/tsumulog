@@ -360,19 +360,24 @@
         "heading": "3軒目：大衆酒場 カラカゼ🏮",
         "image": [
           {
-            "alt": "大衆酒場 カラカゼの刺身盛り合わせ",
-            "caption": "大衆酒場 カラカゼの刺身盛り合わせ",
+            "alt": "大衆酒場 カラカゼのお通し",
+            "caption": "大衆酒場 カラカゼのお通し",
             "src": "/images/articles/yutenji-hashigozake-03.webp"
+          },
+          {
+            "alt": "大衆酒場 カラカゼの刺身盛り合わせ",
+            "caption": "刺身盛り合わせ",
+            "src": "/images/articles/yutenji-hashigozake-03b.webp"
           },
           {
             "alt": "大衆酒場 カラカゼのサーモンとキノコの春巻き",
             "caption": "サーモンとキノコの春巻き",
-            "src": "/images/articles/yutenji-hashigozake-03b.webp"
+            "src": "/images/articles/yutenji-hashigozake-03c.webp"
           },
           {
             "alt": "大衆酒場 カラカゼで飲んだ飛露喜 初しぼり かすみざけ",
             "caption": "飛露喜 初しぼり かすみざけ",
-            "src": "/images/articles/yutenji-hashigozake-03c.webp"
+            "src": "/images/articles/yutenji-hashigozake-03d.webp"
           }
         ],
         "paragraphs": [
