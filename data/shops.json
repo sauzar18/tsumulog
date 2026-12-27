@@ -4544,6 +4544,8 @@
     "hours": "月〜金 18:00〜23:30／土・日・祝 16:00〜23:30",
     "access": "祐天寺駅から徒歩3分",
     "tags": [
+      "チャーハン",
+      "日本酒",
       "牛タン",
       "かわえび唐揚げ",
       "つくね",
@@ -4555,30 +4557,42 @@
     ],
     "visits": [
       {
+        "date": "2026-12-26",
+        "url": "https://www.instagram.com/reel/DhagsbZOHf1/"
+      },
+      {
         "date": "2024-12-22",
         "url": "https://www.instagram.com/p/DD59uc0yzs3/"
       }
     ],
     "nameSource": "hashtag",
-    "lastVisit": "2024-12-22",
-    "visitCount": 1,
+    "lastVisit": "2026-12-26",
+    "visitCount": 2,
     "status": "open",
-    "statusCheckedAt": "2026-12-11",
-    "statusNote": "食べログ掲載、店舗情報2026/03に店が更新",
+    "statusCheckedAt": "2026-12-26",
+    "statusNote": "2026-12-26に再訪し営業を確認（祐天寺）。食べログ掲載、店舗情報2026/03に店が更新",
     "sourceUrl": "https://tabelog.com/tokyo/A1317/A131701/13238997/",
     "photo": "/images/shops/94.webp",
     "column": [
-      "牛タン、かわえび唐揚げ、つくね、餃子、出汁巻き卵、お刺身の盛り合わせ。何を食べても、安定して美味しい。",
-      "あなごや鴨、レバーに加えて、ピザやチャーハンまであります。和洋中がそろうので、大人数であれこれ頼んで分けるのもよさそうです。祐天寺で迷ったら、ここ。"
+      "2026年12月に再訪しました。刺身をつまんで、日本酒をぐいっと。お通しの黒酢豚、サーモンとキノコの春巻き、飛露喜 初しぼり かすみざけまで、やっぱり何を食べても安定して美味しい。",
+      "牛タン、かわえび唐揚げ、つくね、餃子、出汁巻き卵、お刺身の盛り合わせ。あなごや鴨、レバーに加えて、ピザやチャーハンまであります。和洋中がそろうので、大人数であれこれ頼んで分けるのもよさそうです。",
+      "そしてチャーハン。これが今まで食べた中でNo.1でした。祐天寺で迷ったら、ここ。"
     ],
-    "comment": "安定して何食べても美味しい！！",
-    "photos": [],
+    "comment": "2026年再訪。安定して何食べても美味しい！！チャーハンは今まで食べた中でNo.1。",
+    "photos": [
+      {
+        "src": "/images/shops/94-2.webp",
+        "date": "2026-12-26",
+        "url": "https://www.instagram.com/reel/DhagsbZOHf1/"
+      }
+    ],
     "catchEn": "Stable deliciousness whatever you eat — a Yutenji night",
     "columnEn": [
-      "Beef tongue, fried river shrimp, tsukune (chicken meatballs), gyoza, rolled omelet, assorted sashimi. Whatever you eat, it is reliably good.",
-      "On top of conger eel, duck and liver, there is even pizza and fried rice. With Japanese, Western and Chinese all covered, it seems good for a big group ordering a bit of everything to share. If you can't decide in Yutenji, go here."
+      "I revisited in December 2026. Nibbling on sashimi and knocking back sake. From the black-vinegar pork appetizer and the salmon-and-mushroom spring rolls to the Hiyoroki first-press kasumizake, everything was reliably delicious, as always.",
+      "Beef tongue, fried river shrimp, tsukune (chicken meatballs), gyoza, rolled omelet, assorted sashimi. On top of conger eel, duck and liver, there is even pizza and fried rice. With Japanese, Western and Chinese all covered, it seems good for a big group ordering a bit of everything to share.",
+      "And the fried rice. It was the best I have ever had. If you can't decide in Yutenji, go here."
     ],
-    "commentEn": "Stably delicious whatever you eat!!"
+    "commentEn": "Revisited in 2026. Reliably delicious whatever you eat!! The fried rice was the best I have ever had."
   },
   {
     "id": 95,
