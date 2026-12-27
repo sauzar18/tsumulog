@@ -343,14 +343,30 @@
         "heading": "2軒目：ユースタンド🍶",
         "image": [
           {
-            "alt": "ユースタンドの料理",
-            "caption": "ユースタンドの料理",
+            "alt": "ユースタンドのお通し2種",
+            "caption": "お通し2種",
             "src": "/images/articles/yutenji-hashigozake-02.webp"
+          },
+          {
+            "alt": "ユースタンドの牛肉ときのこのすき焼き風",
+            "caption": "牛肉ときのこのすき焼き風",
+            "src": "/images/articles/yutenji-hashigozake-02b.webp"
+          },
+          {
+            "alt": "ユースタンドの唐揚げ",
+            "caption": "唐揚げ",
+            "src": "/images/articles/yutenji-hashigozake-02c.webp"
+          },
+          {
+            "alt": "ユースタンドのアジフライ",
+            "caption": "アジフライ",
+            "src": "/images/articles/yutenji-hashigozake-02d.webp"
           }
         ],
         "paragraphs": [
           "2軒目は、肩の力を抜ける一軒へ。",
           "自分の感想は「1人でもいきやすい雰囲気で、お料理も美味しくて良かったです！」でした。",
+          "店員さんが気さくな方で、1人でも入りやすかったです！",
           "一人でもふらりと入れる空気って、はしご酒の途中で意外と大事なんですよね。",
           "料理もしっかり美味しいので、自分のペースで一杯やるのにちょうどいい。",
           "🕐 営業時間：月〜土 17:00〜23:00、定休日：主に日曜＋不定休（公式Instagramで確認を。2026年12月20日確認）。"
@@ -449,7 +465,7 @@
       }
     ],
     "title": "祐天寺はしご酒｜コスパ重視で飲み歩くならこの順番【はがくれ→ユースタンド→大衆酒場 カラカゼ】",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "affiliateSlots": [
