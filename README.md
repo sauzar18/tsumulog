@@ -38,6 +38,15 @@ pnpm exec firebase login   # 初回のみ
 pnpm deploy                # SEOファイル生成 → nuxt generate → firebase deploy --only hosting
 ```
 
+### 自動デプロイ
+
+`master` に push（PRのマージを含む）すると、GitHub Actions（`.github/workflows/deploy.yml`）が
+ビルドして本番へデプロイします。写真はマージ前にPRへ入れてください。
+Actions タブの「Run workflow」から手動でも実行できます。
+
+リポジトリの Secrets に `FIREBASE_SERVICE_ACCOUNT`（サービスアカウント鍵のJSON全文）が必要です。
+サービスアカウントのロールは「Firebase Hosting 管理者」と「API キー閲覧者」です。
+
 公開URL: https://tsumulog-6b4ea.web.app/
 
 ## データについて
