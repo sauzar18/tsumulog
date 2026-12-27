@@ -325,9 +325,44 @@
         "heading": "1軒目：はがくれ🍢",
         "image": [
           {
-            "alt": "はがくれのもつ焼き",
-            "caption": "はがくれのもつ焼き",
+            "alt": "はがくれの店構え",
+            "caption": "店構え",
             "src": "/images/articles/yutenji-hashigozake-01.webp"
+          },
+          {
+            "alt": "はがくれ店内の焼酎とメニュー",
+            "caption": "店内の焼酎とメニュー",
+            "src": "/images/articles/yutenji-hashigozake-01b.webp"
+          },
+          {
+            "alt": "はがくれの焼酎メニュー",
+            "caption": "焼酎メニュー",
+            "src": "/images/articles/yutenji-hashigozake-01c.webp"
+          },
+          {
+            "alt": "はがくれのレバニラ炒め",
+            "caption": "レバニラ炒め",
+            "src": "/images/articles/yutenji-hashigozake-01d.webp"
+          },
+          {
+            "alt": "はがくれのもつ焼き",
+            "caption": "もつ焼き",
+            "src": "/images/articles/yutenji-hashigozake-01e.webp"
+          },
+          {
+            "alt": "はがくれで飲んだ焼酎",
+            "caption": "焼酎",
+            "src": "/images/articles/yutenji-hashigozake-01f.webp"
+          },
+          {
+            "alt": "はがくれのレバー串",
+            "caption": "レバー串",
+            "src": "/images/articles/yutenji-hashigozake-01g.webp"
+          },
+          {
+            "alt": "はがくれの麻婆豆腐",
+            "caption": "麻婆豆腐",
+            "src": "/images/articles/yutenji-hashigozake-01h.webp"
           }
         ],
         "paragraphs": [
