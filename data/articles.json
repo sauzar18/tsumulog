@@ -416,8 +416,28 @@
         "image": [
           {
             "alt": "焼鳥サントラの焼鳥",
-            "caption": "焼鳥サントラの焼鳥",
+            "caption": "焼鳥",
             "src": "/images/articles/yutenji-hashigozake-04.webp"
+          },
+          {
+            "alt": "焼鳥サントラのつくね",
+            "caption": "つくね",
+            "src": "/images/articles/yutenji-hashigozake-04b.webp"
+          },
+          {
+            "alt": "焼鳥サントラの焼き台で焼かれる納豆の海苔巻き串",
+            "caption": "納豆の海苔巻き串（焼き台）",
+            "src": "/images/articles/yutenji-hashigozake-04c.webp"
+          },
+          {
+            "alt": "焼鳥サントラの焼鳥",
+            "caption": "焼鳥",
+            "src": "/images/articles/yutenji-hashigozake-04d.webp"
+          },
+          {
+            "alt": "焼鳥サントラの納豆の海苔巻き串",
+            "caption": "納豆の海苔巻き串",
+            "src": "/images/articles/yutenji-hashigozake-04e.webp"
           }
         ],
         "paragraphs": [
