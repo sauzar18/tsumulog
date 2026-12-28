@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const SITE_URL = 'https://tsumulog-6b4ea.web.app' // app/utils/site.ts と同じ値
+const SITE_URL = 'https://tsumu-log.jp' // app/utils/site.ts と同じ値
 const shops = JSON.parse(readFileSync(join(root, 'data/shops.json'), 'utf8'))
 const articles = JSON.parse(readFileSync(join(root, 'data/articles.json'), 'utf8'))
 const areaPages = JSON.parse(readFileSync(join(root, 'data/areas.json'), 'utf8'))
@@ -155,7 +155,7 @@ mkdirSync(join(root, 'public/.well-known'), { recursive: true })
 writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
   entries: [
     {
-      identifier: 'urn:air:tsumulog-6b4ea.web.app:site:tsumulog',
+      identifier: 'urn:air:tsumu-log.jp:site:tsumulog',
       displayName: 'つむログ',
       type: 'text/html',
       url: `${SITE_URL}/`,
@@ -167,35 +167,35 @@ writeFileSync(join(root, 'public/.well-known/ard.json'), JSON.stringify({
       ],
     },
     {
-      identifier: 'urn:air:tsumulog-6b4ea.web.app:resource:llms-full',
+      identifier: 'urn:air:tsumu-log.jp:resource:llms-full',
       displayName: 'つむログ 全店一覧',
       type: 'text/plain',
       url: `${SITE_URL}/llms-full.txt`,
       representativeQueries: ['つむログに掲載されている全店の一覧がほしい'],
     },
     {
-      identifier: 'urn:air:tsumulog-6b4ea.web.app:resource:sitemap',
+      identifier: 'urn:air:tsumu-log.jp:resource:sitemap',
       displayName: 'つむログ サイトマップ',
       type: 'application/xml',
       url: `${SITE_URL}/sitemap.xml`,
       representativeQueries: ['つむログの全ページURL一覧がほしい'],
     },
     ...articles.map(a => ({
-      identifier: `urn:air:tsumulog-6b4ea.web.app:article:${a.slug}`,
+      identifier: `urn:air:tsumu-log.jp:article:${a.slug}`,
       displayName: a.title,
       type: 'text/html',
       url: `${SITE_URL}/ie-nomi/${a.slug}`,
       representativeQueries: [a.title, a.description],
     })),
     ...areaPages.map(a => ({
-      identifier: `urn:air:tsumulog-6b4ea.web.app:area:${a.slug}`,
+      identifier: `urn:air:tsumu-log.jp:area:${a.slug}`,
       displayName: `${a.name}で実際に訪れた店`,
       type: 'text/html',
       url: `${SITE_URL}/areas/${a.slug}`,
       representativeQueries: [`${a.name}で実際に訪れた飲食店の一覧が見たい`],
     })),
     ...shops.map(s => ({
-      identifier: `urn:air:tsumulog-6b4ea.web.app:shop:${s.id}`,
+      identifier: `urn:air:tsumu-log.jp:shop:${s.id}`,
       displayName: s.name,
       type: 'text/html',
       url: `${SITE_URL}/shops/${s.id}`,

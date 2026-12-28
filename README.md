@@ -35,7 +35,8 @@ Firebase プロジェクト `tsumulog-6b4ea`（`.firebaserc` に設定済み）�
 ```bash
 pnpm install
 pnpm exec firebase login   # 初回のみ
-pnpm deploy                # SEOファイル生成 → nuxt generate → firebase deploy --only hosting
+pnpm deploy                # SEOファイル生成 → nuxt generate → firebase deploy --only hosting:main（本体 tsumulog-main）
+pnpm deploy:legacy         # 旧サイト tsumulog-6b4ea へ全パス301のみデプロイ（移行完了後のみ）
 ```
 
 ### 自動デプロイ
@@ -47,7 +48,7 @@ Actions タブの「Run workflow」から手動でも実行できます。
 リポジトリの Secrets に `FIREBASE_SERVICE_ACCOUNT`（サービスアカウント鍵のJSON全文）が必要です。
 サービスアカウントのロールは「Firebase Hosting 管理者」と「API キー閲覧者」です。
 
-公開URL: https://tsumulog-6b4ea.web.app/
+公開URL: https://tsumu-log.jp/（旧 https://tsumulog-6b4ea.web.app/ は全パス301）
 
 ## データについて
 
@@ -128,4 +129,4 @@ GitHubコネクタではバイナリをpushできないため、画像はZIPで�
 各ページには canonical / OGP / Twitter Card、JSON-LD
 （トップ: WebSite・ItemList、詳細: Restaurant・BreadcrumbList）が入ります。
 基準URLは `app/utils/site.ts` の `SITE_URL` で一元管理しています
-（独自ドメイン移行時はここと `scripts/seo.mjs` の同名定数を差し替え）。
+（変更時は `scripts/seo.mjs` の同名定数も同じ値に差し替え）。

@@ -3,6 +3,7 @@ import shops from './data/shops.json'
 import articles from './data/articles.json'
 import areas from './data/areas.json'
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMAGE } from './app/utils/site'
+import { legacyRedirectScript } from './app/utils/domain-redirect'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -41,6 +42,11 @@ export default defineNuxtConfig({
       // 旧GA4直接読み込み（G-EG6QJQCGF2）は二重計測防止のため廃止。
       // localhost / プライベートIP / 自動操作環境では読み込まない。
       script: [
+        {
+          // 旧ホストで開かれたら描画前に新ドメインへ（パス・クエリ・ハッシュ引き継ぎ）
+          innerHTML: legacyRedirectScript,
+          tagPosition: 'head',
+        },
         {
           innerHTML:
             '(function(){var h=location.hostname;var p=h.split(\'.\');'

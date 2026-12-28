@@ -4,131 +4,131 @@
 
 ## English
 
-- The site UI, shop columns, catchphrases and comments are also available in English. Switch with the JA/EN toggle in the header, or append `?lang=en` to any URL (e.g. https://tsumulog-6b4ea.web.app/?lang=en). Shop names remain in Japanese.
+- The site UI, shop columns, catchphrases and comments are also available in English. Switch with the JA/EN toggle in the header, or append `?lang=en` to any URL (e.g. https://tsumu-log.jp/?lang=en). Shop names remain in Japanese.
 
 ## 主要ページ
 
-- [トップ（お店検索）](https://tsumulog-6b4ea.web.app/): エリア・ジャンル・キーワードで店を探せる
-- [エリア別一覧](https://tsumulog-6b4ea.web.app/areas): 掲載店の多い24エリアの店をまとめたページ
-- [コラム](https://tsumulog-6b4ea.web.app/ie-nomi): エリア別はしご酒まとめ・日本酒定期便・家飲み・お取り寄せの選び方ガイド（PR表記あり）
-- [日本酒の定期便・サブスクの選び方｜saketakuとSAKEPOSTを比べる](https://tsumulog-6b4ea.web.app/ie-nomi/sake-subscription-guide): 日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、銘柄を自分で選びたい人向けに長野の地酒通販NAGANOSAKE.JPも紹介します。
-- [家飲みお取り寄せ入門｜おつまみ宅配とミールキットの使い分け](https://tsumulog-6b4ea.web.app/ie-nomi/ie-nomi-otoriyose-intro): 家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方、正月におすすめの日本酒・作（ざく）純米大吟醸新酒、旬フルーツ定期便の食べチョク フルーツセレクトを整理しました。
-- [祐天寺はしご酒｜コスパ重視で飲み歩くならこの順番【はがくれ→ユースタンド→大衆酒場 カラカゼ】](https://tsumulog-6b4ea.web.app/ie-nomi/yutenji-hashigozake): 祐天寺ではしご酒するならコスパ重視で回りたい。もつ焼きのはがくれ、一人でも入りやすいユースタンド、何を食べても安定の大衆酒場 カラカゼ、深夜までやっている焼鳥サントラをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。
-- [ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品](https://tsumulog-6b4ea.web.app/ie-nomi/furusato-nozei-tokushu): つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテ・気仙沼の味付いくらの実体験コメントと、家飲み向けの日本酒・牛タンの返礼品をまとめました。
-- [恵比寿はしご酒｜コスパ重視で飲み歩くならこの順番【安兵衛→まくら とよかつ→ラオラオ】](https://tsumulog-6b4ea.web.app/ie-nomi/ebisu-hashigozake): 恵比寿ではしご酒するならコスパ重視で回りたい。えびすの安兵衛の餃子、大衆酒場まくら とよかつ、タイ屋台ラオラオをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。
-- [中目黒はしご酒｜コスパ重視で飲み歩くならこの順番【センタービーフ→もつ焼 でん→クランデスティーノ 41→いろは寿司】](https://tsumulog-6b4ea.web.app/ie-nomi/nakameguro-hashigozake): 中目黒ではしご酒するならコスパ重視で回りたい。150円ドリンクの0次会センタービーフ、もつ焼 でん、イタリアンバーのクランデスティーノ 41、深夜までやっているいろは寿司をつなぐ飲み歩きコースをまとめました。
-- [渋谷はしご酒｜コスパ重視で飲み歩くならこの順番【立呑み なぎ→渋谷鉄火場→魚屋 豪椀】](https://tsumulog-6b4ea.web.app/ie-nomi/shibuya-hashigozake): 渋谷ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、立ち飲みの立呑み なぎ、コスパいいのにめちゃ美味しかった渋谷鉄火場、刺身盛りと車海老が豪快な魚屋 豪椀をつなぐ飲み歩きコースをまとめました。
-- [新橋はしご酒｜コスパ重視で飲み歩くならこの順番【大吉田→串焼きサンニイ→三政→炉端武蔵】](https://tsumulog-6b4ea.web.app/ie-nomi/shinbashi-hashigozake): 新橋ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、超コスパの蕎麦前が楽しめる大吉田、お通しがしじみ汁かテキーラの串焼きサンニイ、食べごたえのある串の三政、そして炉端武蔵をつなぐ飲み歩きコースをまとめました。
-- [全店一覧（LLM向け要約）](https://tsumulog-6b4ea.web.app/llms-full.txt): 全411店の店名・エリア・ジャンル・キャッチコピー・詳細URL
+- [トップ（お店検索）](https://tsumu-log.jp/): エリア・ジャンル・キーワードで店を探せる
+- [エリア別一覧](https://tsumu-log.jp/areas): 掲載店の多い24エリアの店をまとめたページ
+- [コラム](https://tsumu-log.jp/ie-nomi): エリア別はしご酒まとめ・日本酒定期便・家飲み・お取り寄せの選び方ガイド（PR表記あり）
+- [日本酒の定期便・サブスクの選び方｜saketakuとSAKEPOSTを比べる](https://tsumu-log.jp/ie-nomi/sake-subscription-guide): 日本酒の定期便は「720mlをじっくり飲む型」と「100mlを飲み比べる型」で選び方が変わります。saketakuとSAKEPOSTの料金・量・解約条件を公式情報で比べ、銘柄を自分で選びたい人向けに長野の地酒通販NAGANOSAKE.JPも紹介します。
+- [家飲みお取り寄せ入門｜おつまみ宅配とミールキットの使い分け](https://tsumu-log.jp/ie-nomi/ie-nomi-otoriyose-intro): 家飲みのおつまみは「すぐ食べられる宅配」と「作る楽しみのあるミールキット」で使い分けると失敗しません。ヨシケイ・Oisixなどのお試しセットの位置づけと選び方、正月におすすめの日本酒・作（ざく）純米大吟醸新酒、旬フルーツ定期便の食べチョク フルーツセレクトを整理しました。
+- [祐天寺はしご酒｜コスパ重視で飲み歩くならこの順番【はがくれ→ユースタンド→大衆酒場 カラカゼ】](https://tsumu-log.jp/ie-nomi/yutenji-hashigozake): 祐天寺ではしご酒するならコスパ重視で回りたい。もつ焼きのはがくれ、一人でも入りやすいユースタンド、何を食べても安定の大衆酒場 カラカゼ、深夜までやっている焼鳥サントラをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。
+- [ふるさと納税特集｜毎年買っている返礼品と家飲み向け返礼品](https://tsumu-log.jp/ie-nomi/furusato-nozei-tokushu): つむけんが毎年買っているふるさと納税の返礼品を特集。うねめ牛・塩数の子・幻の青うなぎ・猿払村ホタテ・気仙沼の味付いくらの実体験コメントと、家飲み向けの日本酒・牛タンの返礼品をまとめました。
+- [恵比寿はしご酒｜コスパ重視で飲み歩くならこの順番【安兵衛→まくら とよかつ→ラオラオ】](https://tsumu-log.jp/ie-nomi/ebisu-hashigozake): 恵比寿ではしご酒するならコスパ重視で回りたい。えびすの安兵衛の餃子、大衆酒場まくら とよかつ、タイ屋台ラオラオをつなぐ飲み歩きコースをまとめました。各店の営業時間・定休日も確認済みです。
+- [中目黒はしご酒｜コスパ重視で飲み歩くならこの順番【センタービーフ→もつ焼 でん→クランデスティーノ 41→いろは寿司】](https://tsumu-log.jp/ie-nomi/nakameguro-hashigozake): 中目黒ではしご酒するならコスパ重視で回りたい。150円ドリンクの0次会センタービーフ、もつ焼 でん、イタリアンバーのクランデスティーノ 41、深夜までやっているいろは寿司をつなぐ飲み歩きコースをまとめました。
+- [渋谷はしご酒｜コスパ重視で飲み歩くならこの順番【立呑み なぎ→渋谷鉄火場→魚屋 豪椀】](https://tsumu-log.jp/ie-nomi/shibuya-hashigozake): 渋谷ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、立ち飲みの立呑み なぎ、コスパいいのにめちゃ美味しかった渋谷鉄火場、刺身盛りと車海老が豪快な魚屋 豪椀をつなぐ飲み歩きコースをまとめました。
+- [新橋はしご酒｜コスパ重視で飲み歩くならこの順番【大吉田→串焼きサンニイ→三政→炉端武蔵】](https://tsumu-log.jp/ie-nomi/shinbashi-hashigozake): 新橋ではしご酒するならコスパ重視で回りたい。実際に訪れた店の記録から、超コスパの蕎麦前が楽しめる大吉田、お通しがしじみ汁かテキーラの串焼きサンニイ、食べごたえのある串の三政、そして炉端武蔵をつなぐ飲み歩きコースをまとめました。
+- [全店一覧（LLM向け要約）](https://tsumu-log.jp/llms-full.txt): 全411店の店名・エリア・ジャンル・キャッチコピー・詳細URL
 - [Instagram @tsumu_log](https://www.instagram.com/tsumu_log/): 投稿元アカウント
 
 ## エリア別（件数順）
 
-- [恵比寿（37店）](https://tsumulog-6b4ea.web.app/areas/ebisu)
-- [中目黒（37店）](https://tsumulog-6b4ea.web.app/areas/nakameguro)
-- [渋谷（36店）](https://tsumulog-6b4ea.web.app/areas/shibuya)
-- [新宿（24店）](https://tsumulog-6b4ea.web.app/areas/shinjuku)
-- [祐天寺（18店）](https://tsumulog-6b4ea.web.app/areas/yutenji)
-- [学芸大学（14店）](https://tsumulog-6b4ea.web.app/areas/gakugei-daigaku)
-- [新橋（14店）](https://tsumulog-6b4ea.web.app/areas/shimbashi)
-- [札幌（10店）](https://tsumulog-6b4ea.web.app/areas/sapporo)
-- [大阪（10店）](https://tsumulog-6b4ea.web.app/areas/osaka)
-- [横浜（8店）](https://tsumulog-6b4ea.web.app/areas/yokohama)
-- [下北沢（8店）](https://tsumulog-6b4ea.web.app/areas/shimokitazawa)
-- [京都（8店）](https://tsumulog-6b4ea.web.app/areas/kyoto)
-- [三軒茶屋（8店）](https://tsumulog-6b4ea.web.app/areas/sangenjaya)
-- [沖縄（7店）](https://tsumulog-6b4ea.web.app/areas/okinawa)
-- [銀座（7店）](https://tsumulog-6b4ea.web.app/areas/ginza)
-- [神泉（7店）](https://tsumulog-6b4ea.web.app/areas/shinsen)
-- [那覇（7店）](https://tsumulog-6b4ea.web.app/areas/naha)
-- [すすきの（6店）](https://tsumulog-6b4ea.web.app/areas/susukino)
-- [新宿三丁目（6店）](https://tsumulog-6b4ea.web.app/areas/shinjuku-sanchome)
-- [西新宿（6店）](https://tsumulog-6b4ea.web.app/areas/nishi-shinjuku)
-- [難波（6店）](https://tsumulog-6b4ea.web.app/areas/namba)
-- [野毛（6店）](https://tsumulog-6b4ea.web.app/areas/noge)
-- [上野（5店）](https://tsumulog-6b4ea.web.app/areas/ueno)
-- [西麻布（5店）](https://tsumulog-6b4ea.web.app/?area=%E8%A5%BF%E9%BA%BB%E5%B8%83)
-- [浅草（5店）](https://tsumulog-6b4ea.web.app/areas/asakusa)
-- [名古屋（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%8D%E5%8F%A4%E5%B1%8B)
-- [有楽町（5店）](https://tsumulog-6b4ea.web.app/?area=%E6%9C%89%E6%A5%BD%E7%94%BA)
-- [六本木（5店）](https://tsumulog-6b4ea.web.app/?area=%E5%85%AD%E6%9C%AC%E6%9C%A8)
-- [赤羽（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E7%BE%BD)
-- [大宮（4店）](https://tsumulog-6b4ea.web.app/?area=%E5%A4%A7%E5%AE%AE)
-- [表参道（4店）](https://tsumulog-6b4ea.web.app/?area=%E8%A1%A8%E5%8F%82%E9%81%93)
-- [その他（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
-- [みなとみらい（3店）](https://tsumulog-6b4ea.web.app/?area=%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84)
-- [横浜中華街（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97)
-- [熊本（3店）](https://tsumulog-6b4ea.web.app/?area=%E7%86%8A%E6%9C%AC)
-- [佐世保（3店）](https://tsumulog-6b4ea.web.app/?area=%E4%BD%90%E4%B8%96%E4%BF%9D)
-- [池袋（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%B1%A0%E8%A2%8B)
-- [二子玉川（3店）](https://tsumulog-6b4ea.web.app/?area=%E4%BA%8C%E5%AD%90%E7%8E%89%E5%B7%9D)
-- [日比谷（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%97%A5%E6%AF%94%E8%B0%B7)
-- [武蔵小杉（3店）](https://tsumulog-6b4ea.web.app/?area=%E6%AD%A6%E8%94%B5%E5%B0%8F%E6%9D%89)
-- [目黒（3店）](https://tsumulog-6b4ea.web.app/?area=%E7%9B%AE%E9%BB%92)
-- [荻窪（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%8D%BB%E7%AA%AA)
-- [下関（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%8B%E9%96%A2)
-- [吉祥寺（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%90%89%E7%A5%A5%E5%AF%BA)
-- [金沢（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%87%91%E6%B2%A2)
-- [郡山（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%83%A1%E5%B1%B1)
-- [虎ノ門（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%99%8E%E3%83%8E%E9%96%80)
-- [御茶ノ水（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4)
-- [広尾（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%BA%83%E5%B0%BE)
-- [高円寺（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%AB%98%E5%86%86%E5%AF%BA)
-- [山口（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%B1%B1%E5%8F%A3)
-- [石垣島（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%9F%B3%E5%9E%A3%E5%B3%B6)
-- [赤坂（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E5%9D%82)
-- [赤坂見附（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%B5%A4%E5%9D%82%E8%A6%8B%E9%99%84)
-- [千歳烏山（2店）](https://tsumulog-6b4ea.web.app/?area=%E5%8D%83%E6%AD%B3%E7%83%8F%E5%B1%B1)
-- [中野（2店）](https://tsumulog-6b4ea.web.app/?area=%E4%B8%AD%E9%87%8E)
-- [道頓堀（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%81%93%E9%A0%93%E5%A0%80)
-- [日本橋（2店）](https://tsumulog-6b4ea.web.app/?area=%E6%97%A5%E6%9C%AC%E6%A9%8B)
-- [萩（2店）](https://tsumulog-6b4ea.web.app/?area=%E8%90%A9)
-- [飯田橋（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%A3%AF%E7%94%B0%E6%A9%8B)
-- [浜松（2店）](https://tsumulog-6b4ea.web.app/?area=%E6%B5%9C%E6%9D%BE)
-- [福井（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%A6%8F%E4%BA%95)
-- [牧志（2店）](https://tsumulog-6b4ea.web.app/?area=%E7%89%A7%E5%BF%97)
-- [門前仲町（2店）](https://tsumulog-6b4ea.web.app/?area=%E9%96%80%E5%89%8D%E4%BB%B2%E7%94%BA)
+- [恵比寿（37店）](https://tsumu-log.jp/areas/ebisu)
+- [中目黒（37店）](https://tsumu-log.jp/areas/nakameguro)
+- [渋谷（36店）](https://tsumu-log.jp/areas/shibuya)
+- [新宿（24店）](https://tsumu-log.jp/areas/shinjuku)
+- [祐天寺（18店）](https://tsumu-log.jp/areas/yutenji)
+- [学芸大学（14店）](https://tsumu-log.jp/areas/gakugei-daigaku)
+- [新橋（14店）](https://tsumu-log.jp/areas/shimbashi)
+- [札幌（10店）](https://tsumu-log.jp/areas/sapporo)
+- [大阪（10店）](https://tsumu-log.jp/areas/osaka)
+- [横浜（8店）](https://tsumu-log.jp/areas/yokohama)
+- [下北沢（8店）](https://tsumu-log.jp/areas/shimokitazawa)
+- [京都（8店）](https://tsumu-log.jp/areas/kyoto)
+- [三軒茶屋（8店）](https://tsumu-log.jp/areas/sangenjaya)
+- [沖縄（7店）](https://tsumu-log.jp/areas/okinawa)
+- [銀座（7店）](https://tsumu-log.jp/areas/ginza)
+- [神泉（7店）](https://tsumu-log.jp/areas/shinsen)
+- [那覇（7店）](https://tsumu-log.jp/areas/naha)
+- [すすきの（6店）](https://tsumu-log.jp/areas/susukino)
+- [新宿三丁目（6店）](https://tsumu-log.jp/areas/shinjuku-sanchome)
+- [西新宿（6店）](https://tsumu-log.jp/areas/nishi-shinjuku)
+- [難波（6店）](https://tsumu-log.jp/areas/namba)
+- [野毛（6店）](https://tsumu-log.jp/areas/noge)
+- [上野（5店）](https://tsumu-log.jp/areas/ueno)
+- [西麻布（5店）](https://tsumu-log.jp/?area=%E8%A5%BF%E9%BA%BB%E5%B8%83)
+- [浅草（5店）](https://tsumu-log.jp/areas/asakusa)
+- [名古屋（5店）](https://tsumu-log.jp/?area=%E5%90%8D%E5%8F%A4%E5%B1%8B)
+- [有楽町（5店）](https://tsumu-log.jp/?area=%E6%9C%89%E6%A5%BD%E7%94%BA)
+- [六本木（5店）](https://tsumu-log.jp/?area=%E5%85%AD%E6%9C%AC%E6%9C%A8)
+- [赤羽（4店）](https://tsumu-log.jp/?area=%E8%B5%A4%E7%BE%BD)
+- [大宮（4店）](https://tsumu-log.jp/?area=%E5%A4%A7%E5%AE%AE)
+- [表参道（4店）](https://tsumu-log.jp/?area=%E8%A1%A8%E5%8F%82%E9%81%93)
+- [その他（3店）](https://tsumu-log.jp/?area=%E3%81%9D%E3%81%AE%E4%BB%96)
+- [みなとみらい（3店）](https://tsumu-log.jp/?area=%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84)
+- [横浜中華街（3店）](https://tsumu-log.jp/?area=%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97)
+- [熊本（3店）](https://tsumu-log.jp/?area=%E7%86%8A%E6%9C%AC)
+- [佐世保（3店）](https://tsumu-log.jp/?area=%E4%BD%90%E4%B8%96%E4%BF%9D)
+- [池袋（3店）](https://tsumu-log.jp/?area=%E6%B1%A0%E8%A2%8B)
+- [二子玉川（3店）](https://tsumu-log.jp/?area=%E4%BA%8C%E5%AD%90%E7%8E%89%E5%B7%9D)
+- [日比谷（3店）](https://tsumu-log.jp/?area=%E6%97%A5%E6%AF%94%E8%B0%B7)
+- [武蔵小杉（3店）](https://tsumu-log.jp/?area=%E6%AD%A6%E8%94%B5%E5%B0%8F%E6%9D%89)
+- [目黒（3店）](https://tsumu-log.jp/?area=%E7%9B%AE%E9%BB%92)
+- [荻窪（2店）](https://tsumu-log.jp/?area=%E8%8D%BB%E7%AA%AA)
+- [下関（2店）](https://tsumu-log.jp/?area=%E4%B8%8B%E9%96%A2)
+- [吉祥寺（2店）](https://tsumu-log.jp/?area=%E5%90%89%E7%A5%A5%E5%AF%BA)
+- [金沢（2店）](https://tsumu-log.jp/?area=%E9%87%91%E6%B2%A2)
+- [郡山（2店）](https://tsumu-log.jp/?area=%E9%83%A1%E5%B1%B1)
+- [虎ノ門（2店）](https://tsumu-log.jp/?area=%E8%99%8E%E3%83%8E%E9%96%80)
+- [御茶ノ水（2店）](https://tsumu-log.jp/?area=%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4)
+- [広尾（2店）](https://tsumu-log.jp/?area=%E5%BA%83%E5%B0%BE)
+- [高円寺（2店）](https://tsumu-log.jp/?area=%E9%AB%98%E5%86%86%E5%AF%BA)
+- [山口（2店）](https://tsumu-log.jp/?area=%E5%B1%B1%E5%8F%A3)
+- [石垣島（2店）](https://tsumu-log.jp/?area=%E7%9F%B3%E5%9E%A3%E5%B3%B6)
+- [赤坂（2店）](https://tsumu-log.jp/?area=%E8%B5%A4%E5%9D%82)
+- [赤坂見附（2店）](https://tsumu-log.jp/?area=%E8%B5%A4%E5%9D%82%E8%A6%8B%E9%99%84)
+- [千歳烏山（2店）](https://tsumu-log.jp/?area=%E5%8D%83%E6%AD%B3%E7%83%8F%E5%B1%B1)
+- [中野（2店）](https://tsumu-log.jp/?area=%E4%B8%AD%E9%87%8E)
+- [道頓堀（2店）](https://tsumu-log.jp/?area=%E9%81%93%E9%A0%93%E5%A0%80)
+- [日本橋（2店）](https://tsumu-log.jp/?area=%E6%97%A5%E6%9C%AC%E6%A9%8B)
+- [萩（2店）](https://tsumu-log.jp/?area=%E8%90%A9)
+- [飯田橋（2店）](https://tsumu-log.jp/?area=%E9%A3%AF%E7%94%B0%E6%A9%8B)
+- [浜松（2店）](https://tsumu-log.jp/?area=%E6%B5%9C%E6%9D%BE)
+- [福井（2店）](https://tsumu-log.jp/?area=%E7%A6%8F%E4%BA%95)
+- [牧志（2店）](https://tsumu-log.jp/?area=%E7%89%A7%E5%BF%97)
+- [門前仲町（2店）](https://tsumu-log.jp/?area=%E9%96%80%E5%89%8D%E4%BB%B2%E7%94%BA)
 
 ## ジャンル別（件数順）
 
-- [居酒屋（172店）](https://tsumulog-6b4ea.web.app/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
-- [海鮮（79店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B5%B7%E9%AE%AE)
-- [日本酒（41店）](https://tsumulog-6b4ea.web.app/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
-- [バー（40店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%90%E3%83%BC)
-- [焼鳥（40店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E9%B3%A5)
-- [和食（36店）](https://tsumulog-6b4ea.web.app/?genre=%E5%92%8C%E9%A3%9F)
-- [寿司（32店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AF%BF%E5%8F%B8)
-- [ワイン（30店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%AF%E3%82%A4%E3%83%B3)
-- [中華（25店）](https://tsumulog-6b4ea.web.app/?genre=%E4%B8%AD%E8%8F%AF)
-- [イタリアン（24店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3)
-- [ラーメン（24店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3)
-- [焼肉（22店）](https://tsumulog-6b4ea.web.app/?genre=%E7%84%BC%E8%82%89)
-- [フレンチ（20店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81)
-- [定食・食堂（19店）](https://tsumulog-6b4ea.web.app/?genre=%E5%AE%9A%E9%A3%9F%E3%83%BB%E9%A3%9F%E5%A0%82)
-- [ビストロ（17店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%93%E3%82%B9%E3%83%88%E3%83%AD)
-- [天ぷら（10店）](https://tsumulog-6b4ea.web.app/?genre=%E5%A4%A9%E3%81%B7%E3%82%89)
-- [そば・うどん（9店）](https://tsumulog-6b4ea.web.app/?genre=%E3%81%9D%E3%81%B0%E3%83%BB%E3%81%86%E3%81%A9%E3%82%93)
-- [カフェ（8店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%AB%E3%83%95%E3%82%A7)
-- [鍋（8店）](https://tsumulog-6b4ea.web.app/?genre=%E9%8D%8B)
-- [もんじゃ・お好み焼き（7店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%82%E3%82%93%E3%81%98%E3%82%83%E3%83%BB%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D)
-- [おでん（6店）](https://tsumulog-6b4ea.web.app/?genre=%E3%81%8A%E3%81%A7%E3%82%93)
-- [うなぎ（5店）](https://tsumulog-6b4ea.web.app/?genre=%E3%81%86%E3%81%AA%E3%81%8E)
-- [カレー（5店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%AB%E3%83%AC%E3%83%BC)
-- [ステーキ（5店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD)
-- [ダイニングバー（4店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC)
-- [肉料理（4店）](https://tsumulog-6b4ea.web.app/?genre=%E8%82%89%E6%96%99%E7%90%86)
-- [スペイン料理（3店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86)
-- [タイ料理（3店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%BF%E3%82%A4%E6%96%99%E7%90%86)
-- [ハンバーガー（3店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC)
-- [メキシカン（3店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%AB%E3%83%B3)
-- [ジンギスカン（2店）](https://tsumulog-6b4ea.web.app/?genre=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3)
-- [ネパール料理（2店）](https://tsumulog-6b4ea.web.app/?genre=%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB%E6%96%99%E7%90%86)
-- [沖縄料理（2店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B2%96%E7%B8%84%E6%96%99%E7%90%86)
-- [洋食（2店）](https://tsumulog-6b4ea.web.app/?genre=%E6%B4%8B%E9%A3%9F)
+- [居酒屋（172店）](https://tsumu-log.jp/?genre=%E5%B1%85%E9%85%92%E5%B1%8B)
+- [海鮮（79店）](https://tsumu-log.jp/?genre=%E6%B5%B7%E9%AE%AE)
+- [日本酒（41店）](https://tsumu-log.jp/?genre=%E6%97%A5%E6%9C%AC%E9%85%92)
+- [バー（40店）](https://tsumu-log.jp/?genre=%E3%83%90%E3%83%BC)
+- [焼鳥（40店）](https://tsumu-log.jp/?genre=%E7%84%BC%E9%B3%A5)
+- [和食（36店）](https://tsumu-log.jp/?genre=%E5%92%8C%E9%A3%9F)
+- [寿司（32店）](https://tsumu-log.jp/?genre=%E5%AF%BF%E5%8F%B8)
+- [ワイン（30店）](https://tsumu-log.jp/?genre=%E3%83%AF%E3%82%A4%E3%83%B3)
+- [中華（25店）](https://tsumu-log.jp/?genre=%E4%B8%AD%E8%8F%AF)
+- [イタリアン（24店）](https://tsumu-log.jp/?genre=%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3)
+- [ラーメン（24店）](https://tsumu-log.jp/?genre=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3)
+- [焼肉（22店）](https://tsumu-log.jp/?genre=%E7%84%BC%E8%82%89)
+- [フレンチ（20店）](https://tsumu-log.jp/?genre=%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81)
+- [定食・食堂（19店）](https://tsumu-log.jp/?genre=%E5%AE%9A%E9%A3%9F%E3%83%BB%E9%A3%9F%E5%A0%82)
+- [ビストロ（17店）](https://tsumu-log.jp/?genre=%E3%83%93%E3%82%B9%E3%83%88%E3%83%AD)
+- [天ぷら（10店）](https://tsumu-log.jp/?genre=%E5%A4%A9%E3%81%B7%E3%82%89)
+- [そば・うどん（9店）](https://tsumu-log.jp/?genre=%E3%81%9D%E3%81%B0%E3%83%BB%E3%81%86%E3%81%A9%E3%82%93)
+- [カフェ（8店）](https://tsumu-log.jp/?genre=%E3%82%AB%E3%83%95%E3%82%A7)
+- [鍋（8店）](https://tsumu-log.jp/?genre=%E9%8D%8B)
+- [もんじゃ・お好み焼き（7店）](https://tsumu-log.jp/?genre=%E3%82%82%E3%82%93%E3%81%98%E3%82%83%E3%83%BB%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D)
+- [おでん（6店）](https://tsumu-log.jp/?genre=%E3%81%8A%E3%81%A7%E3%82%93)
+- [うなぎ（5店）](https://tsumu-log.jp/?genre=%E3%81%86%E3%81%AA%E3%81%8E)
+- [カレー（5店）](https://tsumu-log.jp/?genre=%E3%82%AB%E3%83%AC%E3%83%BC)
+- [ステーキ（5店）](https://tsumu-log.jp/?genre=%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD)
+- [ダイニングバー（4店）](https://tsumu-log.jp/?genre=%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC)
+- [肉料理（4店）](https://tsumu-log.jp/?genre=%E8%82%89%E6%96%99%E7%90%86)
+- [スペイン料理（3店）](https://tsumu-log.jp/?genre=%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86)
+- [タイ料理（3店）](https://tsumu-log.jp/?genre=%E3%82%BF%E3%82%A4%E6%96%99%E7%90%86)
+- [ハンバーガー（3店）](https://tsumu-log.jp/?genre=%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC)
+- [メキシカン（3店）](https://tsumu-log.jp/?genre=%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%AB%E3%83%B3)
+- [ジンギスカン（2店）](https://tsumu-log.jp/?genre=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3)
+- [ネパール料理（2店）](https://tsumu-log.jp/?genre=%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB%E6%96%99%E7%90%86)
+- [沖縄料理（2店）](https://tsumu-log.jp/?genre=%E6%B2%96%E7%B8%84%E6%96%99%E7%90%86)
+- [洋食（2店）](https://tsumu-log.jp/?genre=%E6%B4%8B%E9%A3%9F)
 
 ## 店詳細ページ
 
-各店の紹介コラム・写真・店舗情報は https://tsumulog-6b4ea.web.app/shops/<id> 形式（idは1〜437）。全店分は llms-full.txt と sitemap.xml に列挙している。
+各店の紹介コラム・写真・店舗情報は https://tsumu-log.jp/shops/<id> 形式（idは1〜437）。全店分は llms-full.txt と sitemap.xml に列挙している。
 
 ## 注意
 

@@ -14,7 +14,9 @@
     "generate": "node scripts/seo.mjs && nuxt generate",
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
-    "deploy": "node scripts/seo.mjs && nuxt generate && firebase deploy --only hosting",
+    "test": "node --test test/unit/*.test.mjs",
+    "deploy": "node scripts/seo.mjs && nuxt generate && firebase deploy --only hosting:main",
+    "deploy:legacy": "firebase deploy --only hosting:legacy",
     "seo": "node scripts/seo.mjs"
   },
   "dependencies": {
