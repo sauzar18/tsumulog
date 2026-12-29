@@ -1,5 +1,123 @@
 [
   {
+    "id": 439,
+    "name": "やきとり みき屋",
+    "catch": "学芸大学駅徒歩2分、ささみ3種盛りが光る個性派焼き鳥バル",
+    "areas": [
+      "学芸大学"
+    ],
+    "genres": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "東京都目黒区鷹番3-4-17 ウェルフラッグ 1F",
+    "phone": "050-5590-3320",
+    "hours": "16:30〜24:00（金・土〜25:00、日・祝〜23:00）",
+    "access": "学芸大学駅から徒歩2分",
+    "tags": [
+      "ささみ",
+      "レバー",
+      "砂肝",
+      "はつ",
+      "現金のみ",
+      "バル"
+    ],
+    "visits": [
+      {
+        "date": "2026-12-28",
+        "url": "https://www.instagram.com/p/DhfkPFKE_w-/"
+      }
+    ],
+    "nameSource": "caption",
+    "lastVisit": "2026-12-28",
+    "visitCount": 1,
+    "status": "open",
+    "statusCheckedAt": "2026-12-29",
+    "statusNote": "2026-12-28に訪問。食べログ掲載（居酒屋・焼き鳥・バル）、営業時間・現金のみ・未成年入店不可を確認。店舗情報は2026/09に店が更新",
+    "sourceUrl": "https://tabelog.com/tokyo/A1317/A131702/13278274/",
+    "photo": "/images/shops/439.webp",
+    "column": [
+      "わさび・梅しそ・柚子胡椒のささみ3種盛りは火入れが絶妙で、しっとりやわらか。トマトとモッツァレラの串、濃厚なレバー、砂肝、はつまで、串のバリエーションが楽しいお店です。",
+      "学芸大学駅から徒歩2分の、個性派の焼き鳥バル。16時30分から24時まで（金・土は25時まで、日・祝は23時まで）やっています。",
+      "支払いは現金のみなので、行くときはお財布の確認を。未成年の方は入店できません。"
+    ],
+    "comment": "ささみ3種盛りの火入れが絶妙で、しっとりやわらか。串のバリエーションが楽しい個性派焼き鳥バルでした。",
+    "photos": [
+      {
+        "src": "/images/shops/439-2.webp",
+        "date": "2026-12-28",
+        "url": "https://www.instagram.com/p/DhfkPFKE_w-/"
+      }
+    ],
+    "catchEn": "Two minutes from Gakugei-daigaku Station: a quirky yakitori bar with a superb chicken tender trio",
+    "columnEn": [
+      "The chicken tender trio with wasabi, plum shiso and yuzu kosho was cooked perfectly, moist and tender. From tomato and mozzarella skewers to rich liver, gizzard and heart, the variety of skewers is a lot of fun.",
+      "A quirky yakitori bar two minutes on foot from Gakugei-daigaku Station. Open 4:30 p.m. to midnight (until 1 a.m. on Fridays and Saturdays, 11 p.m. on Sundays and holidays).",
+      "Cash only, so check your wallet before you go. Minors cannot enter."
+    ],
+    "commentEn": "The chicken tender trio was cooked perfectly, moist and tender. A quirky yakitori bar with a fun variety of skewers."
+  },
+  {
+    "id": 438,
+    "name": "妄言 渋谷",
+    "catch": "渋谷の隠れ家で、一皿ごとに日本の酒を合わせるペアリングコース",
+    "areas": [
+      "渋谷"
+    ],
+    "genres": [
+      "居酒屋",
+      "寿司"
+    ],
+    "address": "東京都渋谷区東1-24-9 平野ハイム",
+    "phone": "050-5571-4092",
+    "hours": "17:00〜23:00（毎日）",
+    "access": "渋谷駅から徒歩8分",
+    "tags": [
+      "妄言",
+      "MOWGEN",
+      "ペアリング",
+      "隠れ家",
+      "日本酒",
+      "焼酎",
+      "ワイン",
+      "コース"
+    ],
+    "visits": [
+      {
+        "date": "2026-12-28",
+        "url": "https://www.instagram.com/p/DhfagDeky2V/"
+      }
+    ],
+    "nameSource": "caption",
+    "lastVisit": "2026-12-28",
+    "visitCount": 1,
+    "status": "open",
+    "statusCheckedAt": "2026-12-29",
+    "statusNote": "2026-12-28に訪問。2026-12-07オープン、公式発表で17:00〜23:00、ペアリング付きコース8,800円〜、21歳以下・香りの強い方は入店不可を確認",
+    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000006.000087423.html",
+    "photo": "/images/shops/438.webp",
+    "column": [
+      "2026年12月にオープンしたばかり、渋谷の隠れ家でペアリングコースをいただきました。ポタージュから始まって、打ち身三点、蔬菜のグリル、馬心と白身揚げ、鮨、尾崎牛、三右衛門豚の煎り焼き、焼葱と白砂粥、〆は緑の断層。品名だけでは想像できない一皿が続きます。",
+      "一皿ごとに産地と銘柄が書かれたカードが添えられて、日本酒・焼酎・ワイン・梅酒まで、日本中のお酒と料理が寄り添う唯一無二の体験でした。ペアリング付きコースは8,800円からです。",
+      "渋谷駅から徒歩8分、17時から23時まで。酒と料理の香りを楽しむ店なので、21歳以下の方と、香水など香りの強い方は入店できません。行くときは同行者にも伝えておきましょう。"
+    ],
+    "comment": "一皿ごとに産地と銘柄のカードが添えられて、日本中のお酒と料理が寄り添う唯一無二のペアリング体験でした。",
+    "photos": [
+      {
+        "src": "/images/shops/438-2.webp",
+        "date": "2026-12-28",
+        "url": "https://www.instagram.com/p/DhfagDeky2V/"
+      }
+    ],
+    "catchEn": "A Shibuya hideaway pairing Japanese drinks with every course",
+    "columnEn": [
+      "I had the pairing course at this Shibuya hideaway, which had just opened in December 2026. Starting with a potage, then assorted fresh fish, grilled vegetables, horse heart with fried white fish, sushi, Ozaki beef, San'emon pork, grilled green onion with whitebait porridge, and a green layered dessert to finish. Each dish name keeps you guessing.",
+      "Every plate comes with a card noting the origin and brand, and sake, shochu, wine and plum wine from all over Japan accompany the food. A one-of-a-kind experience. Pairing courses start at 8,800 yen.",
+      "Eight minutes on foot from Shibuya Station, open 5 p.m. to 11 p.m. To enjoy the aroma of the drinks and food, guests aged 21 and under and those wearing strong fragrances cannot enter, so let your companions know in advance."
+    ],
+    "commentEn": "Each plate came with a card noting its origin and brand. A one-of-a-kind pairing experience with drinks from all over Japan."
+  },
+  {
     "id": 437,
     "name": "炭焼 うな富士 有楽町店",
     "catch": "名古屋の名店の味を有楽町で、炭焼きのひつまぶし",
