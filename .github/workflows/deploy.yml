@@ -4,7 +4,14 @@ on:
   push:
     branches: [master]
   # Actionsタブの「Run workflow」から手動でも実行できる
+  # legacy（旧サイトの301のみ）は手動実行で明示選択したときだけデプロイする
   workflow_dispatch:
+    inputs:
+      target:
+        description: 'デプロイ先（main=本体 tsumulog-main / legacy=旧サイト301）'
+        type: choice
+        options: [main, legacy]
+        default: main
 
 permissions:
   contents: read
@@ -48,4 +55,4 @@ jobs:
           trap 'rm -f "$key"' EXIT
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$key"
           unset FIREBASE_SERVICE_ACCOUNT
-          GOOGLE_APPLICATION_CREDENTIALS="$key" pnpm exec firebase deploy --only hosting --project tsumulog-6b4ea --non-interactive
+          GOOGLE_APPLICATION_CREDENTIALS="$key" pnpm exec firebase deploy --only "hosting:${{ inputs.target || 'main' }}" --project tsumulog-6b4ea --non-interactive
