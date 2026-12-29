@@ -42,4 +42,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://tsumulog-6b4ea.web.app/sitemap.xml
+Sitemap: https://tsumu-log.jp/sitemap.xml

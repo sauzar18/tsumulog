@@ -1,1 +1,17 @@
-{"projects":{"default":"tsumulog-6b4ea"}}
+{
+  "projects": {
+    "default": "tsumulog-6b4ea"
+  },
+  "targets": {
+    "tsumulog-6b4ea": {
+      "hosting": {
+        "main": [
+          "tsumulog-main"
+        ],
+        "legacy": [
+          "tsumulog-6b4ea"
+        ]
+      }
+    }
+  }
+}

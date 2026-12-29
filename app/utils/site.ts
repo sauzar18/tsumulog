@@ -1,5 +1,5 @@
-/** サイトの基準URL。独自ドメインに移行したらここだけ差し替える（scripts/seo.mjs も同じ値を参照）。 */
-export const SITE_URL = 'https://tsumulog-6b4ea.web.app'
+/** サイトの基準URL（scripts/seo.mjs の同名定数と必ず同じ値にする）。 */
+export const SITE_URL = 'https://tsumu-log.jp'
 export const SITE_NAME = 'つむログ'
 export const SITE_TITLE = 'つむログ | うまい店を、歩いて集めた記録'
 export const SITE_DESCRIPTION
