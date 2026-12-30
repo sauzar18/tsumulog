@@ -34,7 +34,7 @@ const { t } = useLocale()
             </a>
           </p>
           <p>
-            <a href="https://dopa-game.web.app/" target="_blank" rel="noopener noreferrer" class="underline-offset-4 hover:text-paper hover:underline">
+            <a href="https://dopa-game.com/" target="_blank" rel="noopener noreferrer" class="underline-offset-4 hover:text-paper hover:underline">
               {{ t.footerDopa }}
             </a>
           </p>
