@@ -13,4 +13,3 @@ overrides:
   'archiver-utils>glob': ^14.0.9
   'exegesis>glob': ^14.0.9
   'readdir-glob>minimatch': ^11.0.12
-  'listhen>node-forge': ^1.5.0
